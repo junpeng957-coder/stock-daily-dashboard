@@ -1,0 +1,543 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:12+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月01日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 2 条来自监管机构、交易所或央行。重点集中在公司业绩、市场与交易、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "bd9e0ab39fbb",
+      "title": "「北向互換通」 新增FDR007人民幣利率互換合約",
+      "summary": "香港交易所发布与“利率与通胀”相关的新信息。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-30T15:53+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261130news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "fc310f539bd2",
+      "title": "美国证监会：监管政策｜SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
+      "summary": "英文摘要：The Securities and Exchange Commission’s Investor Advisory Committee will hold a virtual public meeting on Dec. 3, at 9:30 a.m. ET to discuss the trading of tokenized securities, bankruptcy, and accounting oversight. The meeting will be webcast…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-25T22:10+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
+      "official": true
+    },
+    {
+      "id": "56892337efe5",
+      "title": "金沃股份：丝杠零部件产品可用于机器人 前三季度营收占比极低",
+      "summary": "【金沃股份：丝杠零部件产品可用于机器人 前三季度营收占比极低】金沃股份(300984)12月1日发布公司股票交易异常波动公告，经自查，公司的轴承套圈、丝杠零部件等产品可以应用于机器人相关产品，最终应用视下游客户的需求而定。其中公司丝杠零部件业务板块前三季度营业收入占公司整体营业收入的比例极低，预计短期内不会对公司业绩形成重大影响。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T19:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "人民财讯",
+      "source_url": "https://finance.eastmoney.com/a/202612013944200877.html",
+      "official": false
+    },
+    {
+      "id": "bb6163f0622a",
+      "title": "CNBC：利率与通胀｜Euro zone inflation eases from three-year high — but rate hike still looms",
+      "summary": "英文摘要：Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T18:58+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "official": false
+    },
+    {
+      "id": "05849b0d09e5",
+      "title": "蔚来：2026年第三季度净亏损0.328亿元",
+      "summary": "12月1日，蔚来公告，2026年第三季度收入总额339.55亿元，同比增长55.8%；汽车销售额308.02亿元，同比增长60.4%；净亏损0.328亿元，上年同期净亏损34.8亿元；经调整净利润8.38亿元，上年同期经调整净亏损27.35亿元。第三季度汽车交付量10.92万辆，同比增长25.4%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:57+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "财闻",
+      "source_url": "https://finance.eastmoney.com/a/202612013944204589.html",
+      "official": false
+    },
+    {
+      "id": "ffeca95cf770",
+      "title": "独家专访摩根大通联席总裁：AI回报藏在财报之外，变革蓄势待发",
+      "summary": "南方财经21世纪经济报道记者吴斌上海报道1956年夏天，当约翰·麦卡锡（JohnMcCarthy）、马文·明斯基（MarvinLeeMinsky）等先驱在达特茅斯学院首次提出“人工智能”这一概念时，他们乐观地预言：十年内机器将具备人类级别的推理能力。七十载过后，尽管人工智能开始赋能千行百业，但颠覆性时刻仍未到来。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:52+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612013944201869.html",
+      "official": false
+    },
+    {
+      "id": "8f8def2c6c96",
+      "title": "建投能源：每10股派0.50元，股权登记日为12月7日",
+      "summary": "21财经12月1日电，建投能源发布2026年前三季度分红派息实施公告，公司本次利润分配方案为向全体股东每10股派发现金红利0.50元（含税）。本次权益分派总金额为1.02亿元。股权登记日为2026年12月7日。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:51+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "南方财经网",
+      "source_url": "https://finance.eastmoney.com/a/202612013944200056.html",
+      "official": false
+    },
+    {
+      "id": "4678f76e5664",
+      "title": "MarketWatch：利率与通胀｜Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+      "summary": "英文摘要：As the market rallies, the central bank is more likely to prioritize its inflation problem",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T18:50+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "e2f525c8ea7d",
+      "title": "飞亚达：机器人领域业务仍处培育发展期 前三季收入占比不足5%",
+      "summary": "人民财讯12月1日电，飞亚达(000026)12月1日发布股票交易异常波动暨风险提示公告称，公司关注到近期市场对机器人概念关注度较高，相关板块市场表现活跃。目前公司机器人领域业务的主要产品为精密减速器及精密结构件，该业务仍处于培育发展期，2026年前三季度机器人领域业务收入占公司整体营业收入比例不足5%，预计短期内不会对公司经营业绩产生重大影响。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:48+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "证券时报网",
+      "source_url": "https://finance.eastmoney.com/a/202612013944203935.html",
+      "official": false
+    },
+    {
+      "id": "073ec62b71c6",
+      "title": "昂瑞微：获得政府补助1697万元",
+      "summary": "【昂瑞微：获得政府补助1697万元】昂瑞微公告，公司于近日收到政府补助资金，由于前述补助资金所涉项目的牵头方为本公司，后续公司需向项目的其他参研单位拨付部分补助款项，故公司实际获得的政府补助资金合计为1697万元，为与收益相关的政府补助，占公司最近一个会计年度经审计净利润的14.25%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:47+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "南方财经网",
+      "source_url": "https://finance.eastmoney.com/a/202612013944195515.html",
+      "official": false
+    },
+    {
+      "id": "78c34510dcdf",
+      "title": "中国铝业控股股东增持1.72亿股 金额13.55亿元",
+      "summary": "中国铝业（601600/02600）发布公告称，截至2026年12月1日，控股股东中国铝业集团有限公司（以下简称\"中铝集团\"）及其一致行动人累计增持公司股份约1.72亿股，占公司总股本的1.005%，增持金额约13.55亿元。2026年前三季度，中国铝业实现收入1865.94亿元，归母净利润179.16亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:47+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612013944205264.html",
+      "official": false
+    },
+    {
+      "id": "bab5724a7010",
+      "title": "可立克：财务总监伍春霞辞职，褚立红接任",
+      "summary": "12月1日，可立克（002782）发布公告，伍春霞女士因个人原因辞去财务总监职务，但将继续担任公司董事、副总经理及董事会秘书。同时，公司董事会同意聘任褚立红先生为新的财务总监，褚立红先生持有公司股份9万股，占公司总股本的0.02%。2026年前三季度，可立克实现收入46.11亿元，归母净利润1.25亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:47+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612013944205055.html",
+      "official": false
+    },
+    {
+      "id": "3baea170c94f",
+      "title": "三未信安连续3日收盘价格涨幅偏离值超30%",
+      "summary": "三未信安（688489）发布公告，公司股票在2026年11月27日、30日及12月1日连续3个交易日，收盘价格涨幅偏离值累计超过30%。2026年前三季度，三未信安实现收入3.47亿元，归母净利润551万元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:47+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612013944204910.html",
+      "official": false
+    },
+    {
+      "id": "71179ff0a5b7",
+      "title": "艾比森拟回购1亿至2亿元股份 价格上限15.37元/股",
+      "summary": "12月1日，艾比森（300389）发布公告，计划通过自有资金回购部分人民币普通股（A股），回购资金总额不低于1亿元且不超过2亿元，回购价格上限为15.37元/股，预计回购股份数量在651万股（占总股本的1.75%）至1301万股（占总股本的3.50%）。2026年前三季度，艾比森实现收入30.15亿元，归母净利润2.51亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:47+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612013944204812.html",
+      "official": false
+    },
+    {
+      "id": "6989558de748",
+      "title": "一手最高收息1000港元！12月港股10只高息股进入派息窗口（附名单）",
+      "summary": "12月，港股进入年内最后一轮密集派息窗口。按“总市值大于50亿港元、股息率TTM排名前10（不含停牌股）”的口径梳理，10只高息股将在12月先后除净，单手最高可收息1000港元。数据截至2026年11月30日，部分公司年内多次派息。先说清“收息”的规则：在除净日前买入并持有至除净日，赶在截止过户日前登记为公司股东，即可获得本次现金派息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T13:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013943966268.html",
+      "official": false
+    },
+    {
+      "id": "3cffdb818fb8",
+      "title": "早报丨美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩",
+      "summary": "美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T08:33+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013943636519.html",
+      "official": false
+    },
+    {
+      "id": "725e4d95a37a",
+      "title": "CNBC：公司业绩｜Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "summary": "英文摘要：Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T01:37+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "official": false
+    },
+    {
+      "id": "9d4b5d1a0255",
+      "title": "财政部：1-10月国有企业营业总收入同比下降3.2% 利润总额增长1.3%",
+      "summary": "【财政部：1-10月全国国有及国有控股企业利润总额同比增长1.3%】1-10月，全国国有及国有控股企业营业总收入同比下降3.2%，利润总额同比增长1.3%。10月末，国有企业资产负债率65.6%，同比上升0.4个百分点。1-10月，国有企业应交税费51251.1亿元，同比增长4.4%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-11-30T16:44+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财政部网站",
+      "source_url": "https://finance.eastmoney.com/a/202611303942890755.html",
+      "official": false
+    },
+    {
+      "id": "8fc5e2fd464d",
+      "title": "中金公司研究部董事总经理刘刚：港股“定价权东移”仍需时间 2027年中期将迎来关键观察节点",
+      "summary": "【中金公司研究部董事总经理刘刚：港股“定价权东移”仍需时间 2027年中期将迎来关键观察节点】当前更适合以高股东回报资产打底，适度参与产业趋势和结构性机会，等待政策与基本面的进一步验证。短期建议投资者多一些耐心，外部美联储加息尚未结束，内部明年1月港股还有一波解禁高峰，近期企业盈利也开始下修，都可能对市场形成压制。中期看，在居民信用周期有效修复之前，港股可能很难实现彻底的趋势性反转。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-30T15:39+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202611303942830949.html",
+      "official": false
+    },
+    {
+      "id": "75d93b63a005",
+      "title": "美团Q3扭亏背后：核心本地商业迅速回血 新业务减亏",
+      "summary": "【美团Q3扭亏背后：核心本地商业迅速回血 新业务减亏】11月27日，美团（03690.HK）披露了最新业绩公告。根据公告，2026年第三季度，美团实现营收1155.56亿元，同比增长21.6%；实现净利润20.71亿元，扭亏为盈。不过，拆解美团的利润表可以看到，美团业绩改善的另一个重要原因是销售及营销开支的大幅缩减。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-11-28T07:44+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财闻",
+      "source_url": "https://finance.eastmoney.com/a/202611283942240820.html",
+      "official": false
+    },
+    {
+      "id": "55ae39b0708c",
+      "title": "CNBC：基金与ETF｜S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+      "summary": "英文摘要：From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "美股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T18:15+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+      "official": false
+    },
+    {
+      "id": "645261d16365",
+      "title": "MarketWatch：IPO与融资｜Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+      "summary": "英文摘要：Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T18:03+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "0cf8eb27ebc7",
+      "title": "南向资金净买逾13亿港元 净买入康方生物近5亿港元",
+      "summary": "【南向资金净买逾13亿港元 净买入康方生物近5亿港元】南向十大成交股中，康方生物、小米集团-W、长飞光纤光缆分别获净买入4.60亿港元、3.42亿港元、2.68亿港元。中芯国际、中国银行、华虹宏力分别遭净卖出9.40亿港元、6.28亿港元、3.21亿港元。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013944135098.html",
+      "official": false
+    },
+    {
+      "id": "bf8c2481fbfa",
+      "title": "CNBC：IPO与融资｜Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "summary": "英文摘要：Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T16:33+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "official": false
+    },
+    {
+      "id": "2ecf0574be40",
+      "title": "12月1日港股收盘：恒指跌0.44% 恒生科技指数跌2.31%",
+      "summary": "【12月1日港股收盘：恒指跌0.44% 恒生科技指数跌2.31%】恒生指数收报22800.89点，跌101.54点，跌幅0.44%；恒生科技指数收报3587.07点，跌84.72点，跌幅2.31%。恒生指数成分股中龙湖集团、华润置地、长江基建集团涨幅居前，老铺黄金、中芯国际、美团-W跌幅靠前。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T16:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富Choice数据",
+      "source_url": "https://finance.eastmoney.com/a/202612013944040871.html",
+      "official": false
+    },
+    {
+      "id": "bda4b6c8e264",
+      "title": "港股午评：恒生指数跌0.77% 恒生科技指数跌2.52%",
+      "summary": "【港股午评：恒生指数跌0.77% 恒生科技指数跌2.52%】港股午间收盘，恒生指数跌0.77%，恒生科技指数跌2.52%。大型科网股走低，小米集团跌超4%，美团、腾讯、京东跌逾3%，阿里巴巴跌超2%。光通信、PCB跌幅居前，东山精密跌近7%，中际旭创、海光芯正跌逾5%，芯碁微装、景旺电子跌逾3%。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T12:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013943939550.html",
+      "official": false
+    },
+    {
+      "id": "cfbc68944097",
+      "title": "恒科指数回升至3600点附近 小米集团卖空股数4日几乎翻倍",
+      "summary": "【恒科指数回升至3600点附近 小米集团卖空股数4日几乎翻倍】近期港股延续反弹，恒生科技指数自11月下旬的3400点下方回升至目前的3600点附近。不过，与指数走强形成背离的是，部分科技权重股的卖空数据同步升温——小米集团-W(01810.HK)、阿里巴巴-W(09988.HK)、联想集团(00992.HK)的卖空规模明显变大，华虹宏力(01347.HK)出现卖空金额走高。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T11:14+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612013943927876.html",
+      "official": false
+    },
+    {
+      "id": "6690573cb3b7",
+      "title": "CNBC：贸易政策｜Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "summary": "英文摘要：The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+      "why_it_matters": "贸易政策变化可能传导至企业成本、供应链和跨市场风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T07:27+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+      "official": false
+    },
+    {
+      "id": "034524678e4d",
+      "title": "MarketWatch：市场与交易｜Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "summary": "英文摘要：December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T06:29+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "0da30ee8c31f",
+      "title": "MarketWatch：市场与交易｜This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+      "summary": "英文摘要：Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T06:08+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
