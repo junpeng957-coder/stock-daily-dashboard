@@ -1,0 +1,529 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:50+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月03日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 29 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 3 条来自监管机构、交易所或央行。重点集中在公司业绩、市场与交易、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 9,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "417d850b7ce1",
+      "title": "美国证监会：监管政策｜SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T05:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "official": true
+    },
+    {
+      "id": "bd9e0ab39fbb",
+      "title": "「北向互換通」 新增FDR007人民幣利率互換合約",
+      "summary": "香港交易所发布与“利率与通胀”相关的新信息。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-30T15:53+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261130news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "4cbabd0f8e0e",
+      "title": "CNBC：公司业绩｜Macy's stock drops 15% as guidance underwhelms Wall Street",
+      "summary": "英文摘要：Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T01:39+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "official": false
+    },
+    {
+      "id": "1d906123fae1",
+      "title": "中国特种化工集团组建 央企数量增至101家",
+      "summary": "国务院国资委12月2日公告，经国务院批准，组建中国特种化工集团有限公司（简称“中国特种化工集团”），由国务院国资委代表国务院履行出资人职责，并列入国务院国资委履行出资人职责企业名单。同日更新的央企名录显示，国务院国资委监管的央企数量增至101家。业内人士表示，本次聚焦特种化工领域组建新央企，具有标志性战略意义，将为高端新材料产业链升级、国有经济优化布局结构带来利好支撑。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T01:20+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945812076.html",
+      "official": false
+    },
+    {
+      "id": "f33aaad4c78e",
+      "title": "中概股Q3财报观察 ——营销“瘦身”研发加码 人工智能成“高频词”",
+      "summary": "随着阿里巴巴、京东、拼多多、腾讯、美团等头部公司密集披露业绩，中概股2026年第三季度财报披露进入尾声。《经济参考报》记者重点选取已发布三季报的41家知名中概股公司研究发现，当季，约七成公司营业收入实现同比增长，净利润方面同比增长和同比下滑的公司各占约一半。值得关注的是，人工智能成为中概股财报“高频词”。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T01:20+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945812458.html",
+      "official": false
+    },
+    {
+      "id": "25c404be6b75",
+      "title": "物流升级打开进口车厘子终端价格下探空间",
+      "summary": "本报记者李婷12月1日18时许，载满200多柜、共约3700吨智利车厘子的地中海航运“托伦斯”轮靠泊广州港南沙港区，并在12月2日凌晨卸船完毕。经广州海关监管完成通关手续后，这批车厘子陆续发往全国各大商超、电商平台和水果批发市场。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T00:50+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "证券日报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945814650.html",
+      "official": false
+    },
+    {
+      "id": "3ab22dd336c9",
+      "title": "CNBC：利率与通胀｜Private companies added 76,000 jobs in November, close to expectations",
+      "summary": "英文摘要：The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T23:25+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "official": false
+    },
+    {
+      "id": "566594983ab9",
+      "title": "MarketWatch：利率与通胀｜ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+      "summary": "英文摘要：U.S. businesses created 76,000 new jobs in November, ADP said, reflecting a modest increase in hiring this year that paints a picture of a stable but somewhat sluggish labor market.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T21:27+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "6355fefd98cb",
+      "title": "CNBC：利率与通胀｜Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "summary": "英文摘要：The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T16:28+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "official": false
+    },
+    {
+      "id": "b0420b366ee2",
+      "title": "CNBC：公司业绩｜Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "summary": "英文摘要：The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-02T08:42+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "official": false
+    },
+    {
+      "id": "28df8453d86d",
+      "title": "早报丨特朗普称美不再寻求与伊达成协议；“股神”巴菲特逝世，享年96岁；英伟达GTC大会发布多项AI领域进展、特朗普考虑让美国政府入股；迈威尔科技、Credo Technology绩后下跌；赛富时、Snowflake盘后发业绩",
+      "summary": "特朗普称美不再寻求与伊达成协议；“股神”巴菲特逝世，享年96岁；英伟达GTC大会发布多项AI领域进展、特朗普考虑让美国政府入股；迈威尔科技、Credo Technology绩后下跌；赛富时、Snowflake盘后发业绩。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-02T08:39+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612023944895324.html",
+      "official": false
+    },
+    {
+      "id": "7f462aad8517",
+      "title": "CNBC：公司业绩｜Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+      "summary": "英文摘要：Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-02T05:33+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+      "official": false
+    },
+    {
+      "id": "582b4bb0d364",
+      "title": "【视频直播】蔚来2026年第三季度业绩电话会",
+      "summary": "蔚来在港交所公告，2026年第三季度的收入总额为人民币339.546亿元（50.645亿美元），较2025年第三季度增长55.8%、较2026年第二季度增长5.7%。2026年第三季度的净亏损为人民币0.328亿元（0.049亿美元），而2025年第三季度的净亏损为人民币34.805亿元、2026年第二季度的净亏损为人民币5.280亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T20:00+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013944237845.html",
+      "official": false
+    },
+    {
+      "id": "6989558de748",
+      "title": "一手最高收息1000港元！12月港股10只高息股进入派息窗口（附名单）",
+      "summary": "12月，港股进入年内最后一轮密集派息窗口。按“总市值大于50亿港元、股息率TTM排名前10（不含停牌股）”的口径梳理，10只高息股将在12月先后除净，单手最高可收息1000港元。数据截至2026年11月30日，部分公司年内多次派息。先说清“收息”的规则：在除净日前买入并持有至除净日，赶在截止过户日前登记为公司股东，即可获得本次现金派息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-01T13:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013943966268.html",
+      "official": false
+    },
+    {
+      "id": "3cffdb818fb8",
+      "title": "早报丨美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩",
+      "summary": "美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T08:33+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013943636519.html",
+      "official": false
+    },
+    {
+      "id": "9d4b5d1a0255",
+      "title": "财政部：1-10月国有企业营业总收入同比下降3.2% 利润总额增长1.3%",
+      "summary": "【财政部：1-10月全国国有及国有控股企业利润总额同比增长1.3%】1-10月，全国国有及国有控股企业营业总收入同比下降3.2%，利润总额同比增长1.3%。10月末，国有企业资产负债率65.6%，同比上升0.4个百分点。1-10月，国有企业应交税费51251.1亿元，同比增长4.4%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-11-30T16:44+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财政部网站",
+      "source_url": "https://finance.eastmoney.com/a/202611303942890755.html",
+      "official": false
+    },
+    {
+      "id": "8fc5e2fd464d",
+      "title": "中金公司研究部董事总经理刘刚：港股“定价权东移”仍需时间 2027年中期将迎来关键观察节点",
+      "summary": "【中金公司研究部董事总经理刘刚：港股“定价权东移”仍需时间 2027年中期将迎来关键观察节点】当前更适合以高股东回报资产打底，适度参与产业趋势和结构性机会，等待政策与基本面的进一步验证。短期建议投资者多一些耐心，外部美联储加息尚未结束，内部明年1月港股还有一波解禁高峰，近期企业盈利也开始下修，都可能对市场形成压制。中期看，在居民信用周期有效修复之前，港股可能很难实现彻底的趋势性反转。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-30T15:39+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202611303942830949.html",
+      "official": false
+    },
+    {
+      "id": "c46c02349ff8",
+      "title": "中国证监会同意瓦楞原纸期货和期权注册",
+      "summary": "中国证监会发布与“市场与交易”相关的新信息。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-27T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7673465/content.shtml",
+      "official": true
+    },
+    {
+      "id": "e608e6389669",
+      "title": "全球“巴菲特们”追随股神数十年，却始终无人能再造一个伯克希尔",
+      "summary": "财联社12月3日讯“股神”巴菲特辞世，留下一家市值逾万亿美元的伯克希尔，也留下遍布全球的追随者。数十年来，“巴菲特们”前赴后继，有人成就斐然，有人黯然离场，却始终无人能复制他的传奇。巴菲特执掌伯克希尔60余年，以极度耐心和对复利的坚定信念著称。1965年至2025年，伯克希尔每股市值年化复合增长19.7%，几乎是同期标普500指数的两倍。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T01:37+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612033945817568.html",
+      "official": false
+    },
+    {
+      "id": "71fd7bd211bf",
+      "title": "MarketWatch：市场与交易｜Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "summary": "英文摘要：Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T01:29+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "2cbd8dc85bfd",
+      "title": "榫卯相合 大器方成 ——“东方证券+上海证券”合并重组观察",
+      "summary": "在新“国九条”等政策引导下，国内证券行业并购整合持续升温，资源加速向优势主体集中。12月1日，东方证券发布公告称，公司发行股份及支付现金购买资产暨关联交易涉及的新增约22.89亿股A股股份已完成登记。至此，“东方证券+上海证券”合并重组正式落地。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T01:20+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945812597.html",
+      "official": false
+    },
+    {
+      "id": "f682977a1fff",
+      "title": "抖音电商发布“双十一”经营案例 ——“线上线下”联动销售生态形成",
+      "summary": "过去“双十一”的成交，大多发生在手机端，而今年“双十一”不少品牌的线下门店，借着电商拿到了更多生意，工厂、果园也因直播间订单忙碌了起来。近日，抖音电商发布的《2026抖音电商双11十大经营案例》显示，不少品牌在抖音电商找到了新增长，而且直播间带来的增量，并没有只留在线上。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T01:19+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945813244.html",
+      "official": false
+    },
+    {
+      "id": "72e61e639e75",
+      "title": "全球标准开发 技术持续迭代 洞察用户需求 小鹏汽车将深化三大发展主线",
+      "summary": "在第二十四届广州国际汽车展览会上，小鹏集团把展台主题定为“PhysicalAIForAll”，8台人形机器人IRON在展区承担迎宾、导览与车辆讲解，并公布了商业化时间表：2027年1月进入硬件量产，第二季度面向商业客户发布，下半年全球上市。机器人之外，外界更关心的是其汽车主业——当价格竞争持续、出海门槛抬高，一家中国新能源车企靠什么继续增长。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T01:19+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945812887.html",
+      "official": false
+    },
+    {
+      "id": "2739e6a91c31",
+      "title": "巴菲特最宝贵的遗产： 以一生践行投资信条",
+      "summary": "[巴菲特是典型的价值投资者，他倾向于选择两类股票：一类是相对于同行存在估值折价的股票，另一类是定价合理，且他认为市场未来终将认可其真实价值的股票。]“你遇到的人里，那些会让你变得更好的人，要充分珍惜。”沃伦·巴菲特（WarrenE.Buffett）说过。当地时间12月1日，巴菲特平静离世，享年96岁。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T00:53+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612033945808155.html",
+      "official": false
+    },
+    {
+      "id": "c03df5ba0f69",
+      "title": "红杉加码金粒门，新鲜零食赛道热钱狂奔",
+      "summary": "【红杉加码金粒门，新鲜零食赛道热钱狂奔】12月2日，记者查询企查查发现，金粒门运营主体湖南探索者品牌管理有限公司近期新增股东HongShan Growth VII Holdco C,Ltd.（红杉中国旗下境外成长基金主体），认缴179.85万元，持股7%，公司注册资本增至2569.34万元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-03T00:53+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "国际金融报",
+      "source_url": "https://finance.eastmoney.com/a/202612033945801543.html",
+      "official": false
+    },
+    {
+      "id": "4847a8a3f73d",
+      "title": "MarketWatch：市场与交易｜‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+      "summary": "英文摘要：Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T21:40+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "4acc6fac1563",
+      "title": "南向资金追踪｜净买入超75亿港元 流入长飞光纤及中芯国际减持腾讯",
+      "summary": "行情数据显示，南向资金今日成交约801.11亿港元，较前一日缩量约17.96亿港元，相当于恒指成交额的41.83%。港股今日再度走弱，恒指跌0.60%。南向资金全天逆势净买入约75.02亿港元。其中，沪港股通净流入约52.38亿港元，而深港股通净流入约22.64亿港元。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-02T19:38+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612023945551610.html",
+      "official": false
+    },
+    {
+      "id": "b19d29db626e",
+      "title": "南向资金净买逾75亿港元 净买入盈富基金近28亿港元",
+      "summary": "【南向资金净买逾75亿港元 净买入盈富基金近28亿港元】南向十大成交股中，盈富基金、长飞光纤光缆、中芯国际分别获净买入27.58亿港元、6.44亿港元、5.51亿港元。腾讯控股、阿里巴巴-W、美团-W分别遭净卖出2.23亿港元、1.34亿港元、2619.26万港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612023945436145.html",
+      "official": false
+    },
+    {
+      "id": "7e2ab301d041",
+      "title": "港股收盘 | 三大指数集体收跌 半导体及光通信股领涨",
+      "summary": "港股三大指数集体收跌。截至收盘，恒生指数跌0.60%，报22663.35点；科技指数跌1.30%，报3540.35点；国企指数跌0.92%，报7605.91点。从盘面走势来看，市场呈现“探底回升、结构分化”的特征。恒生科技指数盘中一度跌近3%，下探至3500点下方，随后资金回流带动指数震荡走强，跌幅大幅收窄。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T16:37+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612023945394443.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
