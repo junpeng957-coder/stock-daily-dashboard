@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:49+08:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T11:49+08:00",
   "timezone": "Asia/Shanghai",
   "model": "zero-api-rules-v1",
-  "headline": "12月04日 全球股市与基金晨报",
-  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 4 条来自监管机构、交易所或央行。重点集中在公司业绩、市场与交易、监管政策。一条资讯可能进入多个板块，不构成买卖建议。",
+  "headline": "12月05日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 7 条来自监管机构、交易所或央行。重点集中在监管政策、基金与ETF、公司业绩。一条资讯可能进入多个板块，不构成买卖建议。",
   "coverage": {
     "A股": 10,
     "港股": 10,
@@ -15,6 +15,60 @@
     "ETF": 10
   },
   "items": [
+    {
+      "id": "293544703763",
+      "title": "美国证监会：监管政策｜SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T19:47+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "official": true
+    },
+    {
+      "id": "7b381b06ab42",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "official": true
+    },
+    {
+      "id": "95c3c77e1c14",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "official": true
+    },
     {
       "id": "85e47cd61dac",
       "title": "美国证监会：公司业绩｜SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
@@ -69,114 +123,26 @@
       "official": true
     },
     {
-      "id": "ea5d1b44ac5c",
-      "title": "CNBC：利率与通胀｜The big November jobs report will be released Friday. Here's what to expect",
-      "summary": "英文摘要：Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-04T05:28+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "official": false
-    },
-    {
-      "id": "850cc57bfabc",
-      "title": "CNBC：利率与通胀｜Trump says he received phone call from Warsh ahead of Fed meeting",
-      "summary": "英文摘要：Trump said the pair discussed the economy and the labor market.",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-04T05:13+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "official": false
-    },
-    {
-      "id": "d25da770c737",
-      "title": "DocuSign预计四季度营收9.10亿-9.12亿美元 分析师预期9.109亿美元",
-      "summary": "DocuSign预计四季度营收9.10亿-9.12亿美元，分析师预期9.109亿美元。",
+      "id": "9dc4b9a9b38e",
+      "title": "国泰海通上调摩尔线程2027年业绩指引至123亿元",
+      "summary": "12月5日，界面新闻获悉，国泰海通发布研报，给予摩尔线程“增持”评级，将2027年业绩指引上调至123.2亿元，主要得益于国产替代的确定性以及公司供应链支撑等。近期美国芯片出口管制引发市场高度关注的背景下，摩尔线程创始人、董事长兼CEO张建中在2026年Q3业绩说明会上表示，坚定看好中国本土半导体产业链的发展前景，公司在2023年便已开始布局供应链国产化，前期投入与准备充足。",
       "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
       "region": "A股",
       "asset_types": [
         "股票",
         "基金"
       ],
-      "published_at": "2026-12-04T05:09+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612043946973819.html",
-      "official": false
-    },
-    {
-      "id": "d069707c4be5",
-      "title": "CNBC：利率与通胀｜Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-      "summary": "英文摘要：The Bipartisan American Affordability and Jobs Act, or BAAJA, passed the Republican-controlled Congress with substantial support from Democratic lawmakers.",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-04T04:59+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "official": false
-    },
-    {
-      "id": "29805b0c7fe6",
-      "title": "风口与准备最久的人相遇了",
-      "summary": "2021年11月，证券时报“走进专精特新小巨人”报道组第一次走进天孚通信，刊发了《一颗“米粒”燎原》《天孚通信的“性格”》等一组报道，白纸黑字记录了彼时公司的行动和愿景。五年过去，“万品入精”的公司价值观依旧刻在墙上。天孚通信的市值已是当年的十倍有余。2026年前三季度，公司净利润20.83亿元，大致也是2021年前三季度的十倍。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T01:59+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612043946960646.html",
-      "official": false
-    },
-    {
-      "id": "80281153fcd0",
-      "title": "香农芯创拟中期分红 每10股派现7元",
-      "summary": "12月3日，香农芯创（300475）发布2026年中期利润分配方案的公告，拟以公司现有总股本4.7亿股为基数，向全体股东每10股派发现金股利7元（含税），预计派发现金分红总额为3.29亿元。香农芯创2026年前三季度实现归母净利润为53.40亿元，同比增长1386.13%。业绩增长主要系存储芯片行业保持高景气度，公司产品销售价格同比上涨导致收入大幅增加。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T01:58+08:00",
+      "published_at": "2026-12-05T11:26+08:00",
       "importance": 3,
       "market_tone": "偏积极",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612043946960566.html",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612053948392744.html",
       "official": false
     },
     {
-      "id": "0fc333d4cf4a",
-      "title": "中国特化集团获批组建 特种化工国产替代提速",
-      "summary": "中国特种化工集团有限公司（下称“中国特化集团”）12月2日获批组建，国务院国资委监管的中央企业由100家增至101家，有望集中资源突破关键技术壁垒。江南化工、北化股份同日公告，中国特化集团将成为公司实际控制人，两家公司股票12月3日均一字涨停。",
+      "id": "da6cefe93d11",
+      "title": "突发利空！300533，公司及4家子公司被诉侵权",
+      "summary": "12月4日晚间，冰川网络（SZ300533，股价12.15元）披露公告，公司及四家控股子公司近日收到广东省深圳市中级人民法院送达的应诉通知书等诉讼相关材料，法院已立案受理原告优三缔科技（上海）有限公司提起的侵害计算机软件著作权纠纷一案，涉案金额2038万元。公告显示，案件已立案、尚未开庭审理，公司及相关控股子公司对原告主张不予认可，并将积极应诉。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -184,17 +150,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-04T01:58+08:00",
+      "published_at": "2026-12-05T10:55+08:00",
       "importance": 3,
-      "market_tone": "偏积极",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612043946959578.html",
+      "market_tone": "中性",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612053948390942.html",
       "official": false
     },
     {
-      "id": "869e0187c9e7",
-      "title": "三日大涨22%！*ST华幸盘后披露重整草案、再提退市风险 年内股价仍跌超四成",
-      "summary": "【三日大涨22%！*ST华幸盘后披露重整草案、再提退市风险 年内股价仍跌超四成】12月3日盘后，*ST华幸披露《华夏幸福基业股份有限公司股票交易异常波动的公告》。公告称，公司股票于2026年12月1日、12月2日、12月3日连续三个交易日内日收盘价格涨幅偏离值累计达到20%，根据《上海证券交易所交易规则》的有关规定，属于股票交易异常波动情形。",
+      "id": "149849913257",
+      "title": "海量财经 | *ST瑞茂五连板后复牌：重整预期破碎，多重退市风险合围",
+      "summary": "12月4日，*ST瑞茂（600180）股票开市复牌。此前，公司股价连续5个交易日涨停，交易热度骤升，五个涨停交易日分别为11月24日、25日、26日、27日、30日，对应收盘价依次为0.55元、0.61元、0.67元、0.74元、0.81元；在停牌核查结束之后，市场的博弈焦点，已经从“重整预期”转向一连串悬而未决的合规与退市风险。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -202,28 +168,99 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-04T00:19+08:00",
+      "published_at": "2026-12-05T10:44+08:00",
       "importance": 3,
       "market_tone": "偏谨慎",
-      "source_name": "每日经济新闻",
-      "source_url": "https://finance.eastmoney.com/a/202612033946909962.html",
+      "source_name": "海报新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612053948389635.html",
       "official": false
     },
     {
-      "id": "e52c90933684",
-      "title": "“量子密码”概念火了！多家A股公司回应",
-      "summary": "【“量子密码”概念火了！多家A股公司回应】近期，量子技术领域迎来重大消息。八大美国科技巨头联合呼吁加速迁移至NIST后量子密码标准，Anthropic披露针对格密码的量子攻击算法研究。量子技术概念股受到资金热捧，相关概念股股价持续走高。12月3日盘后，山石网科、国盾量子等上市公司纷纷发布异动公告，对公司涉及的量子信息相关业务进行说明。其中，多家公司表示抗量子密码相关业务尚未形成规模化收入，对公司营业收入及利润贡献有限。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "id": "1a044376811b",
+      "title": "英伟达暴跌近8%！确认推迟提交10-Q报告 称内部控制存在“重大缺陷”",
+      "summary": "英伟达在美股盘后确认无法按时提交监管文件。当地时间12月4日，AI芯片巨头英伟达表示，因为CEO黄仁勋和另一名高管人员的行为导致公司财务报告内部控制存在“重大缺陷”，向美国证券交易委员会（SEC）提交延迟申报通知，确认无法在规定期限内提交截至2026年10月25日的2027财年第三季度10-Q报告（Form10-Q）。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T07:49+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612053948342214.html",
+      "official": false
+    },
+    {
+      "id": "a2730785e17e",
+      "title": "CNBC：利率与通胀｜10-year Treasury yield slides after unexpected November decline in jobs",
+      "summary": "英文摘要：Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T05:11+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "official": false
+    },
+    {
+      "id": "74ad93148c5f",
+      "title": "CNBC：利率与通胀｜Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "summary": "英文摘要：The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T23:52+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "official": false
+    },
+    {
+      "id": "529d164107af",
+      "title": "美国证监会：IPO与融资｜SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "美股",
       "asset_types": [
         "股票",
         "基金"
       ],
-      "published_at": "2026-12-04T00:13+08:00",
+      "published_at": "2026-12-04T21:55+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "official": true
+    },
+    {
+      "id": "23e25fef4a14",
+      "title": "晚报丨美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动",
+      "summary": "美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-04T18:42+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612033946868296.html",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612043947797010.html",
       "official": false
     },
     {
@@ -296,113 +333,95 @@
       "official": false
     },
     {
-      "id": "3cffdb818fb8",
-      "title": "早报丨美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩",
-      "summary": "美联储鲍曼称即将敲定巴塞尔协议方案；Anthropic推迟新模型发布，亚马逊和微软云服务将纳入欧盟DMA监管；黄仁勋今日接受众议院闭门问询，听证会范围缩小；MRVL、CRDO今日盘后业绩。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-01T08:33+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "哈富证券",
-      "source_url": "https://finance.eastmoney.com/a/202612013943636519.html",
-      "official": false
-    },
-    {
-      "id": "9d4b5d1a0255",
-      "title": "财政部：1-10月国有企业营业总收入同比下降3.2% 利润总额增长1.3%",
-      "summary": "【财政部：1-10月全国国有及国有控股企业利润总额同比增长1.3%】1-10月，全国国有及国有控股企业营业总收入同比下降3.2%，利润总额同比增长1.3%。10月末，国有企业资产负债率65.6%，同比上升0.4个百分点。1-10月，国有企业应交税费51251.1亿元，同比增长4.4%。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-11-30T16:44+08:00",
-      "importance": 3,
-      "market_tone": "偏积极",
-      "source_name": "财政部网站",
-      "source_url": "https://finance.eastmoney.com/a/202611303942890755.html",
-      "official": false
-    },
-    {
-      "id": "c46c02349ff8",
-      "title": "中国证监会同意瓦楞原纸期货和期权注册",
-      "summary": "中国证监会发布与“市场与交易”相关的新信息。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "id": "84f106482e7b",
+      "title": "一类新型指数产品来了！首批股债恒定比例指数基金申报，主打低波动配置",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
       "region": "A股",
       "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612053948371369.html",
+      "official": false
+    },
+    {
+      "id": "b0d7d90e3d7a",
+      "title": "多只宽基ETF成交大幅放量 公募基金震荡行情中积极布局",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612053948152173.html",
+      "official": false
+    },
+    {
+      "id": "522c35fa6e37",
+      "title": "首批15只场外股债恒定比例指数基金正式上报 为保险、理财等中长期资金提供标准化配置工具",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612053948139953.html",
+      "official": false
+    },
+    {
+      "id": "c47cfef51741",
+      "title": "公募机构密集披露自购公告 基金看好权益资产中长期价值",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612053948144811.html",
+      "official": false
+    },
+    {
+      "id": "2c82082e37e0",
+      "title": "MarketWatch：贸易政策｜You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "summary": "英文摘要：Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "why_it_matters": "贸易政策变化可能传导至企业成本、供应链和跨市场风险偏好。",
+      "region": "美股",
+      "asset_types": [
         "股票",
         "基金",
         "ETF"
       ],
-      "published_at": "2026-11-27T12:00+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "中国证监会",
-      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7673465/content.shtml",
-      "official": true
-    },
-    {
-      "id": "5ba6ac50a2e4",
-      "title": "CNBC：IPO与融资｜Anthropic rises 8%, closing above $111.50 debut price",
-      "summary": "英文摘要：The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T05:40+08:00",
-      "importance": 2,
-      "market_tone": "偏积极",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-      "official": false
-    },
-    {
-      "id": "2def1dfc1fec",
-      "title": "CNBC：并购重组｜Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "summary": "英文摘要：At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T05:37+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "official": false
-    },
-    {
-      "id": "974522bb477d",
-      "title": "MarketWatch：市场与交易｜Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-      "summary": "英文摘要：A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-04T05:33+08:00",
+      "published_at": "2026-12-05T10:02+08:00",
       "importance": 2,
       "market_tone": "中性",
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
       "official": false
     },
     {
-      "id": "c47be752b067",
-      "title": "MarketWatch：市场与交易｜Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
-      "summary": "英文摘要：Investor overconfidence may signal the top of a bull market",
+      "id": "aa268be4ed1a",
+      "title": "MarketWatch：市场与交易｜The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "summary": "英文摘要：Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
       "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
       "region": "美股",
       "asset_types": [
@@ -410,17 +429,35 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-04T05:29+08:00",
+      "published_at": "2026-12-05T07:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "dd199dc81505",
+      "title": "MarketWatch：市场与交易｜Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "summary": "英文摘要：The company says senior leaders “failed to set an appropriate tone.”",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-05T07:08+08:00",
       "importance": 2,
       "market_tone": "偏谨慎",
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
       "official": false
     },
     {
-      "id": "18beffaadd32",
-      "title": "MarketWatch：市场与交易｜How Warren Buffett’s stock-selection strategy can live forever",
-      "summary": "英文摘要：Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
+      "id": "6eca4d497704",
+      "title": "CNBC：市场与交易｜CFTC finalizes rules for reviewing prediction-market event contracts",
+      "summary": "英文摘要：The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
       "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
       "region": "美股",
       "asset_types": [
@@ -428,87 +465,34 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-04T04:36+08:00",
+      "published_at": "2026-12-05T05:05+08:00",
       "importance": 2,
       "market_tone": "中性",
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
       "official": false
     },
     {
-      "id": "d106ebd14028",
-      "title": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判",
-      "summary": "据悉Waymo正就约1400亿美元估值的要约收购进行谈判。",
-      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T03:38+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612043946966224.html",
-      "official": false
-    },
-    {
-      "id": "bd280e28a2f6",
-      "title": "半导体并购两重天：高景气赛道估值坚挺 长尾标的大幅折价",
-      "summary": "近日，艾为电子公布重组预案，拟以“发行股份+现金”收购钰泰半导体——这是11月以来A股半导体市场密集披露的又一起并购。半导体交易两端面貌迥异：一端是资本化受挫的标的折价并入上市公司，另一端是尽调做足却因条款谈不拢而终止。价格同样双向分化：不少半导体中尾部标的较前轮估值打5—7折，AI算力、光模块等高景气赛道估值坚挺，国产化率不足10%的半导体前沿细分赛道仍有高溢价。",
-      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-04T02:00+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612043946961492.html",
-      "official": false
-    },
-    {
-      "id": "13145b56b9ed",
-      "title": "恒生科技指数成份股扩容下周一生效 向“互联网科技+硬科技”并行格局切换",
-      "summary": "恒生科技指数作为港股市场科技类旗舰指数，其发布以来最大幅度的成份股调整即将生效。本次调整一次性新增20只成份股，由于该指数背后有超过千亿港元的被动资金跟踪，且纳入的多只硬科技标的最近几个月股价剧烈波动，调整受到市场高度关注。业内人士认为，本次调整短期是再平衡窗口，不是方向性拐点；长期来看，则是指数底层画像的重构，利于提升市场广度及全球被动资金的配置意愿。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-04T01:59+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612043946961558.html",
-      "official": false
-    },
-    {
-      "id": "29a6a3a9df49",
-      "title": "南向资金净买逾12亿港元 净买入小米集团-W逾4亿港元",
-      "summary": "【南向资金净买逾12亿港元 净买入小米集团-W逾4亿港元】南向十大成交股中，小米集团-W、智谱、康方生物分别获净买入4.23亿港元、3.47亿港元、3.21亿港元。建设银行、华虹宏力、中芯国际分别遭净卖出3.64亿港元、3.54亿港元、2.72亿港元。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "id": "84d316ec7232",
+      "title": "南向资金净买近38亿港元 净买入盈富基金近44亿港元",
+      "summary": "【南向资金净买近38亿港元 净买入盈富基金近44亿港元】南向十大成交股中，盈富基金、MINIMAX-W、腾讯控股分别获净买入43.74亿港元、7.65亿港元、6.08亿港元。中芯国际、华虹宏力、美团-W分别遭净卖出12.79亿港元、7.22亿港元、4.58亿港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
       "region": "港股",
       "asset_types": [
-        "股票",
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-03T17:36+08:00",
+      "published_at": "2026-12-04T17:35+08:00",
       "importance": 2,
       "market_tone": "中性",
       "source_name": "哈富证券",
-      "source_url": "https://finance.eastmoney.com/a/202612033946606962.html",
+      "source_url": "https://finance.eastmoney.com/a/202612043947750520.html",
       "official": false
     },
     {
-      "id": "a673aa005a01",
-      "title": "12月3日港股收盘：恒指跌0.56% 恒生科技指数跌0.64%",
-      "summary": "【12月3日港股收盘：恒指跌0.56% 恒生科技指数跌0.64%】恒生指数收报22536.62点，跌126.73点，跌幅0.56%；恒生科技指数收报3517.81点，跌22.54点，跌幅0.64%。恒生指数成分股中老铺黄金、友邦保险、药明康德涨幅居前，理想汽车-W、蒙牛乳业、美团-W跌幅靠前。",
+      "id": "b9ee2cba42ef",
+      "title": "12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股",
+      "summary": "【12月4日港股收盘：恒指跌1.17% 宁德时代领跌成分股】恒生指数收报22272.52点，跌264.1点，跌幅1.17%；恒生科技指数收报3469.14点，跌48.67点，跌幅1.38%。恒生指数成分股中美的集团、海尔智家、华润啤酒涨幅居前，宁德时代、新东方-S、洛阳钼业跌幅靠前。",
       "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
       "region": "港股",
       "asset_types": [
@@ -516,29 +500,45 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-03T16:10+08:00",
+      "published_at": "2026-12-04T16:10+08:00",
       "importance": 2,
       "market_tone": "中性",
       "source_name": "东方财富Choice数据",
-      "source_url": "https://finance.eastmoney.com/a/202612033946532260.html",
+      "source_url": "https://finance.eastmoney.com/a/202612043947680782.html",
       "official": false
     },
     {
-      "id": "adba2c5d8622",
-      "title": "港股午评：恒生指数跌0.84% 恒生科技指数跌0.69%",
-      "summary": "【港股午评：恒生指数跌0.84% 恒生科技指数跌0.69%】港股午间收盘，恒生指数跌0.84%，恒生科技指数跌0.69%。大型科网股走低，美团、小米集团、百度集团跌逾2%，阿里巴巴、腾讯控股跌超1%。生物科技股走强，药捷安康涨近30%，天辰生物涨逾13%，康方生物涨近9%。芯片股多数上涨，芯智控股涨逾8%，华虹宏力、中芯国际涨近3%。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "id": "c5d27702e0e0",
+      "title": "16次提及“有信心”！蔚来李斌回应全年盈利目标 透露多款重磅车型规划",
+      "summary": "“全年盈利的目标还是非常有信心实现的。”在近日召开的媒体沟通会上，蔚来创始人、董事长兼CEO李斌向中国基金报等媒体表示。自2025年第四季度首次季度盈利以来，蔚来已连续四个季度盈利，但2026年第四季度的指引是营收、交付量同比下降，一度引发资本市场担忧。“我们股价这两天有点压力也合理，2026年第四季度展望就在那儿。”李斌表示，蔚来不会因为资本市场短期变化而忽略经营实质。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
       "region": "港股",
       "asset_types": [
-        "股票",
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-03T12:10+08:00",
+      "published_at": "2026-12-04T15:34+08:00",
       "importance": 2,
-      "market_tone": "偏积极",
-      "source_name": "哈富证券",
-      "source_url": "https://finance.eastmoney.com/a/202612033946396611.html",
+      "market_tone": "中性",
+      "source_name": "中国基金报",
+      "source_url": "https://finance.eastmoney.com/a/202612043947651295.html",
+      "official": false
+    },
+    {
+      "id": "c25ea6f85b83",
+      "title": "亚太市场突现大调整！宽基ETF再度异动 发生了什么？",
+      "summary": "【亚太市场突现大调整！宽基ETF再度异动 发生了什么？】综合市场观点，全球股市的急转直下或与OpenAI营收\"爆雷\"、黄仁勋听证会升级、美联储加息预期及币圈崩盘有关，而A股还面临纳斯达克即将“5x23”交易带来的不确定性影响。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:15+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富研究中心",
+      "source_url": "https://finance.eastmoney.com/a/202612043947535570.html",
       "official": false
     }
   ],
