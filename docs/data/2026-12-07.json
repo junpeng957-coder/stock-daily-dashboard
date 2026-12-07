@@ -1,0 +1,532 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:47+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月07日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 29 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 7 条来自监管机构、交易所或央行。重点集中在监管政策、利率与通胀、公司业绩。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 9,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "293544703763",
+      "title": "美国证监会：监管政策｜SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T19:47+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "official": true
+    },
+    {
+      "id": "7b381b06ab42",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "official": true
+    },
+    {
+      "id": "95c3c77e1c14",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "official": true
+    },
+    {
+      "id": "85e47cd61dac",
+      "title": "美国证监会：公司业绩｜SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "summary": "英文摘要：The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T02:15+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "official": true
+    },
+    {
+      "id": "417d850b7ce1",
+      "title": "美国证监会：监管政策｜SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-02T05:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "official": true
+    },
+    {
+      "id": "bd9e0ab39fbb",
+      "title": "「北向互換通」 新增FDR007人民幣利率互換合約",
+      "summary": "香港交易所发布与“利率与通胀”相关的新信息。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-11-30T15:53+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261130news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "26a6531e0d0d",
+      "title": "非农数据爆冷，特朗普喊话降息！黄金概念股大涨，株冶集团涨停",
+      "summary": "据21财经雷达，12月7日，A股贵金属板块在弱势大盘中逆市走强，合百集团（000417.SZ）与株冶集团（600961.SH）强势涨停，晓程科技、赤峰黄金、招金黄金、山金国际等跟涨。这轮反弹的直接推手，是上周五意外转负的美国就业数据。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:34+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612073948777394.html",
+      "official": false
+    },
+    {
+      "id": "a8532cac7d72",
+      "title": "资管周报：11月银行理财或缩水近万亿，活钱理财迎新规约束；产品精准分级呼声日盛",
+      "summary": "热点导读11月银行理财或缩水近万亿，理财经理遭遇\"话术失效\"，机构判断12月市场偏向修复11月现管类理财费率优惠公告超400条，规模半月增1415亿元银行理财子重启\"活钱\"布局之际迎新规约束中低风险理财和债基也不“稳”了，产品精准分级呼声日盛加息预期升温，美元定存冲高至4.3%！",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:27+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612073948774830.html",
+      "official": false
+    },
+    {
+      "id": "182479666ced",
+      "title": "现货黄金盘中一度升破3800美元/盎司，贵金属概念强势拉升|异动情报",
+      "summary": "12月7日，贵金属盘中上涨3.22%，相关成分股中，山金国际（000975）上涨5.75%，晓程科技（300139）上涨4.57%，赤峰黄金（600988）上涨4.52%，四川黄金（001337）上涨3.90%，西部黄金（601069）上涨3.75%。消息面上，12月7日，美联储大幅加息预期降温，现货黄金盘中一度升破3800美元/盎司。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:23+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612073948772241.html",
+      "official": false
+    },
+    {
+      "id": "b9135e90e6e0",
+      "title": "农行阿勒泰一八四团支行被罚25万，涉信贷业务管理不到位",
+      "summary": "蓝鲸新闻12月5日讯，近日，阿勒泰金融监管分局发布行政处罚决定书，剑指中国农业银行股份有限公司阿勒泰一八四团支行及相关责任人。罚单显示，中国农业银行股份有限公司阿勒泰一八四团支行的主要违法违规行为是：信贷业务管理不到位。针对上述违法行为，阿勒泰金融监管分局对中国农业银行股份有限公司阿勒泰一八四团支行罚款25万元；对徐亮警告。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:21+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612073948772178.html",
+      "official": false
+    },
+    {
+      "id": "cd501a473587",
+      "title": "重庆银行原党委副书记、行长冉海陵被开除党籍",
+      "summary": "蓝鲸新闻12月5日讯，近日，中央纪委国家监委网站发布通报，据重庆市纪委监委消息：经重庆市委批准，重庆市纪委监委对重庆银行股份有限公司原党委副书记、行长冉海陵严重违纪违法问题进行了立案审查调查。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:21+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612073948772058.html",
+      "official": false
+    },
+    {
+      "id": "895d6cf981b4",
+      "title": "人民财险万载支公司汽车服务广场营销服务部被罚10万，涉欺骗投保人等",
+      "summary": "蓝鲸新闻12月5日讯，近日，国家金融监督管理总局宜春监管分局发布行政处罚决定书，剑指中国人民财产保险股份有限公司万载支公司汽车服务广场营销服务部及相关责任人。罚单显示，中国人民财产保险股份有限公司万载支公司汽车服务广场营销服务部的主要违法违规行为是：欺骗投保人、被保险人；给予被保险人保险合同约定以外的利益。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:21+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612073948771952.html",
+      "official": false
+    },
+    {
+      "id": "39acf863e4dd",
+      "title": "人民财险德阳分公司被罚1万，涉未严格执行内控制度",
+      "summary": "蓝鲸新闻12月7日讯，近日，国家金融监督管理总局德阳监管分局发布行政处罚决定书，剑指中国人民财产保险股份有限公司德阳市分公司及相关责任人。罚单显示，中国人民财产保险股份有限公司德阳市分公司的主要违法违规行为是：未严格执行内控制度。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:21+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612073948771842.html",
+      "official": false
+    },
+    {
+      "id": "40eebcca653d",
+      "title": "海信家电被责令改正，涉会计核算等不规范",
+      "summary": "蓝鲸新闻12月7日讯，近日，青岛证监局发布行政监管措施决定书，剑指海信家电集团股份有限公司。决定书显示，海信家电存在以下情形：应收票据会计核算不规范，与集团财务公司业务往来管理不规范，公司治理不规范。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T11:21+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612073948772360.html",
+      "official": false
+    },
+    {
+      "id": "f599b8dbba35",
+      "title": "CNBC：利率与通胀｜AI is changing the labor market — even if it’s not killing jobs",
+      "summary": "英文摘要：AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-06T23:06+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "official": false
+    },
+    {
+      "id": "529d164107af",
+      "title": "美国证监会：IPO与融资｜SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-04T21:55+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "official": true
+    },
+    {
+      "id": "23e25fef4a14",
+      "title": "晚报丨美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动",
+      "summary": "美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-04T18:42+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612043947797010.html",
+      "official": false
+    },
+    {
+      "id": "e5077ed35125",
+      "title": "何小鹏：人形机器人定价将超30万元 利润率是汽车业务的四倍",
+      "summary": "【何小鹏：人形机器人定价将超30万元 利润率是汽车业务的四倍】12月3日，北京商报记者从小鹏集团获悉，小鹏集团董事长兼CEO何小鹏近期表示，小鹏的人形机器人定价将超过30万元人民币，其利润率可能在50%左右，几乎是汽车业务利润率的四倍。何小鹏预测，未来3—5年，小鹏人形机器人业务的利润有望超过汽车业务。按目前生产计划，约98%的机器人将供外部商业合作伙伴使用。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T11:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "北京商报",
+      "source_url": "https://finance.eastmoney.com/a/202612033946384954.html",
+      "official": false
+    },
+    {
+      "id": "28df8453d86d",
+      "title": "早报丨特朗普称美不再寻求与伊达成协议；“股神”巴菲特逝世，享年96岁；英伟达GTC大会发布多项AI领域进展、特朗普考虑让美国政府入股；迈威尔科技、Credo Technology绩后下跌；赛富时、Snowflake盘后发业绩",
+      "summary": "特朗普称美不再寻求与伊达成协议；“股神”巴菲特逝世，享年96岁；英伟达GTC大会发布多项AI领域进展、特朗普考虑让美国政府入股；迈威尔科技、Credo Technology绩后下跌；赛富时、Snowflake盘后发业绩。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-02T08:39+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612023944895324.html",
+      "official": false
+    },
+    {
+      "id": "582b4bb0d364",
+      "title": "【视频直播】蔚来2026年第三季度业绩电话会",
+      "summary": "蔚来在港交所公告，2026年第三季度的收入总额为人民币339.546亿元（50.645亿美元），较2025年第三季度增长55.8%、较2026年第二季度增长5.7%。2026年第三季度的净亏损为人民币0.328亿元（0.049亿美元），而2025年第三季度的净亏损为人民币34.805亿元、2026年第二季度的净亏损为人民币5.280亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-01T20:00+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612013944237845.html",
+      "official": false
+    },
+    {
+      "id": "39ff4ad2ed30",
+      "title": "MarketWatch：市场与交易｜Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "summary": "英文摘要：Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T10:37+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "c6185224a870",
+      "title": "新股招股丨「户外服饰品牌」坦博尔启动招股，拟12月15日上市，一手认购金额5555.47港元",
+      "summary": "坦博尔(02437.HK)发布公告，于12月7日-12月10日招股，公司拟全球发售约5576.8万股股份，预期将于12月15日上市。公司概况公司是中国成熟的专业户外服饰品牌。公司的产品满足滑雪、登山和徒步等各种自然环境活动需求，以及郊游、公园休闲和通勤等城市场景。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-07T08:29+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612073948678173.html",
+      "official": false
+    },
+    {
+      "id": "d59984cecdfe",
+      "title": "早报丨AI巨头称密码学发现不构成即时威胁，加密周末集体回暖 ；美国司法部长再度表态支持英伟达，称目前没有公司或黄仁勋犯罪的证据；美股23小时交易时代开启，恒生科技指数扩容",
+      "summary": "AI巨头称密码学发现不构成即时威胁，加密周末集体回暖 ；美国司法部长再度表态支持英伟达，称目前没有公司或黄仁勋犯罪的证据；美股23小时交易时代开启，恒生科技指数扩容。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T08:06+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612073948668812.html",
+      "official": false
+    },
+    {
+      "id": "fb786d820d43",
+      "title": "新股定价丨贝斯特材今日上市，获2869.46倍认购，每股定价6.25港元，一手中签率1%",
+      "summary": "贝斯特材(03707.HK)公布配发结果，每股定价6.25港元，共发行3999.9万股股份，每手500股，今日正式上市。公开发售阶段微贝斯特材获2869.46倍认购，公开发售的发售股份最终数目为400万股股份，占发售股份总数的约10%。合共接获约85207份有效申请，受理申请数目约8000份，申购一手获配发股份占所申请股份总数的概约百分比为1%。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-07T08:01+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612073948678226.html",
+      "official": false
+    },
+    {
+      "id": "9923615cd129",
+      "title": "新股定价丨袁记食品今日上市，获逾22倍认购，每股定价24.48港元，一手中签率10.01%",
+      "summary": "袁记食品(03364.HK)公布配发结果，每股定价24.48港元，共发行1631.23万股股份，每手100股，今日正式上市。公开发售阶段袁记食品获22.56倍认购，公开发售的发售股份最终数目为163.13万股股份，占发售股份总数的约10%。合共接获约15360份有效申请，受理申请数目约4037份，申购一手获配发股份占所申请股份总数的概约百分比为10.01%。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-07T07:51+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612073948663666.html",
+      "official": false
+    },
+    {
+      "id": "653d8e23fc2c",
+      "title": "CNBC：市场与交易｜Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "summary": "英文摘要：In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T04:36+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "official": false
+    },
+    {
+      "id": "6d73d6b1dc96",
+      "title": "MarketWatch：市场与交易｜Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "summary": "英文摘要：MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T01:32+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "f87de6d6dfff",
+      "title": "CNBC：市场与交易｜U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "summary": "英文摘要：Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-06T22:19+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "official": false
+    },
+    {
+      "id": "676c84c87c36",
+      "title": "钟睒睒捐赠市值100亿元农夫山泉股票 赠与基金会建设钱塘大学",
+      "summary": "12月4日，农夫山泉（09633）在港交所公告，公司接获控股股东养生堂有限公司（简称“养生堂”）通知，养生堂已于2026年12月4日与杭州市钱塘教育基金会签署捐赠协议，将其直接持有的公司约2.51亿股H股股份捐赠予钱塘教育基金会。养生堂由公司董事长、执行董事兼总经理钟睒睒全资拥有。按协议签署日前一交易日收盘价计算，该批股份市值约116.85亿港元，折合人民币约100亿元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-06T08:50+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612063948484811.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
