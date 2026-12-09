@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月09日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 7 条来自监管机构、交易所或央行。重点集中在公司业绩、监管政策、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "44bc0dfa00f5",
+      "title": "美国证监会：监管政策｜SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T20:10+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "official": true
+    },
+    {
+      "id": "c250125c526b",
+      "title": "美国证监会：监管政策｜SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T01:58+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "official": true
+    },
+    {
+      "id": "55a7053d5f64",
+      "title": "美国证监会：公司业绩｜SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to A",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T01:09+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "official": true
+    },
+    {
+      "id": "293544703763",
+      "title": "美国证监会：监管政策｜SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T19:47+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "official": true
+    },
+    {
+      "id": "7b381b06ab42",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "official": true
+    },
+    {
+      "id": "95c3c77e1c14",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "official": true
+    },
+    {
+      "id": "85e47cd61dac",
+      "title": "美国证监会：公司业绩｜SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "summary": "英文摘要：The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-03T02:15+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "official": true
+    },
+    {
+      "id": "13949234d20f",
+      "title": "上海谊众：紫杉醇胶束针对胰腺癌的临床试验入组工作已接近尾声",
+      "summary": "【上海谊众：紫杉醇胶束针对胰腺癌的临床试验入组工作已接近尾声】上海谊众在12月9日举行的2026年第三季度业绩说明会上表示，紫杉醇胶束针对乳腺癌、胰腺癌的III期临床试验正常推进。其中，针对胰腺癌的临床试验入组工作已接近尾声，预计将在明年下半年申报。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:59+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "人民财讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093951083249.html",
+      "official": false
+    },
+    {
+      "id": "8e05696230ce",
+      "title": "宁德时代(03750)盘中跌超4%",
+      "summary": "12月9日，宁德时代盘中跌超4%，截至发稿，跌2.77%，报287.60港元，成交额10.01亿港元。消息面上，花旗最新报告指出，该行上周与中国电池供应链业界交流后发现，多数业界人士对2027年锂需求前景仍偏淡。花旗自两个月前已预期电池价格将于2027年进入下行周期，市场预期亦已转弱，尤其在宁德时代2026年第三季度业绩逊色及11月下调生产计划之后。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:58+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612093951085932.html",
+      "official": false
+    },
+    {
+      "id": "31143f0e075b",
+      "title": "今创集团：四季度景气度有望保持稳健",
+      "summary": "今创集团在12月9日举行的2026年第三季度业绩说明会上表示，公司目前订单稳定，四季度公司景气度有望保持稳健。公司前三季度“减收增利”主要原因系持续出清亏损及低效业务影响，集中资源深耕核心优质业务，同时持续强化全流程精细化管控，降本增效成果持续释放。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:53+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "人民财讯",
+      "source_url": "https://finance.eastmoney.com/a/202612093951084067.html",
+      "official": false
+    },
+    {
+      "id": "177fac4596c7",
+      "title": "龙蟠科技：公司订单已覆盖至今年四季度，预计产能利用率将维持高位",
+      "summary": "龙蟠科技在2026年第三季度业绩说明会上表示，当前行业供需偏紧、公司在手订单饱满，加工利润保持稳健，公司依托差异化产品与头部客户维持较好的盈利水平。公司订单已覆盖至今年四季度，预计公司产能利用率将维持高位。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:52+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612093951083072.html",
+      "official": false
+    },
+    {
+      "id": "a303aabbb5b7",
+      "title": "货拉拉：宁波、金华两地部分搬家小哥涉嫌利用平台垫付规则骗取公司资金，已报案",
+      "summary": "12月9日，据廉正货拉拉消息，近期，廉正中心根据举报线索调查发现，宁波、金华两地部分搬家小哥涉嫌利用平台垫付规则骗取公司资金，相关行为已符合刑事案件特征。日前，公司已分别向宁波、义乌公安机关报案，涉案人员已被依法采取刑事强制措施，案件进入司法程序。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T14:52+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612093951086888.html",
+      "official": false
+    },
+    {
+      "id": "6859d4d58107",
+      "title": "斗鱼：第三季度总收入7.71亿元",
+      "summary": "中证报中证网讯（记者王辉）12月8日，斗鱼发布2026年第三季度未经审计的财务报告。第三季度，公司总收入7.71亿元，同比小幅下降；当季公司毛利润为1.16亿元，毛利率为15%，实现同比提升；第三季度，斗鱼创新业务、广告及其他收入3.15亿元，占总收入的40.8%，已成长为平台稳健的营收支撑。斗鱼CEO任思敏表示：“第三季度，用户消费走弱，行业竞争加剧，使我们的收入持续承压。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:52+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "中国证券报·中证网",
+      "source_url": "https://finance.eastmoney.com/a/202612093951087740.html",
+      "official": false
+    },
+    {
+      "id": "e7ef8e67bafa",
+      "title": "龙蟠科技：截至三季度末磷酸铁锂产能利用率约110.8%",
+      "summary": "人民财讯12月9日电，龙蟠科技在12月9日举行的2026年第三季度业绩说明会上表示，截至三季度末，公司磷酸铁锂的产能利用率约110.8%。公司已与多家电池厂签订长协，会结合在手订单以及在建产能爬坡进展安排出货。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:50+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "证券时报网",
+      "source_url": "https://finance.eastmoney.com/a/202612093951082998.html",
+      "official": false
+    },
+    {
+      "id": "13741eef118d",
+      "title": "沃格光电：湖北通格微今年产品打样需求量较去年明显提升",
+      "summary": "沃格光电在2026年第三季度业绩说明会上表示，湖北通格微今年产品打样需求量较去年明显提升，受产品打样节奏及收入确认时点影响，上半年收入同比下降较多，部分打样收入年底正在验收中。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-09T14:47+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612093951080222.html",
+      "official": false
+    },
+    {
+      "id": "5b9b22e95689",
+      "title": "CNBC：利率与通胀｜China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "summary": "英文摘要：China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T12:59+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "official": false
+    },
+    {
+      "id": "7d110514a15e",
+      "title": "CNBC：利率与通胀｜Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "summary": "英文摘要：Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T11:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "official": false
+    },
+    {
+      "id": "a19d18b15dfb",
+      "title": "早报丨市场料12月加息25个基点，明年预测与声明措辞成焦点；英伟达逼近10Q提交最后期限，普华永道被爆考虑辞任审计师；“大空头”伯里披露做空网安股龙头",
+      "summary": "市场料12月加息25个基点，明年预测与声明措辞成焦点；英伟达逼近10Q提交最后期限，普华永道被爆考虑辞任审计师；“大空头”伯里披露做空网安股龙头。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T08:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093950678118.html",
+      "official": false
+    },
+    {
+      "id": "753ea10fff0d",
+      "title": "CNBC：监管政策｜401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "summary": "英文摘要：The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T03:59+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "official": false
+    },
+    {
+      "id": "8e4721b6eb35",
+      "title": "CNBC：监管政策｜Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "summary": "英文摘要：Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T01:13+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "official": false
+    },
+    {
+      "id": "405d505e2b0d",
+      "title": "CNBC：利率与通胀｜Fed survey: After a December hike, inflation worries point to another one by spring",
+      "summary": "英文摘要：Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T22:32+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "official": false
+    },
+    {
+      "id": "25119439b755",
+      "title": "香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持",
+      "summary": "【香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持】香港交易所今天宣布，计划与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。新合约拟于2027年下半年推出，待监管批准。合约标的是纯度不低于99.99%的1公斤金锭。该合约计划在香港交易所旗下的香港期货交易所（香港期交所）交易，支持收市后交易及假期交易。实物交割将通过上海黄金交易所的黄金账户系统及其国际板的指定金库进行。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T16:36+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612073948926013.html",
+      "official": false
+    },
+    {
+      "id": "23e25fef4a14",
+      "title": "晚报丨美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动",
+      "summary": "美国11月非农今晚21:30公布；美股下周迈入23小时交易时代；机构警示量子威胁；黄仁勋再次离职概率飙升；OpenAI回应营收不及预期：产业经济潜力仍在早期；MiniMax新模型引发股价大波动。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-04T18:42+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "哈富证券",
+      "source_url": "https://finance.eastmoney.com/a/202612043947797010.html",
+      "official": false
+    },
+    {
+      "id": "a063be330dec",
+      "title": "港股午评：恒生指数跌1.01% 恒生科技指数跌1.40%",
+      "summary": "【港股午评：恒生指数跌1.01% 恒生科技指数跌1.40%】港股午间收盘，恒生指数跌1.01%，恒生科技指数跌1.40%。内房股集体走低，华润置地跌超12%，建发国际集团跌超8%，中国金茂跌逾7%。汽车股普跌，理想汽车跌近6%，比亚迪股份跌逾4%，小鹏集团、蔚来跌超3%。光通信、PCB概念跌幅居前，景旺电子跌8%，中际旭创跌逾7%，广合科技、建滔积层板、剑桥科技跌逾4%，长飞光纤光缆跌近4%。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T12:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093951024663.html",
+      "official": false
+    },
+    {
+      "id": "18013141c16c",
+      "title": "港交所“出清”动真格：年内逾50家公司退市 超7成为强制摘牌",
+      "summary": "进入四季度以来，港股退市机制与强化监管正在加速发挥出清作用。据港交所最新月报显示，截至2026年11月30日，年内已有52家港股公司退市，其中39家被强制取消上市地位，已超过2025年全年的31家。综合来看，港股对不符合继续上市要求的发行人正在形成更加明确的退出机制，而有三类公司正成为清理重点。首先是长期停牌、补救期届满者。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T18:50+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612083950186227.html",
+      "official": false
+    },
+    {
+      "id": "a580c397c4e1",
+      "title": "晚报丨英伟达10-Q撞上美联储议息，48小时迎三件大事；黄仁勋明年底前离职概率近五成；工业和信息化部召开新一代通信网建设推进会；冈拉克：长期利率易涨难跌，继续增持黄金；AMD收购机器人仿真软件企业",
+      "summary": "英伟达10-Q撞上美联储议息，48小时迎三件大事；黄仁勋明年底前离职概率近五成；工业和信息化部召开新一代通信网建设推进会；冈拉克：长期利率易涨难跌，继续增持黄金；AMD收购机器人仿真软件企业。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T18:36+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612083950164053.html",
+      "official": false
+    },
+    {
+      "id": "a3b5ebaf90c0",
+      "title": "南向资金净买逾98亿港元 净买入盈富基金逾40亿港元",
+      "summary": "【南向资金净买逾98亿港元 净买入盈富基金逾40亿港元】南向十大成交股中，盈富基金、恒生中国企业、MINIMAX-W分别获净买入40.26亿港元、13.13亿港元、4.58亿港元。智谱、百度集团-W、小米集团-W分别遭净卖出9.91亿港元、5.14亿港元、3.12亿港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T18:17+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612083950157554.html",
+      "official": false
+    },
+    {
+      "id": "ec6709b464f9",
+      "title": "世界黄金协会测算：中国黄金储备有望跃居全球第三",
+      "summary": "随着中国央行持续增持黄金，有机构测算中国的黄金储备规模大概率已经超越法国和意大利，成为全球第三大黄金储备国，仅低于美国和德国。中国黄金储备升至全球第三自2022年起，中国就一直是黄金储备的积极买家。截至今年11月，中国央行已经连续25个月增持黄金储备，持续推进储备资产多元化，同时也提振了国内黄金投资市场情绪。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T16:29+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612083950064476.html",
+      "official": false
+    },
+    {
+      "id": "7b48cae232d0",
+      "title": "华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名",
+      "summary": "【华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名】华尔街投行伯恩斯坦在最新报告表示，其认为中国人工智能基础设施投资正进入加速阶段，布局中国AI股票的时机已经到来。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T16:25+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612083950063554.html",
+      "official": false
+    },
+    {
+      "id": "cb8dd053a40b",
+      "title": "12月8日港股收盘：恒指涨0.9% 药明生物领涨成分股",
+      "summary": "【12月8日港股收盘：恒指涨0.9% 药明生物领涨成分股】恒生指数收报22552.78点，涨200.92点，涨幅0.9%；恒生科技指数收报3548.75点，涨46.58点，涨幅1.33%。恒生指数成分股中药明生物、龙湖集团、药明康德涨幅居前，宁德时代、理想汽车-W、蒙牛乳业跌幅靠前。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T16:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富Choice数据",
+      "source_url": "https://finance.eastmoney.com/a/202612083950047227.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
