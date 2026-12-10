@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:48+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月10日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 6 条来自监管机构、交易所或央行。重点集中在监管政策、公司业绩、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "44bc0dfa00f5",
+      "title": "美国证监会：监管政策｜SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T20:10+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "official": true
+    },
+    {
+      "id": "c250125c526b",
+      "title": "美国证监会：监管政策｜SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T01:58+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "official": true
+    },
+    {
+      "id": "55a7053d5f64",
+      "title": "美国证监会：公司业绩｜SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to A",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T01:09+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "official": true
+    },
+    {
+      "id": "293544703763",
+      "title": "美国证监会：监管政策｜SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T19:47+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "official": true
+    },
+    {
+      "id": "7b381b06ab42",
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "official": true
+    },
+    {
+      "id": "95c3c77e1c14",
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-04T12:00+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "official": true
+    },
+    {
+      "id": "e4050ba37b9c",
+      "title": "顺丰道歉只是起点，“货到付款”骗局的通道早该堵上了丨资本局评论",
+      "summary": "85岁老人，107个货到付款快递，4万多养老钱只剩3.33元……这起代收货款风波由顺丰引爆，往深看，这是整个快递代收货款模式被彻底摊开的第一道口子，顺丰道歉只是起点。细看顺丰的回应，写得很长，道歉、表态、处罚、承诺整改一样不少。顺丰还表示，已建立与反诈中心的常态化线索对接机制，今年以来移交了298条线索，协助抓了130多人。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T18:41+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "红星资本局",
+      "source_url": "https://finance.eastmoney.com/a/202612103952447531.html",
+      "official": false
+    },
+    {
+      "id": "4ff448069af7",
+      "title": "香港海洋公园：上一财年总收入同比减少7.57%，大熊猫主题产品收入逆势增长",
+      "summary": "12月9日，香港海洋公园公司公布截至2026年6月30日的2025至2026财政年度业绩。财务数据显示，报告期内香港海洋公园公司实现收入约11.906亿港元，同比减少7.57%；年度亏损约3.85亿港元，同比增亏40.15%。香港海洋公园表示，报告期内受市民北上、外游及网上消费等结构性市场转变影响，本地客消费持续放缓，为公园带来挑战。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:40+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612103952448792.html",
+      "official": false
+    },
+    {
+      "id": "6232ec1de2ba",
+      "title": "永太科技：部分电子氟化液产品已完成头部半导体客户验证",
+      "summary": "【永太科技：部分电子氟化液产品已完成头部半导体客户验证】永太科技(002326.SZ)发布投资者关系活动记录表公告，公司部分电子氟化液产品已完成头部半导体客户验证，并在半导体温控、工业润滑、液冷等场景实现小批量订单供货。该业务目前年营收为数千万元级别，处于商业化初期。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:37+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612103952440759.html",
+      "official": false
+    },
+    {
+      "id": "cac6aad101be",
+      "title": "永太科技：部分氟化液产品已完成头部半导体客户验证，逐步提升业务收入贡献",
+      "summary": "21财经12月10日电，永太科技在投资者关系活动中表示，公司部分氟化液产品已完成头部半导体客户验证，并在半导体温控、工业润滑、液冷等场景实现小批量订单供货。目前，该业务年营收为数千万元级别，在公司整体营收中占比相对较小，仍处于商业化初期。公司将以已有供货产品为基础，持续推进其他型号的测试、供应商准入及应用拓展，逐步提升业务收入贡献。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:37+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "南方财经网",
+      "source_url": "https://finance.eastmoney.com/a/202612103952448948.html",
+      "official": false
+    },
+    {
+      "id": "b31e3f533798",
+      "title": "智度股份：海外业务利润贡献以及国内业务控本增效",
+      "summary": "21财经12月10日电，智度股份在投资者关系活动中表示，今年前三季度业绩增长主要得益于海外业务利润贡献以及国内业务控本增效，主动收缩低毛利订单，此外，公司出售参股公司股权产生投资收益。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:33+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "南方财经网",
+      "source_url": "https://finance.eastmoney.com/a/202612103952443726.html",
+      "official": false
+    },
+    {
+      "id": "5eb357ea9fc2",
+      "title": "建行三明两家支行各被罚30万，涉贷前调查不到位等",
+      "summary": "蓝鲸新闻12月10日讯，近日，三明金融监管分局发布行政处罚决定书，剑指中国建设银行股份有限公司沙县扬帆支行、大田支行及相关责任人。罚单显示，中国建设银行股份有限公司沙县扬帆支行的主要违法违规行为是：购车分期业务贷前调查不到位；大田支行的主要违法违规行为是：信用卡分期业务管理不到位。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T18:30+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612103952436580.html",
+      "official": false
+    },
+    {
+      "id": "4a4a3a7ab866",
+      "title": "工行浙江分行被罚49万，涉违反金融统计管理规定",
+      "summary": "蓝鲸新闻12月10日讯，近日，中国人民银行浙江省分行发布行政监管措施决定书，剑指中国工商银行股份有限公司浙江省分行。决定书显示，中国工商银行股份有限公司浙江省分行存在以下情形：违反金融统计管理规定。针对上述违法行为，中国人民银行浙江省分行对中国工商银行股份有限公司浙江省分行处49万元罚款。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T18:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "蓝鲸财经",
+      "source_url": "https://finance.eastmoney.com/a/202612103952436135.html",
+      "official": false
+    },
+    {
+      "id": "69147da2abf2",
+      "title": "西藏金融监管局：指导保险机构优化旅游险在线购买流程，简化理赔流程",
+      "summary": "北京商报讯（记者李秀梅）12月10日，西藏金融监管局表示，该局扎实做好金融“五篇大文章”，聚焦养老、旅游需求，推动西藏专属养老年金、旅游保险创新落地。一是精准研判需求，明确“因地制宜”开发方向。立足西藏人均预期寿命低于全国平均寿命的实际，找准通用养老年金产品高原适配不足痛点；针对高原反应就医用药、用氧、紧急救援等风险，梳理进藏游客涉旅保障需求。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T18:28+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "北京商报",
+      "source_url": "https://finance.eastmoney.com/a/202612103952431819.html",
+      "official": false
+    },
+    {
+      "id": "7dce7c737666",
+      "title": "MarketWatch：利率与通胀｜One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+      "summary": "英文摘要：Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T18:09+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "8e81f5b12a8d",
+      "title": "MarketWatch：公司业绩｜Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock tumbling.",
+      "summary": "英文摘要：Software maker’s revenue projections, growth rate are red flags for investors.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:02+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "5abfbf12665b",
+      "title": "MarketWatch：公司业绩｜Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+      "summary": "英文摘要：Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T17:28+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "0b2b943676c1",
+      "title": "机会速递 | 博通业绩指引超预期提振市场情绪；国产算力由单卡适配走向集群部署；MINIMAX-W、瑞博生物-B、小鹏集团-W等港股迎催化",
+      "summary": "博通业绩指引超预期提振市场情绪；国产算力由单卡适配走向集群部署；MINIMAX-W、瑞博生物-B、小鹏集团-W等港股迎催化。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T15:54+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103952310332.html",
+      "official": false
+    },
+    {
+      "id": "ffc15a55fe55",
+      "title": "CNBC：监管政策｜Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "summary": "英文摘要：The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T07:53+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "official": false
+    },
+    {
+      "id": "3f025f86c379",
+      "title": "CNBC：利率与通胀｜Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "summary": "英文摘要：The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T06:59+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "official": false
+    },
+    {
+      "id": "ed34cb5a2e08",
+      "title": "CNBC：利率与通胀｜Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary": "英文摘要：The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T06:10+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "official": false
+    },
+    {
+      "id": "b91de9bd59fd",
+      "title": "晚报丨美联储今夜公布利率决议；英伟达季报迎最后期限；特朗普AI工作组周三召开圆桌会议；华尔街预警：存储价格或提前见顶；中国信通院：MiniMax M4是前10中唯一的国产大模型",
+      "summary": "美联储今夜公布利率决议；英伟达季报迎最后期限；特朗普AI工作组周三召开圆桌会议；华尔街预警：存储价格或提前见顶；中国信通院：MiniMax M4是前10中唯一的国产大模型。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T18:38+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093951235876.html",
+      "official": false
+    },
+    {
+      "id": "a19d18b15dfb",
+      "title": "早报丨市场料12月加息25个基点，明年预测与声明措辞成焦点；英伟达逼近10Q提交最后期限，普华永道被爆考虑辞任审计师；“大空头”伯里披露做空网安股龙头",
+      "summary": "市场料12月加息25个基点，明年预测与声明措辞成焦点；英伟达逼近10Q提交最后期限，普华永道被爆考虑辞任审计师；“大空头”伯里披露做空网安股龙头。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T08:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093950678118.html",
+      "official": false
+    },
+    {
+      "id": "25119439b755",
+      "title": "香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持",
+      "summary": "【香港交易所拟推人民币黄金期货 由上海黄金交易所提供实物交割支持】香港交易所今天宣布，计划与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。新合约拟于2027年下半年推出，待监管批准。合约标的是纯度不低于99.99%的1公斤金锭。该合约计划在香港交易所旗下的香港期货交易所（香港期交所）交易，支持收市后交易及假期交易。实物交割将通过上海黄金交易所的黄金账户系统及其国际板的指定金库进行。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-07T16:36+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612073948926013.html",
+      "official": false
+    },
+    {
+      "id": "3eaad5b1fc1f",
+      "title": "南向资金净卖逾76亿港元 净买入腾讯控股逾5亿港元",
+      "summary": "【南向资金净卖逾76亿港元 净买入腾讯控股逾5亿港元】南向十大成交股中，腾讯控股、中芯国际、MINIMAX-W分别获净买入5.12亿港元、2.56亿港元、1.58亿港元。盈富基金、恒生中国企业、南方恒生科技分别遭净卖出54.17亿港元、15.12亿港元、9.43亿港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103952392158.html",
+      "official": false
+    },
+    {
+      "id": "fbaf2f118b06",
+      "title": "12月10日港股收盘：恒指跌0.08% 恒生科技指数涨0.74%",
+      "summary": "【12月10日港股收盘：恒指跌0.08% 恒生科技指数涨0.74%】恒生指数收报22424.43点，跌18.86点，跌幅0.08%；恒生科技指数收报3549.1点，涨26.08点，涨幅0.74%。恒生指数成分股中海底捞、李宁、携程集团-S涨幅居前，友邦保险、东方海外国际、药明康德跌幅靠前。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T16:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富Choice数据",
+      "source_url": "https://finance.eastmoney.com/a/202612103952315858.html",
+      "official": false
+    },
+    {
+      "id": "033f249a5c22",
+      "title": "港股午评：恒生指数跌0.02% 恒生科技指数涨1.35%",
+      "summary": "【港股午评：恒生指数跌0.02% 恒生科技指数涨1.35%】港股午间收盘，恒生指数跌0.02%，恒生科技指数涨1.35%。物理AI概念股走强，商米科技涨近18%，佑驾创新涨近7%，地平线机器人、迅策涨逾4%。半导体、光通信、PCB概念涨幅居前，天数智芯涨超12%，壁仞科技涨近9%，兆易创新涨逾7%，中际旭创涨近7%，剑桥科技、胜宏科技、芯碁微装涨超4%。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T12:10+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103952170647.html",
+      "official": false
+    },
+    {
+      "id": "81810ed1d965",
+      "title": "新股招股丨「嵌入式存储器厂商」晶存科技启动招股，拟12月18日上市，一手认购金额11615.98港元",
+      "summary": "晶存科技(06800.HK)发布公告，于12月10日-12月15日招股，公司拟全球发售约464万股股份，预期将于12月18日上市。公司概况公司是中国内地领先的独立嵌入式存储器厂商之一。根据弗若斯特沙利文的资料，按2025年收入计，公司在全球嵌入式存储市场的所有独立存储器厂商中排名第六，并按中国内地嵌入式存储市场的收入计排名第四。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T09:04+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103951980555.html",
+      "official": false
+    },
+    {
+      "id": "367009ab8cd2",
+      "title": "早报丨美联储如期加息25基点，点阵图料明年至少再加息两次；英伟达提交10Q报告，披露潜在重大罚款；博通指引超预期并新增200亿美元回购",
+      "summary": "美联储如期加息25基点，点阵图料明年至少再加息两次；英伟达提交10Q报告，披露潜在重大罚款；博通指引超预期并新增200亿美元回购。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T08:15+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103951861534.html",
+      "official": false
+    },
+    {
+      "id": "3568d5c6329c",
+      "title": "南向资金净买近37亿港元 净买入盈富基金逾9亿港元",
+      "summary": "【南向资金净买近37亿港元 净买入盈富基金逾9亿港元】南向十大成交股中，盈富基金、华润置地、智谱分别获净买入9.12亿港元、5.42亿港元、4.36亿港元。百济神州、中际旭创、药明生物分别遭净卖出5.12亿港元、2.16亿港元、1.75亿港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093951195128.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
