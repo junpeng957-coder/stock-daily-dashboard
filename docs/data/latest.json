@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T19:58+08:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:46+08:00",
   "timezone": "Asia/Shanghai",
   "model": "zero-api-rules-v1",
-  "headline": "12月12日 全球股市与基金晨报",
-  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 8 条来自监管机构、交易所或央行。重点集中在监管政策、公司业绩、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "headline": "12月13日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 8 条来自监管机构、交易所或央行。重点集中在监管政策、利率与通胀、公司业绩。一条资讯可能进入多个板块，不构成买卖建议。",
   "coverage": {
     "A股": 10,
     "港股": 10,
@@ -159,26 +159,44 @@
       "official": true
     },
     {
-      "id": "96ba71dbc99e",
-      "title": "证监会开出1.1亿元巨额罚单",
-      "summary": "据中国证监会官网12月11日消息，近日，中国证监会对杭州晶华微电子股份有限公司（简称晶华微）财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。",
+      "id": "79b502b47fd4",
+      "title": "“药茅”片仔癀，难再“躺赢”！",
+      "summary": "作者|史士云我国的中医药文化源远流长、底蕴深厚，传世名药众多，但像片仔癀这样走出药用本身，演变为市场现象的品种并不多见。它曾和茅台相提并论，二者共同被视为高端社交局里的硬通货，在一轮轮旺盛的需求助推之下，收获了“药中茅台”的名号。上市公司名称与核心产品同名，片仔癀本身就是这家企业最鲜明的标识。产品的热度、品牌的口碑，都直接映射到公司的业绩与估值之上，堪称“一荣俱荣”。",
       "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
       "region": "A股",
       "asset_types": [
         "股票",
         "基金"
       ],
-      "published_at": "2026-12-12T19:25+08:00",
+      "published_at": "2026-12-13T17:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "科创日报",
+      "source_url": "https://finance.eastmoney.com/a/202612133954332036.html",
+      "official": false
+    },
+    {
+      "id": "697da22f5ffc",
+      "title": "冀中能源被立案",
+      "summary": "12月13日，冀中能源公告，公司于2026年12月12日收到中国证券监督管理委员会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司立案。公司关联方冀中能源峰峰集团有限公司也被立案。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-13T16:42+08:00",
       "importance": 3,
       "market_tone": "偏谨慎",
-      "source_name": "消费日报财经",
-      "source_url": "https://finance.eastmoney.com/a/202612123954235724.html",
+      "source_name": "财闻",
+      "source_url": "https://finance.eastmoney.com/a/202612133954331076.html",
       "official": false
     },
     {
-      "id": "a394252d8e71",
-      "title": "这家千亿农商行换帅：肖光辞任南海农商银行董事长，行长杨福明代为履职",
-      "summary": "12月11日，南海农商银行发布公告，因工作调整，肖光已向董事会提交辞呈，申请辞去该行董事长、执行董事、战略委员会主任委员、三农金融服务委员会主任委员、消费者权益保护委员会主任委员及法定代表人等职务。该行董事会就肖光在任职期间作出的贡献致以衷心的感谢。肖光，本科学历，经济师。从个人履历来看，肖光的金融从业经历极为丰富，横跨监管部门、省联社及多家农商行系统。",
+      "id": "5c8584529ef1",
+      "title": "冀中能源：因涉嫌未按规定披露2025年度与关联方交易情况 公司及关联方被证监会立案",
+      "summary": "上证报中国证券网讯（记者骆民）冀中能源公告，公司于2026年12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据相关法律法规，中国证监会决定对公司立案。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -186,34 +204,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T19:23+08:00",
+      "published_at": "2026-12-13T16:40+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "消费日报财经",
-      "source_url": "https://finance.eastmoney.com/a/202612123954238081.html",
+      "source_name": "上海证券报·中国证券网",
+      "source_url": "https://finance.eastmoney.com/a/202612133954331123.html",
       "official": false
     },
     {
-      "id": "732b15987919",
-      "title": "V观财报｜688115、301312，同日宣布加码“追光”",
-      "summary": "中新经纬12月12日电两家A股上市公司同日宣布加码“追光”。12月11日，思林杰(688115.SH)公告称，公司拟以现金方式收购深圳市威湃创新科技有限公司(下称“深圳威湃”)90%股权，交易总金额为2.16亿元。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-12T19:14+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "中新经纬",
-      "source_url": "https://finance.eastmoney.com/a/202612123954235422.html",
-      "official": false
-    },
-    {
-      "id": "aee7653197c0",
-      "title": "嘉兴银行温州分行被罚170万元，涉员工行为管理不到位等",
-      "summary": "12月11日，国家金融监督管理总局温州监管分局披露的罚单显示，嘉兴银行温州分行因员工行为管理不到位等违法违规行为被罚款170万元，相关责任人胡成武、吴振豪被给予警告。",
+      "id": "e7e5d69a00bb",
+      "title": "涉嫌未按规定披露2025年度与关联方交易情况，冀中能源及关联方峰峰集团遭证监会立案",
+      "summary": "北京商报讯（记者王蔓蕾）12月13日，冀中能源（000937）披露公告称，公司及公司关联方冀中能源峰峰集团有限公司（以下简称“峰峰集团”）均于12月12日收到证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，证监会决定对公司、峰峰集团立案。冀中能源表示，经自查发现，2025年度，公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -221,17 +222,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T19:11+08:00",
+      "published_at": "2026-12-13T16:32+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "深圳商报·读创",
-      "source_url": "https://finance.eastmoney.com/a/202612123954236863.html",
+      "source_name": "北京商报",
+      "source_url": "https://finance.eastmoney.com/a/202612133954328797.html",
       "official": false
     },
     {
-      "id": "54f5b56a3667",
-      "title": "商务部回应约谈通用汽车等美车企",
-      "summary": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。",
+      "id": "0792317866f2",
+      "title": "寻找AI监管最大公约数，英国拟借G20说服特朗普接受“嵌入式”评估",
+      "summary": "二十国集团（G20）峰会即将在美国迈阿密举行。英国首相伯纳姆计划借此机会展开外交斡旋，力争说服美国总统特朗普支持在明年推出一项人工智能（AI）国际监管标准。根据英方的设想，这一标准的核心是在前沿AI实验室内部派驻安全监管人员，建立所谓的“嵌入式评估”机制。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -239,17 +240,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T18:54+08:00",
+      "published_at": "2026-12-13T16:31+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "上海证券报",
-      "source_url": "https://finance.eastmoney.com/a/202612123954233852.html",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612133954329021.html",
       "official": false
     },
     {
-      "id": "bb5840e17459",
-      "title": "商务部约谈通用汽车等美国车企 作出一个提醒",
-      "summary": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。",
+      "id": "79ad56ce893e",
+      "title": "冀中能源：公司收到立案通知书",
+      "summary": "21财经12月13日电，冀中能源公告，公司于2026年12月12日收到中国证监会下发的《立案告知书》（编号：证监立案字0162026013号），因涉嫌未按规定披露2025年度与关联方交易情况，中国证监会决定对公司立案。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -257,17 +258,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T18:48+08:00",
+      "published_at": "2026-12-13T16:21+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "新闻联播",
-      "source_url": "https://finance.eastmoney.com/a/202612123954232890.html",
+      "source_name": "南方财经网",
+      "source_url": "https://finance.eastmoney.com/a/202612133954328845.html",
       "official": false
     },
     {
-      "id": "a5a39c9535f6",
-      "title": "商务部约谈通用汽车等美国车企，答记者问来了！",
-      "summary": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。",
+      "id": "2381f1b445d4",
+      "title": "冀中能源：公司及关联方峰峰集团被证监会立案",
+      "summary": "冀中能源12月13日公告，公司及关联方冀中能源峰峰集团有限公司于12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据《中华人民共和国证券法》《中华人民共和国行政处罚法》等法律法规，中国证监会决定对公司及峰峰集团立案。经自查发现，2025年度公司全资子公司与峰峰集团发生关联交易，公司未按规定进行信息披露。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -275,17 +276,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T18:42+08:00",
+      "published_at": "2026-12-13T16:15+08:00",
       "importance": 3,
-      "market_tone": "中性",
-      "source_name": "证券时报",
-      "source_url": "https://finance.eastmoney.com/a/202612123954232128.html",
+      "market_tone": "偏谨慎",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612133954328170.html",
       "official": false
     },
     {
-      "id": "705caf02f21d",
-      "title": "商务部约谈通用汽车等美国车企，提醒有关企业不要做有损中美经贸关系稳定的事，中方将密切关注事态后续发展，必要时将采取措施",
-      "summary": "商务部网站12月12日消息，商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。",
+      "id": "069938a65e82",
+      "title": "冀中能源及关联方遭证监会立案",
+      "summary": "【大河财立方消息】12月13日，冀中能源股份有限公司（简称冀中能源）公告称，公司及关联方冀中能源峰峰集团有限公司12月12日收到中国证监会下发的《立案告知书》，因涉嫌未按规定披露2025年度与关联方交易情况，根据法律法规，中国证监会决定对公司及冀中能源峰峰集团立案。经自查发现，2025年度，冀中能源全资子公司与冀中能源峰峰集团发生关联交易，公司未按规定进行信息披露。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -293,52 +294,17 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T18:41+08:00",
+      "published_at": "2026-12-13T16:15+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "政事儿",
-      "source_url": "https://finance.eastmoney.com/a/202612123954232689.html",
+      "source_name": "大河财立方",
+      "source_url": "https://finance.eastmoney.com/a/202612133954327773.html",
       "official": false
     },
     {
-      "id": "6be358674d34",
-      "title": "“隐蔽获利”路径曝光！证券从业人员代客操盘，再被监管盯上",
-      "summary": "证券从业者操作客户账户，除了买卖股票所带来的盈亏外，还有一种比较隐蔽的获利途径，即赚取客户交易佣金。近日，四川证监局又披露了一起案例。从业者实际操作客户证券账户买卖股票，赚取佣金提成17456元，被认定为违法所得，没一罚一。上个月，四川证监局也有一起类似案件。从业者操作客户账户，累计成交金额16.46亿元赚取佣金提成共计22745.77元。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-12T18:23+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "券商中国",
-      "source_url": "https://finance.eastmoney.com/a/202612123954231795.html",
-      "official": false
-    },
-    {
-      "id": "2432140bfdb9",
-      "title": "MarketWatch：公司业绩｜Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "summary": "英文摘要：The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-12T06:27+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "official": false
-    },
-    {
-      "id": "37cc79b13a32",
-      "title": "MarketWatch：利率与通胀｜The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "summary": "英文摘要：The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+      "id": "aab65e12ab64",
+      "title": "MarketWatch：利率与通胀｜The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "summary": "英文摘要：Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
       "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
       "region": "美股",
       "asset_types": [
@@ -346,11 +312,29 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T05:41+08:00",
+      "published_at": "2026-12-13T03:50+08:00",
       "importance": 3,
       "market_tone": "中性",
       "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "source_url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "e286373e23f9",
+      "title": "MarketWatch：监管政策｜Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+      "summary": "英文摘要：At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-13T02:28+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
       "official": false
     },
     {
@@ -478,20 +462,56 @@
       "official": false
     },
     {
-      "id": "06d81fcaab14",
-      "title": "借道ETF，私募布局这些方向",
-      "summary": "私募正借道ETF持续布局权益市场。私募排排网数据显示，截至12月12日，今年以来，183家私募管理人旗下产品出现在年内披露上市交易公告书的251只ETF前十大份额持有人名单中，合计持有32.48亿份，较去年同期增长6.32%。从持有结构看，私募配置的触角除了伸向港股、科创等进攻性主题，也未缺席红利等防御性品种。与此同时，规模较大的私募成为配置主力。",
-      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "id": "77a431303e32",
+      "title": "四川成渝：附属公司以2.59亿元竞得湖北荆宜高速公路有限公司15%股权",
+      "summary": "四川成渝12月13日公告，于2026年12月12日，公司全资附属公司蓉城二绕公司参加由北京市高级人民法院于京东网络司法拍卖平台进行的司法拍卖，并以人民币259,294,070元成功竞得金浩集团所持标的公司湖北荆宜高速公路有限公司15%股权。竞拍收购完成前，公司通过蜀南公司持有标的公司85%的股权，标的公司为公司附属公司。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
       "region": "A股",
       "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-13T16:56+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612133954331531.html",
+      "official": false
+    },
+    {
+      "id": "2b1501adb86f",
+      "title": "重要经济数据，即将揭晓",
+      "summary": "下周，11月国民经济运行情况、70城房价数据将发布；深证成指、创业板指等指数将有新变化。一起来看下周财经大事——1.一批宏观经济数据将公布12月15日（周二）9:30，国家统计局将发布商品住宅销售价格指数月度报告，70城房价数据将揭晓。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-12T19:49+08:00",
+      "published_at": "2026-12-13T16:49+08:00",
       "importance": 2,
-      "market_tone": "偏积极",
-      "source_name": "上海证券报",
-      "source_url": "https://finance.eastmoney.com/a/202612123954239539.html",
+      "market_tone": "中性",
+      "source_name": "中国证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612133954330771.html",
+      "official": false
+    },
+    {
+      "id": "7ca4501ae0f9",
+      "title": "大模型股反弹超160%！多只互联网龙头股被大资金盯上",
+      "summary": "南向资金最新动向出炉。大模型股获港股通买卖总额近300亿港元本周（12月7日至12月11日）港股市场主要股指涨跌不一，恒生指数累计跌0.2%，恒生科技指数涨2.63%，恒生中国企业指数涨1%。据证券时报·数据宝统计，本周南向资金合计净买入50.71亿港元。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-13T12:51+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "数据宝",
+      "source_url": "https://finance.eastmoney.com/a/202612133954297168.html",
       "official": false
     },
     {
@@ -527,24 +547,6 @@
       "market_tone": "中性",
       "source_name": "东方财富Choice数据",
       "source_url": "https://finance.eastmoney.com/a/202612113953466833.html",
-      "official": false
-    },
-    {
-      "id": "dc04eb490dbc",
-      "title": "港股互联网及AI应用空头力量大幅撤退，半导体制造板块卖空压力仍在相对高位",
-      "summary": "近期港股科技板块迎来阶段性修复。自11月25日下探至3367.15点触底以来，$恒生科技指数(800700.HK)$持续回升，目前稳步运行在3500点关口附近，本轮反弹期间盘中一度高见3686.18点。从资金面与卖空动向来看，恒生科技内部呈现出鲜明的“冰火两重天”格局：大型互联网及AI应用端空头力量大幅撤退，而半导体制造板块的卖空压力仍维持在相对高位。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-11T13:31+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612113953364045.html",
       "official": false
     }
   ],
