@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:13+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月14日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 8 条来自监管机构、交易所或央行。重点集中在公司业绩、监管政策、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "ff8683bed866",
+      "title": "美国证监会：监管政策｜SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "summary": "英文摘要：The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T03:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "official": true
+    },
+    {
+      "id": "ae3fed0155d1",
+      "title": "美国证监会：监管政策｜SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "summary": "英文摘要：The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T01:39+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "official": true
+    },
+    {
+      "id": "e80f21c5a2ca",
+      "title": "美国证监会：监管政策｜SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T00:18+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "official": true
+    },
+    {
+      "id": "6daec47580dc",
+      "title": "美国证监会：监管政策｜SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "summary": "英文摘要：The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-11T23:20+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "official": true
+    },
+    {
+      "id": "3009d2d943d0",
+      "title": "美国证监会：监管政策｜SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Deal",
+      "summary": "英文摘要：The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T22:57+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "official": true
+    },
+    {
+      "id": "44bc0dfa00f5",
+      "title": "美国证监会：监管政策｜SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T20:10+08:00",
+      "importance": 4,
+      "market_tone": "偏谨慎",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "official": true
+    },
+    {
+      "id": "c250125c526b",
+      "title": "美国证监会：监管政策｜SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-08T01:58+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "official": true
+    },
+    {
+      "id": "55a7053d5f64",
+      "title": "美国证监会：公司业绩｜SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to A",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-08T01:09+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "official": true
+    },
+    {
+      "id": "192ea0638390",
+      "title": "深科技：拟22.16亿元挂牌出售昂纳科技17.034%股权",
+      "summary": "【深科技：拟22.16亿元挂牌出售昂纳科技17.034%股权】深科技(000021.SZ)公告称，公司通过深圳产交所公开挂牌出售所持昂纳科技全部6402.6573万股股份，占总股本17.034%，成交价为22.16亿元，受让方为O-Net(BVI)HoldingsLimited。本次交易旨在聚焦主责主业，预计带来不低于20.5亿元税前利润，完成后公司不再持有昂纳科技股权。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T18:11+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954798317.html",
+      "official": false
+    },
+    {
+      "id": "56c8a1a89de0",
+      "title": "国睿科技：每10股派1.01元，股权登记日为12月18日",
+      "summary": "上证智讯12月14日，国睿科技发布2026年前三季度权益分派实施公告称，本次利润分配以方案实施前的公司总股本约12.42亿股为基数，每股派发现金红利0.101元（含税），共计派发现金红利约1.25亿元（含税）。本次不涉及差异化分红送转。股权登记日为2026年12月18日，除权（息）日为2026年12月21日，现金红利发放日为2026年12月21日。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T18:07+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "上海证券报·中国证券网",
+      "source_url": "https://finance.eastmoney.com/a/202612143954798980.html",
+      "official": false
+    },
+    {
+      "id": "5828dc72cf6c",
+      "title": "3连板浙大网新：智算云服务业务前三季度收入同比下降6.71% 占主营业务收入的比例很小",
+      "summary": "【3连板浙大网新：智算云服务业务前三季度收入同比下降6.71% 占主营业务收入的比例很小】浙大网新(600797.SH)发布风险提示公告，智算云服务业务2026年前三季度业务收入较上年同期下降6.71%，占主营业务收入的比例很小，持续亏损，后续业绩能否改善存在不确定性。此外，截至2026年12月14日，公司第一大股东浙江网新集团有限公司累计质押公司股份4,445万股，占其所持公司股份总数的79.73%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T18:07+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954793963.html",
+      "official": false
+    },
+    {
+      "id": "ea72318d0fdd",
+      "title": "市北高新：收到上海证监局行政监管措施决定书",
+      "summary": "【市北高新：收到上海证监局行政监管措施决定书】市北高新12月14日公告，公司收到上海证监局出具的《关于对上海市北高新股份有限公司采取责令改正措施的决定》（沪证监决〔2026〕288号）。经查，公司存在多项违规。根据相关规定，上海证监局决定对公司采取责令改正的行政监管措施。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T18:06+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612143954793354.html",
+      "official": false
+    },
+    {
+      "id": "a618ddfd9d5c",
+      "title": "恒誉科技：签订约1.9亿元废塑料热裂解生产线销售合同",
+      "summary": "【恒誉科技：签订约1.9亿元废塑料热裂解生产线销售合同】恒誉科技(688309.SH)公告称，公司与英国某客户签订工业连续化废塑料热裂解生产线销售合同，合同金额2828万美元(约合1.9亿元人民币)。本次合同为该英国客户继2025年三季度签订2758万美元合同后的第二次采购，合同履行预计将对公司2027—2028年度业绩产生积极影响。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T18:02+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954790551.html",
+      "official": false
+    },
+    {
+      "id": "24e512d68016",
+      "title": "“记错账”致财务信披不准确，金迪克及财务总监被警示，公司第三季度收入不足万元",
+      "summary": "12月14日，金迪克（688670）发布公告，公司将支付给客户的款项确认为应付客户对价并冲减交易价格，导致公司相关财务信息披露不准确，上述行为违反了相关规定。证监会决定对公司采取责令改正的行政监管措施，对财务总监黄强采取出具警示函的行政监管措施，并记入证券期货市场诚信档案。江苏金迪克生物技术股份有限公司的主营业务是人用疫苗的研发、生产和销售。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T18:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612143954800612.html",
+      "official": false
+    },
+    {
+      "id": "3cd840feaf6b",
+      "title": "梦网科技：拟变更中名国为2026年度审计机构",
+      "summary": "12月14日，梦网科技（002123）发布公告，鉴于中喜已连续多年为公司提供审计服务，综合考虑其服务年限、公司未来发展及对审计服务的需求，现公司拟聘任中名国成为公司2026年度财务报告和内部控制审计机构。原聘任的会计师事务所为中喜会计师事务所（特殊普通合伙）。2026年前三季度，梦网科技实现收入16.65亿元，归母净利润-1.46亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T17:58+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954797144.html",
+      "official": false
+    },
+    {
+      "id": "481c74299f58",
+      "title": "东方通信决定对控股子公司东信银星清算注销",
+      "summary": "12月14日，东方通信（600776）发布公告，公司决定对控股子公司东信银星实施清算注销，公司持有其51%股份。2026年前三季度，东方通信实现收入18.84亿元，归母净利润2.62亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T17:58+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954796985.html",
+      "official": false
+    },
+    {
+      "id": "fd3abb71db3f",
+      "title": "恺英网络董事长及高管完成增持281万股，金额4289万元",
+      "summary": "恺英网络（002517）发布公告，公司控股股东、实际控制人、董事长金锋及部分高级管理人员于2026年12月11日至12月14日期间，通过集中竞价方式实施并完成了2026年第二次现金分红增持。此次增持共计281万股，占公司总股本的0.13%，增持金额合计4289万元。2026年前三季度，恺英网络实现收入72.58亿元，归母净利润20.69亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T17:58+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954796835.html",
+      "official": false
+    },
+    {
+      "id": "f65916d0b433",
+      "title": "澳柯玛：拟开展金额不超过1亿美元远期外汇交易业务",
+      "summary": "12月14日，澳柯玛（600336）发布公告，公司及控股子公司拟开展金额不超过1亿美元的远期外汇交易业务。2026年前三季度，澳柯玛实现收入48.89亿元，归母净利润-1.47亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T17:58+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612143954791418.html",
+      "official": false
+    },
+    {
+      "id": "33555a23fa03",
+      "title": "CNBC：公司业绩｜Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "summary": "英文摘要：Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T14:49+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "official": false
+    },
+    {
+      "id": "771ec4af19fd",
+      "title": "CNBC：利率与通胀｜Fed's Warsh may not be able to avoid the Cook case much longer",
+      "summary": "英文摘要：The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T06:47+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "official": false
+    },
+    {
+      "id": "b4b6567dd54a",
+      "title": "卖方解读中央经济工作会议六大看点：再提降准降息 稳市机制受关注",
+      "summary": "2027年经济工作如何发力？中央经济工作会议释放出新的政策信号。12月9日至10日，中央经济工作会议在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，明确实施更加积极有效的财政政策、适度宽松的货币政策，把实施扩大内需战略和就业优先战略摆在突出位置，主动适应引领新一轮科技革命和产业变革。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-11T12:01+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612113953328185.html",
+      "official": false
+    },
+    {
+      "id": "95022c91b9a6",
+      "title": "早报丨融资钱慌引发算力链抛售，AI又迎鬼故事；华尔街担忧美联储收紧过度，特朗普对加息表达失望；韩国总统李在明称股市仍被低估",
+      "summary": "融资钱慌引发算力链抛售，AI又迎鬼故事；华尔街担忧美联储收紧过度，特朗普对加息表达失望；韩国总统李在明称股市仍被低估。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-11T08:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612113952988370.html",
+      "official": false
+    },
+    {
+      "id": "cbd680bae46a",
+      "title": "商务部就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "summary": "【商务部就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问】问：近日，美国会公布了《2027财年国防授权法案》审议文本，其中纳入《硬件技术控制多边协同法案》（MATCH法案）《人工智能监管法案》《远程访问安全法案》《芯片安全法案》及《阻止大规模对抗性蒸馏活动法案》等涉华消极法案的主要内容，可能在今年底前正式成法。请问中方对此有何评论？",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T20:38+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "商务部网站",
+      "source_url": "https://finance.eastmoney.com/a/202612103952559448.html",
+      "official": false
+    },
+    {
+      "id": "10ddafba9052",
+      "title": "晚报丨今晚21:30，美国公布CPI和初请失业金数据；中央经济工作会议：深入推进“人工智能+”行动；全球存储市场Q3季报出炉；沃什暗示结束“点阵图”时代；台积电11月营收同比增63.5%；博通营收、指引超预期",
+      "summary": "今晚21:30，美国公布CPI和初请失业金数据；中央经济工作会议：深入推进“人工智能+”行动；全球存储市场Q3季报出炉；沃什暗示结束“点阵图”时代；台积电11月营收同比增63.5%；博通营收、指引超预期。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T18:55+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103952457980.html",
+      "official": false
+    },
+    {
+      "id": "0b2b943676c1",
+      "title": "机会速递 | 博通业绩指引超预期提振市场情绪；国产算力由单卡适配走向集群部署；MINIMAX-W、瑞博生物-B、小鹏集团-W等港股迎催化",
+      "summary": "博通业绩指引超预期提振市场情绪；国产算力由单卡适配走向集群部署；MINIMAX-W、瑞博生物-B、小鹏集团-W等港股迎催化。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-10T15:54+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612103952310332.html",
+      "official": false
+    },
+    {
+      "id": "b91de9bd59fd",
+      "title": "晚报丨美联储今夜公布利率决议；英伟达季报迎最后期限；特朗普AI工作组周三召开圆桌会议；华尔街预警：存储价格或提前见顶；中国信通院：MiniMax M4是前10中唯一的国产大模型",
+      "summary": "美联储今夜公布利率决议；英伟达季报迎最后期限；特朗普AI工作组周三召开圆桌会议；华尔街预警：存储价格或提前见顶；中国信通院：MiniMax M4是前10中唯一的国产大模型。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-09T18:38+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612093951235876.html",
+      "official": false
+    },
+    {
+      "id": "318d5ec89bcf",
+      "title": "美团CEO王兴连续8个交易日减持理想汽车 套现超8亿港元",
+      "summary": "美团CEO王兴再次减持理想汽车。12月14日，据港交所披露文件显示，美团创始人、理想汽车非执行董事王兴，在12月1日至10日期间，连续8个交易日卖出理想汽车A类普通股，累计约1866.82万股，套现约8.28亿港元。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T17:41+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612143954777715.html",
+      "official": false
+    },
+    {
+      "id": "8c7c7e0e6c81",
+      "title": "南向资金净买近51亿港元 净买入MINIMAX-W近7亿港元",
+      "summary": "【南向资金净买近51亿港元 净买入MINIMAX-W近7亿港元】南向十大成交股中，MINIMAX-W、盈富基金、腾讯控股分别获净买入6.64亿港元、6.01亿港元、5.74亿港元。华虹宏力、小米集团-W、中国海洋石油分别遭净卖出3.47亿港元、2.64亿港元、1.07亿港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612143954771071.html",
+      "official": false
+    },
+    {
+      "id": "04df71a7ef49",
+      "title": "社保基金会：充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用 统筹优化各类资产投资布局",
+      "summary": "【社保基金会：充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用 统筹优化各类资产投资布局】社保基金会党组书记、理事长刘昆同志12月11日主持召开党组会议，传达学习中央经济工作会议精神，研究贯彻落实工作。会议强调，一是要持续深入学习习近平总书记重要讲话和会议精神，与学习贯彻党的二十届五中全会精神结合起来，坚决树牢正确政绩观，自觉把社保基金工作放到国家经济社会发展全局中来思考、来谋划、来推进。二是扎实履行基金安全和保值增值主体责任，稳妥审慎抓好基金投资运营和风险防控各项工作，持续提升投资决策的科学性、有效性，在确保基金安全基础上，努力稳定和提高投资收益，夯实养老财富基础。三是充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用，统筹优化各类资产投资布局，持续推动社保科创基金依法依规运作，以投资实践，助力科技创新和产业创新深度融合、现代化产业体系建设等国家重大战略实施。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T17:33+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "社保基金理事会",
+      "source_url": "https://finance.eastmoney.com/a/202612143954764845.html",
+      "official": false
+    },
+    {
+      "id": "59c9c43ecbd4",
+      "title": "证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能",
+      "summary": "【证监会：加力发挥“国家队”稳市作用 支持中央汇金公司发挥类“平准基金”功能】近日，中国证监会党委书记、主席吴清主持召开党委（扩大）会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-14T17:27+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "证监会网站",
+      "source_url": "https://finance.eastmoney.com/a/202612143954760471.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
