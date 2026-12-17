@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:48+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月17日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 8 条来自监管机构、交易所或央行。重点集中在监管政策、基金与ETF、公司业绩。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "5b355b979908",
+      "title": "美国证监会：监管政策｜SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T22:30+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "official": true
+    },
+    {
+      "id": "d368948ef6de",
+      "title": "美国证监会：监管政策｜SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "summary": "英文摘要：As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T02:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "official": true
+    },
+    {
+      "id": "750e6b29b0dc",
+      "title": "美国证监会：监管政策｜SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "summary": "英文摘要：The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T00:45+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "official": true
+    },
+    {
+      "id": "ff8683bed866",
+      "title": "美国证监会：监管政策｜SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "summary": "英文摘要：The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T03:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "official": true
+    },
+    {
+      "id": "ae3fed0155d1",
+      "title": "美国证监会：监管政策｜SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "summary": "英文摘要：The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T01:39+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "official": true
+    },
+    {
+      "id": "6daec47580dc",
+      "title": "美国证监会：监管政策｜SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "summary": "英文摘要：The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-11T23:20+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "official": true
+    },
+    {
+      "id": "3009d2d943d0",
+      "title": "美国证监会：监管政策｜SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Deal",
+      "summary": "英文摘要：The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-10T22:57+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "official": true
+    },
+    {
+      "id": "f0edacdf748a",
+      "title": "ST能特多期财报虚增收入，公司及16名责任人拟被罚合计3670万元",
+      "summary": "12月16日，ST能特(002102)公告，公司收到湖北证监局《行政处罚事先告知书》，因虚构塑料贸易虚增收入，拟被罚1000万元，16名责任人合计拟被罚2670万元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T10:38+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612173957782585.html",
+      "official": false
+    },
+    {
+      "id": "fd622c5dde4f",
+      "title": "太盟溢价约64.84%提私有化 推动雅生活退市 雅生活服务(03319)早盘涨超41%",
+      "summary": "12月17日，雅生活服务早盘涨超41%，截至发稿，涨25.55%，报2.285港元，成交额2347万港元。消息面上，雅居乐与雅生活联合公告，太盟拟以每股3港元发起全面现金要约，推动雅生活退市，较12月7日收市价溢价约64.84%，且不调价。雅居乐让出控制权及并表权，换取最高8亿元再融资，退市后仍持股45.36%。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T10:30+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612173957776240.html",
+      "official": false
+    },
+    {
+      "id": "e4702c5f3137",
+      "title": "香港交易所歡迎首批追蹤香港交易所科技100指數的槓桿及反向產品上市",
+      "summary": "香港交易所发布与“IPO与融资”相关的新信息。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T09:44+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261217news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "6da1446c1e2a",
+      "title": "AI圈风向变了！曾经抢着投的OpenAI 新一轮融资竟遇冷",
+      "summary": "【AI圈风向变了！曾经抢着投的OpenAI 新一轮融资竟遇冷】两年前，如果有人说风投机构不愿投资OpenAI，听起来会十分荒唐。作为本轮全球AI热潮的领头羊，这家公司手握AI前沿技术，借此已斩获巨额美元营收。今年3月，它才刚完成一笔规模惊人的1220亿美元融资。但如今，这个可怕的假设似乎正在成为现实：多位投资者和前员工透露，OpenAI最新一轮融资目前尚未募足。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T09:02+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612173957495517.html",
+      "official": false
+    },
+    {
+      "id": "9d74c2b479eb",
+      "title": "CNBC：利率与通胀｜Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "summary": "英文摘要：Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T08:01+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "official": false
+    },
+    {
+      "id": "117c06405405",
+      "title": "MarketWatch：公司业绩｜Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "summary": "英文摘要：Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T05:54+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "031ccfe7beb0",
+      "title": "美国四州检察长起诉OpenAI等AI巨头 要求暂停高风险模型开发",
+      "summary": "【美国四州检察长起诉OpenAI等AI巨头 要求暂停高风险模型开发】美国多州政府正试图通过司法途径，加强对前沿AI（人工智能）研发过程的安全监管。当地时间12月16日，据外媒报道，美国四个州的总检察长已对多家主要AI公司提起诉讼，其中包括OpenAI、Anthropic、谷歌、Meta和SpaceX。这起在罗得岛州联邦法院提出的诉讼指出，在上述公司能够证明其模型开发过程符合安全要求之前，他们需要暂停训练和开发新的AI模型，并让独立第三方进入企业内部监督。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T02:33+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612163957187935.html",
+      "official": false
+    },
+    {
+      "id": "7eadbe843ce7",
+      "title": "晚报丨美国11月PPI今晚21:30公布；新一代全国产超节点将提升中国算力供给能力；英伟达延长账期、Anthropic补贴利息，AI央行开始“降准降息”；“大空头”唱多港股科技股",
+      "summary": "美国11月PPI今晚21:30公布；新一代全国产超节点将提升中国算力供给能力；英伟达延长账期、Anthropic补贴利息，AI央行开始“降准降息”；“大空头”唱多港股科技股。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T18:19+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612153955867557.html",
+      "official": false
+    },
+    {
+      "id": "4492a0d4068f",
+      "title": "2026港股板块全景盘点：综合企业涨约19%、内银股五大行齐创新高、科网股普跌，恒科指跌逾3成",
+      "summary": "2026年港股整体呈现\"年初冲高、震荡下行\"的走势：恒生指数年初延续升势，一度重上28000点关口；此后受地缘局势（如美伊冲突）及下半年美国重启加息周期影响，持续震荡走弱，回落至12月中旬的22300点附近。截至12月14日，恒生指数年内累计下跌12.87%，恒生科技指数跌幅更深，为34.14%。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T13:20+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612153955642754.html",
+      "official": false
+    },
+    {
+      "id": "b9357327a43a",
+      "title": "四季度强势股出炉 公募寻找业绩增厚密码",
+      "summary": "天天基金发布与“公司业绩”相关的新信息。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-15T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612153955095038.html",
+      "official": false
+    },
+    {
+      "id": "d23d6346f91f",
+      "title": "早报丨美联储官员称仍需多次加息，紧缩政策起效；华尔街九大投行看好明年美股，主因盈利增长与加息结束；MiniMax推M4高速版，DeepSeek更新Flash 1214",
+      "summary": "美联储官员称仍需多次加息，紧缩政策起效；华尔街九大投行看好明年美股，主因盈利增长与加息结束；MiniMax推M4高速版，DeepSeek更新Flash 1214。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T08:18+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612153955323513.html",
+      "official": false
+    },
+    {
+      "id": "4370c841defa",
+      "title": "晚报丨特朗普称可能对伊朗转入攻势，美伊冲突再临升级风险；中国将调整部分消费税征收环节、税目、税率；英伟达下财年营收预计减少约246亿美元；Anthropic约3.03亿股明日解禁",
+      "summary": "特朗普称可能对伊朗转入攻势，美伊冲突再临升级风险；中国将调整部分消费税征收环节、税目、税率；英伟达下财年营收预计减少约246亿美元；Anthropic约3.03亿股明日解禁。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-14T18:39+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612143954822618.html",
+      "official": false
+    },
+    {
+      "id": "56939e63c92a",
+      "title": "消费主题基金业绩回暖，反弹还是反转？",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612173957352455.html",
+      "official": false
+    },
+    {
+      "id": "4aa7d8e22acf",
+      "title": "消费主题基金强势逆袭",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612173957294561.html",
+      "official": false
+    },
+    {
+      "id": "ece5c008e1ed",
+      "title": "半导体主题ETF突破2000亿元 设备赛道资金与景气度共振",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612173957254143.html",
+      "official": false
+    },
+    {
+      "id": "7ea2f5cec7ee",
+      "title": "募集期先延长后缩短 不少新基金择时费心思",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612173957252832.html",
+      "official": false
+    },
+    {
+      "id": "34c0f6244b86",
+      "title": "消费股年末反弹了 有消费基金遗憾先撤了",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612173957252754.html",
+      "official": false
+    },
+    {
+      "id": "e13e1a9afe74",
+      "title": "长鑫拟26亿港元入股中兴通讯",
+      "summary": "【长鑫拟26亿港元入股中兴通讯】中兴通讯12月16日晚间公告称，其已与长鑫科技全资附属公司长鑫存储技术（香港）有限公司订立认购协议，拟以每股17.87港元的价格向长鑫香港发行约1.48亿股新H股。公告称，认购方长鑫香港为一家于香港注册成立的有限公司，为长鑫科技全资拥有的附属公司，主要从事半导体芯片销售。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T09:53+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612173957689982.html",
+      "official": false
+    },
+    {
+      "id": "c0cdc0f5c311",
+      "title": "早报丨华尔街设计创新融资结构，以支持英伟达5000亿美元芯片项目；德银调查：数字安全成为明年首要市场风险；OpenAI高管据悉讨论明春IPO",
+      "summary": "华尔街设计创新融资结构，以支持英伟达5000亿美元芯片项目；德银调查：数字安全成为明年首要市场风险；OpenAI高管据悉讨论明春IPO。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T08:11+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612173957353871.html",
+      "official": false
+    },
+    {
+      "id": "3ea042635045",
+      "title": "王一博刷屏！获得超2000万市值的股份激励",
+      "summary": "【王一博刷屏！获得超2000万市值的股份激励】乐华娱乐日前在港交所发布公告称，公司于2026年12月14日完成向公司委任的受托人转让2000万股股份，相当于2026年股份激励计划项下计划授权限额的全部股份，其中包括授予“王先生”的1250万份受限制股份单位，供受托人根据2026年股份激励计划管理股份奖励的授出及归属。转让完成后，相关库存股份不再为库存股份，并成为公司已发行股份。乐华娱乐披露的“王先生”即公司签约艺人王一博。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T07:28+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "券商中国",
+      "source_url": "https://finance.eastmoney.com/a/202612173957298574.html",
+      "official": false
+    },
+    {
+      "id": "cf7458e9eb56",
+      "title": "MarketWatch：市场与交易｜Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "summary": "英文摘要：An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T06:48+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "79ecf3d944e6",
+      "title": "突然闪崩！这只港股重挫超60% 发生了什么？",
+      "summary": "华夏文化科技单日市值蒸发92.53亿港元。今日（12月16日），截至收盘，港股华夏文化科技（01566.HK）报3.185港元/股，大跌64.25%，成为当日港股跌幅最深的个股之一。该股当日低开近15%，随后加速下行，盘中最低见2.95港元/股，全日振幅达51.91%，成交额放大至1.18亿港元。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T18:53+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "证券时报",
+      "source_url": "https://finance.eastmoney.com/a/202612163956986248.html",
+      "official": false
+    },
+    {
+      "id": "f45fdc68ff4e",
+      "title": "南向资金净买逾65亿港元 净买入盈富基金逾17亿港元",
+      "summary": "【南向资金净买逾65亿港元 净买入盈富基金逾17亿港元】南向十大成交股中，盈富基金、建设银行、MINIMAX-W分别获净买入17.01亿港元、6.50亿港元、3.21亿港元。阿里巴巴-W、中芯国际、腾讯控股分别遭净卖出2.20亿港元、5679.39万港元、4739.94万港元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T17:36+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612163956938080.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
