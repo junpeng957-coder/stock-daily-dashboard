@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:46+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月18日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 7 条来自监管机构、交易所或央行。重点集中在公司业绩、监管政策、市场与交易。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "5b355b979908",
+      "title": "美国证监会：监管政策｜SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T22:30+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "official": true
+    },
+    {
+      "id": "d368948ef6de",
+      "title": "美国证监会：监管政策｜SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "summary": "英文摘要：As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T02:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "official": true
+    },
+    {
+      "id": "750e6b29b0dc",
+      "title": "美国证监会：监管政策｜SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "summary": "英文摘要：The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T00:45+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "official": true
+    },
+    {
+      "id": "ff8683bed866",
+      "title": "美国证监会：监管政策｜SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "summary": "英文摘要：The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T03:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "official": true
+    },
+    {
+      "id": "ae3fed0155d1",
+      "title": "美国证监会：监管政策｜SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "summary": "英文摘要：The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-12T01:39+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "official": true
+    },
+    {
+      "id": "6daec47580dc",
+      "title": "美国证监会：监管政策｜SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "summary": "英文摘要：The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-11T23:20+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "official": true
+    },
+    {
+      "id": "4cb77b20eb71",
+      "title": "美光科技：客户已锁定2027财年80%产能 多家客户续约至2030年以后",
+      "summary": "【美光科技：客户已锁定2027财年80%产能 多家客户续约至2030年以后】美东时间周四盘后，美光科技公布2027财年第一财季业绩，随后举行财报电话会议。公司高管在财报会上表示，美光当前手握29份战略客户协议，剩余履约义务RPO约1720亿美元；累计客户承诺订单410亿美元，多数为现金保证金。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:36+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612183958822173.html",
+      "official": false
+    },
+    {
+      "id": "a8c77f5a04e2",
+      "title": "美光科技：2027年HBM市场规模预计同比增长两倍 接近2000亿美元",
+      "summary": "【美光科技：2027年HBM市场规模预计同比增长两倍 接近2000亿美元】美东时间周四盘后，美光科技公布2027财年第一财季业绩，随后举行财报电话会议。公司高管在财报会上表示，HBM4预计2027年初比特出货超越HBM3E，HBM4E已向多家客户送样；和英伟达合作定制NVHBM，同时落地首个HBM5定制项目；2027年HBM市场规模预计同比增长两倍接近2000亿美元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:32+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612183958818210.html",
+      "official": false
+    },
+    {
+      "id": "29ba5ceaf770",
+      "title": "多只地产股跌破1元 债务高企 退市风险高悬",
+      "summary": "深圳商报·读创客户端记者陈燕青12月17日，金科股份报收于0.57元，截至17日，公司股票收盘价格已经连续17个交易日均低于1元，即便其后面连续4个交易日全部涨停，股价也无法回到1元上方。这意味着金科股份已提前锁定面值退市，同时也将成为近两年首只非ST的面值退市股。除了金科股份，已跌破1元面值的地产股还有福星股份、荣盛发展、*ST发展，后两家已跌破0.8元，可谓是岌岌可危。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T09:27+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612183958819616.html",
+      "official": false
+    },
+    {
+      "id": "a740b6ca2096",
+      "title": "MarketWatch：公司业绩｜Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "summary": "英文摘要：Revenue drops again, with particular weakness in Greater China.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:08+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "7b6f30d1ef60",
+      "title": "MarketWatch：公司业绩｜Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "summary": "英文摘要：Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:07+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "eb83a61167b2",
+      "title": "CNBC：利率与通胀｜Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+      "summary": "英文摘要：Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T08:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "official": false
+    },
+    {
+      "id": "ea9c09297394",
+      "title": "阿里MaaS业务ARR何以突飞猛进？",
+      "summary": "【阿里MaaS业务ARR何以突飞猛进？】记者12月17日获悉，目前，阿里巴巴MaaSARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。半年前，该项收入还是另一个量级。今年5月，阿里在财报会上首次披露MaaS ARR为80亿元，并提出本财年底（至2027年3月底）300亿元的目标。到了8月，这一数字达到160亿元，到12月中旬已增至300亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T07:28+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "上海证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612183958316890.html",
+      "official": false
+    },
+    {
+      "id": "d9267e0b7344",
+      "title": "CNBC：公司业绩｜Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "英文摘要：Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T07:21+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "official": false
+    },
+    {
+      "id": "e6248107ce92",
+      "title": "AI存储持续火热！美光财季业绩超预期 长期合同已锁定至2031年",
+      "summary": "【AI存储持续火热！美光财季业绩超预期 长期合同已锁定至2031年】美东时间周四盘后，美光科技发布第一财季（截至2026年12月3日）财报。受益于全球存储芯片需求持续高涨，美光盈利与营收均超出市场预期。但盘后交易时段，美光股价跌幅仍近8%，该股今年已经累计上涨172%。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T07:10+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612183958366015.html",
+      "official": false
+    },
+    {
+      "id": "06a9aecf4882",
+      "title": "晚报丨民主党发布AI“监管蓝图”，微软和亚马逊加入白宫AI协议；美光盘后发财报；“大空头”买入英伟达看涨期权；涉“幽灵外卖” 快手平台被罚没4.17亿元",
+      "summary": "港股三大指数小幅收跌，科网股下跌，半导体、光通信、AI软件概念活跃，黄金股上涨；美股期货上涨，英伟达等科技芯片股走强，原油、金银上涨；微软亚马逊加入白宫AI安全协议；快手被罚4.17亿元；OpenAI融资遇冷；美国楼市恶化。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T18:18+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612173958023728.html",
+      "official": false
+    },
+    {
+      "id": "b1a58879efad",
+      "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
+      "summary": "【涉“幽灵外卖” 快手平台被罚没4.17亿元】依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增网络餐饮外卖店铺业务3个月，并处以罚没款共计4.17亿元；对平台企业法定代表人和食品安全总监处以罚款合计327.29万元。案件涉及的网络餐饮店铺已全部下架。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T18:00+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "央视新闻客户端",
+      "source_url": "https://finance.eastmoney.com/a/202612173958015690.html",
+      "official": false
+    },
+    {
+      "id": "45fec0f15958",
+      "title": "对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭",
+      "summary": "【对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭】不同于产品的参数喧嚣，壁仞科技（06082.HK）战略投融资副总裁刘扬反复提及的是“信任”“交付”“可迭代性”这些更接近商业本质的词。2026年上半年，壁仞科技实现营收12.36亿元，同比增长近20倍，毛利率提升至42.7%，期内亏损同比收窄76.4%。数字之外，她更愿意谈论的是：国产GPU如何真正从“能用”走向“在真实部署中创造经济效益”。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T11:42+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612173957808674.html",
+      "official": false
+    },
+    {
+      "id": "e4702c5f3137",
+      "title": "香港交易所歡迎首批追蹤香港交易所科技100指數的槓桿及反向產品上市",
+      "summary": "香港交易所发布与“IPO与融资”相关的新信息。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T09:44+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261217news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "7eadbe843ce7",
+      "title": "晚报丨美国11月PPI今晚21:30公布；新一代全国产超节点将提升中国算力供给能力；英伟达延长账期、Anthropic补贴利息，AI央行开始“降准降息”；“大空头”唱多港股科技股",
+      "summary": "美国11月PPI今晚21:30公布；新一代全国产超节点将提升中国算力供给能力；英伟达延长账期、Anthropic补贴利息，AI央行开始“降准降息”；“大空头”唱多港股科技股。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T18:19+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612153955867557.html",
+      "official": false
+    },
+    {
+      "id": "4492a0d4068f",
+      "title": "2026港股板块全景盘点：综合企业涨约19%、内银股五大行齐创新高、科网股普跌，恒科指跌逾3成",
+      "summary": "2026年港股整体呈现\"年初冲高、震荡下行\"的走势：恒生指数年初延续升势，一度重上28000点关口；此后受地缘局势（如美伊冲突）及下半年美国重启加息周期影响，持续震荡走弱，回落至12月中旬的22300点附近。截至12月14日，恒生指数年内累计下跌12.87%，恒生科技指数跌幅更深，为34.14%。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T13:20+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612153955642754.html",
+      "official": false
+    },
+    {
+      "id": "b9357327a43a",
+      "title": "四季度强势股出炉 公募寻找业绩增厚密码",
+      "summary": "天天基金发布与“公司业绩”相关的新信息。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-15T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612153955095038.html",
+      "official": false
+    },
+    {
+      "id": "29ff53160083",
+      "title": "股市面面观丨从屡创新高到股价腰斩，2027年资源板块能否重拾升势？",
+      "summary": "新华财经上海12月18日电（记者葛佳明）今年以来，受国际金属价格大幅波动、全球货币政策转向以及人工智能（AI）投资预期变化等多重因素影响，有色金属板块走出一轮“过山车”行情。从年初黄金股、铜矿股接连创下历史新高，到年末部分矿业龙头股价较高位回落逾五成，市场对大宗商品新一轮“超级周期”的期待逐渐降温。值得关注的是，在股价大幅回落的同时，部分矿业龙头企业盈利仍在刷新历史纪录。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T09:37+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "新华财经",
+      "source_url": "https://finance.eastmoney.com/a/202612183958819745.html",
+      "official": false
+    },
+    {
+      "id": "5e87e590f0f4",
+      "title": "群星闪耀2026丨年终特稿",
+      "summary": "上海，8月7日，上证路演中心，路演直播已经切断。原定时长三小时的网上投资者交流会结束后，宇树科技创始人、董事长王兴兴没有起身离场。他留在座位上，逐条翻看留在网上的提问，一字一句斟酌回复，又多坐了三小时。12天后，8月19日，宇树科技登陆科创板，成为A股市场“人形机器人第一股”。敲钟现场人声鼎沸，王兴兴却神情严肃，不见笑意。高光与冷静，狂欢与隐忧，构成这一幕的两面。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T09:33+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "上海证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612183958819353.html",
+      "official": false
+    },
+    {
+      "id": "3ddef783ad75",
+      "title": "港股恒生指数高开0.78% 恒生科技指数涨0.92%",
+      "summary": "上证报中国证券网讯12月18日，香港恒生指数开盘涨0.78%，恒生科技指数涨0.92%，MiniMax涨超3%，智谱涨超2%。中芯国际、吉利汽车、联想控股涨超1%。快手、哔哩哔哩跌超1%。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T09:33+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "上海证券报·中国证券网",
+      "source_url": "https://finance.eastmoney.com/a/202612183958819115.html",
+      "official": false
+    },
+    {
+      "id": "c2563d4fcd29",
+      "title": "突发利空！300065，收警示函",
+      "summary": "12月17日盘后，海兰信（SZ300065，股价12.04元）发布《关于收到北京证监局警示函的公告》，北京证监局在现场检查中指出，公司在并购海南海兰寰宇海洋信息科技有限公司事项的内幕信息知情人登记管理中存在违规情形，决定对公司及时任董事长申万秋、董事会秘书杨晔出具警示函。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:31+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612183958817046.html",
+      "official": false
+    },
+    {
+      "id": "c505c0be7f7d",
+      "title": "港股开盘：恒生科技指数涨0.92%，恒生指数涨0.78%",
+      "summary": "12月18日，港股开盘，恒生科技指数涨0.92%，恒生指数涨0.78%。个股方面，晶存科技涨28.35%，天岳先进涨7.55%，禾赛-W涨7.05%，罗博特科涨5.5%，万国数据-SW涨5.4%。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T09:31+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "财闻",
+      "source_url": "https://finance.eastmoney.com/a/202612183958815940.html",
+      "official": false
+    },
+    {
+      "id": "e35c6e794778",
+      "title": "新股招股丨「锂电池电解液供应商」昆仑新材启动招股，拟12月29日上市，一手认购金额4560.54港元",
+      "summary": "昆仑新材(03917.HK)发布公告，于12月18日-12月23日招股，公司拟全球发售约4468.4万股股份，预期将于12月29日上市。公司概况昆仑新材是一家锂电池电解液供应商，专注于锂电池电解液及新兴电池材料的研发、生产和销售。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T09:05+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612183958694697.html",
+      "official": false
+    },
+    {
+      "id": "263accb797e6",
+      "title": "新股招股丨「AI数据中心及汽车芯片系统级供应商」瑶芯微启动招股，拟12月29日上市，一手认购金额3232.27港元",
+      "summary": "瑶芯微(09875.HK)发布公告，于12月18日-12月23日招股，公司拟全球发售约1893.51万股股份，预期将于12月29日上市。公司概况瑶芯微是中国的功率器件及音频芯片供应商，已建立涵盖设计、生产工艺开发及销售的一体化业务架构，横跨多个终端市场。借此，公司专注于为汽车、消费电子以及能源及工业（包括AI数据中心电源）市场提供功率器件及音频芯片。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T08:19+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612183958593132.html",
+      "official": false
+    },
+    {
+      "id": "9aad0a6b27c4",
+      "title": "早报丨特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市",
+      "summary": "特朗普炮轰美联储，对沃什表现感到失望；英伟达新商业模式曝光，美光追加360亿美元回购；晶存科技今日在港上市。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T08:04+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612183958552129.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
