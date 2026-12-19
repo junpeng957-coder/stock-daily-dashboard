@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:40+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月19日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 6 条来自监管机构、交易所或央行。重点集中在监管政策、公司业绩、IPO与融资。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "46f33337fe97",
+      "title": "美国证监会：监管政策｜SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "summary": "英文摘要：The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T05:12+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "official": true
+    },
+    {
+      "id": "5b355b979908",
+      "title": "美国证监会：监管政策｜SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "summary": "英文摘要：The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T22:30+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "official": true
+    },
+    {
+      "id": "d368948ef6de",
+      "title": "美国证监会：监管政策｜SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "summary": "英文摘要：As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-16T02:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "official": true
+    },
+    {
+      "id": "750e6b29b0dc",
+      "title": "美国证监会：监管政策｜SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "summary": "英文摘要：The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-15T00:45+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "official": true
+    },
+    {
+      "id": "39ddb17122ec",
+      "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+      "summary": "中新网12月19日电据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:37+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "中国新闻网",
+      "source_url": "https://finance.eastmoney.com/a/202612193959701871.html",
+      "official": false
+    },
+    {
+      "id": "19ae92d0dbbd",
+      "title": "尊界V800制动踏板总成支架断裂问题调查情况公布，江淮召回部分尊界汽车",
+      "summary": "12月19日，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:32+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "上观新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612193959702056.html",
+      "official": false
+    },
+    {
+      "id": "0f8f5d16e454",
+      "title": "“尊界V800汽车刹车踏板支架断裂问题”调查结果公布",
+      "summary": "中新经纬12月19日电今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:18+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "中新经纬",
+      "source_url": "https://finance.eastmoney.com/a/202612193959701516.html",
+      "official": false
+    },
+    {
+      "id": "c2405f66349d",
+      "title": "工业和信息化部、中央网信办、市场监管总局联合调查组关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报",
+      "summary": "针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局（以下统称三部门）在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:14+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "工信微报",
+      "source_url": "https://finance.eastmoney.com/a/202612193959700237.html",
+      "official": false
+    },
+    {
+      "id": "e09e356591c8",
+      "title": "三部门通报尊界汽车刹车踏板支架断裂调查情况",
+      "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:10+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "新华社",
+      "source_url": "https://finance.eastmoney.com/a/202612193959700375.html",
+      "official": false
+    },
+    {
+      "id": "20ea8548be46",
+      "title": "三部门公布“尊界V800事件”调查结果 江淮汽车已制定召回方案",
+      "summary": "今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。之前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。经调查，尊界V800制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T09:01+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "新闻联播",
+      "source_url": "https://finance.eastmoney.com/a/202612193959700142.html",
+      "official": false
+    },
+    {
+      "id": "a2375779a456",
+      "title": "北美市场给彪马大中华区添压力",
+      "summary": "12月对于德国运动品牌彪马来说喜忧参半。12月17日，据精练家GSPRO消息，彪马即将成为国际健身团课IP莱美新的官方运动品牌合作伙伴。由于阿迪达斯和莱美的四年合约将在本月底到期，彪马和莱美的合作预计从2027年1月开始。在续约HYROX之后，彪马继续在综合训练领域发力。尽管在获取顶级运动资源方面不手软，但彪马的业绩修复计划，又遇到了新的麻烦。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T09:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612193959697959.html",
+      "official": false
+    },
+    {
+      "id": "53985eea4dc6",
+      "title": "AI早报 | 英伟达新商业模式细节浮出水面；Anthropic英国员工2025年平均薪酬约120万英镑",
+      "summary": "英伟达新商业模式细节浮出水面，拟与云服务商实行GPU租赁收入分成据报道，英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款VeraRubin200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T09:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612193959697697.html",
+      "official": false
+    },
+    {
+      "id": "0ac5d7972620",
+      "title": "消费电子板块16只超跌股业绩有望持续高增长",
+      "summary": "人民财讯12月19日电，12月以来消费电子板块在表现活跃的同时，交易型资金先行回流。以万得消费电子板块166只概念股为分析对象，从融资资金来看，最新（12月17日）融资余额合计超过2598亿元，较11月末小幅增加约20亿元，终结了此前连续5个月下滑的局面。从机构关注度来看，12月以来（12月1日至18日），10余只概念股获得机构调研，全志科技、漫步者等多只个股获得多家机构调研。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T08:54+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "证券时报网",
+      "source_url": "https://finance.eastmoney.com/a/202612193959697055.html",
+      "official": false
+    },
+    {
+      "id": "b194411b1bc2",
+      "title": "CNBC：公司业绩｜Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "英文摘要：Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T05:27+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "official": false
+    },
+    {
+      "id": "fa59bd944155",
+      "title": "CNBC：利率与通胀｜New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "英文摘要：Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T03:54+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "official": false
+    },
+    {
+      "id": "06e9e70bdee6",
+      "title": "透视智驾收费困局：一场车企利润与消费习惯的深度博弈",
+      "summary": "随着智驾渗透率持续提升，近期围绕智驾收费与否的话题讨论热度居高不下。据了解，今年11月底，一家造车新势力宣布即将开启智驾收费模式，计划在明年二季度面向新购车用户推出智驾付费订阅服务，这一显著转向叠加相关高管言论，迅速引发市场热议。此后，特斯拉、蔚来等被市场划入智驾“收费派”阵营，而理想汽车、零跑汽车、奇瑞汽车等诸多车企则被归入“免费派”阵营。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T03:31+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "中国经营网",
+      "source_url": "https://finance.eastmoney.com/a/202612193959475825.html",
+      "official": false
+    },
+    {
+      "id": "6389f7bec13a",
+      "title": "CNBC：利率与通胀｜The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "英文摘要：The central bank's famous \"dot plot\" faces an uncertain future.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-19T01:11+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "official": false
+    },
+    {
+      "id": "f2c33fabb68b",
+      "title": "美国证监会：IPO与融资｜SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "summary": "英文摘要：The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T21:50+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "official": true
+    },
+    {
+      "id": "6c297657368e",
+      "title": "CNBC：监管政策｜Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+      "summary": "英文摘要：Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T21:15+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "official": false
+    },
+    {
+      "id": "ee18fb7febd4",
+      "title": "2026港股大盘点丨恒指年内跌12%，新股商米科技涨近13倍领跑涨幅榜，AI与业绩股撑起十大名单",
+      "summary": "截至12月16日收市，恒指年内跌约12%、恒生科技跌超三成——但指数不好看，不代表港股没机会。前11个月港股IPO集资额约4,103亿港元，新股、AI、AI制药、算力硬件轮番登场，翻倍牛股成批出现。\"指数跌、个股热\"，是2026年港股最准确的注脚。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T13:10+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612183958911415.html",
+      "official": false
+    },
+    {
+      "id": "15bfe125d401",
+      "title": "快手年内二度被重罚 平台审核失守引监管重拳",
+      "summary": "【快手年内二度被重罚 平台审核失守引监管重拳】12月17日，市场监管总局再度对食品安全领域开出巨额罚单。因快手平台对3740家入网餐饮店铺未依法履行资质审查义务，市场监管总局责令其暂停新增网络餐饮外卖店铺业务3个月，并处罚没款共计4.17亿元。事实上，监管部门依法从严从重打击“幽灵外卖”等食品安全违法行为是常态化、持续性的，不是“运动式执法”，更不会是一阵风。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T10:59+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612183958866177.html",
+      "official": false
+    },
+    {
+      "id": "ea9c09297394",
+      "title": "阿里MaaS业务ARR何以突飞猛进？",
+      "summary": "【阿里MaaS业务ARR何以突飞猛进？】记者12月17日获悉，目前，阿里巴巴MaaSARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。半年前，该项收入还是另一个量级。今年5月，阿里在财报会上首次披露MaaS ARR为80亿元，并提出本财年底（至2027年3月底）300亿元的目标。到了8月，这一数字达到160亿元，到12月中旬已增至300亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T07:28+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "上海证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612183958316890.html",
+      "official": false
+    },
+    {
+      "id": "bfa392910133",
+      "title": "CNBC：公司业绩｜Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "summary": "英文摘要：Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T06:15+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "official": false
+    },
+    {
+      "id": "06a9aecf4882",
+      "title": "晚报丨民主党发布AI“监管蓝图”，微软和亚马逊加入白宫AI协议；美光盘后发财报；“大空头”买入英伟达看涨期权；涉“幽灵外卖” 快手平台被罚没4.17亿元",
+      "summary": "港股三大指数小幅收跌，科网股下跌，半导体、光通信、AI软件概念活跃，黄金股上涨；美股期货上涨，英伟达等科技芯片股走强，原油、金银上涨；微软亚马逊加入白宫AI安全协议；快手被罚4.17亿元；OpenAI融资遇冷；美国楼市恶化。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T18:18+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612173958023728.html",
+      "official": false
+    },
+    {
+      "id": "b1a58879efad",
+      "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
+      "summary": "【涉“幽灵外卖” 快手平台被罚没4.17亿元】依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增网络餐饮外卖店铺业务3个月，并处以罚没款共计4.17亿元；对平台企业法定代表人和食品安全总监处以罚款合计327.29万元。案件涉及的网络餐饮店铺已全部下架。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-17T18:00+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "央视新闻客户端",
+      "source_url": "https://finance.eastmoney.com/a/202612173958015690.html",
+      "official": false
+    },
+    {
+      "id": "45fec0f15958",
+      "title": "对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭",
+      "summary": "【对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭】不同于产品的参数喧嚣，壁仞科技（06082.HK）战略投融资副总裁刘扬反复提及的是“信任”“交付”“可迭代性”这些更接近商业本质的词。2026年上半年，壁仞科技实现营收12.36亿元，同比增长近20倍，毛利率提升至42.7%，期内亏损同比收窄76.4%。数字之外，她更愿意谈论的是：国产GPU如何真正从“能用”走向“在真实部署中创造经济效益”。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T11:42+08:00",
+      "importance": 3,
+      "market_tone": "混合",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612173957808674.html",
+      "official": false
+    },
+    {
+      "id": "e4702c5f3137",
+      "title": "香港交易所歡迎首批追蹤香港交易所科技100指數的槓桿及反向產品上市",
+      "summary": "香港交易所发布与“IPO与融资”相关的新信息。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-17T09:44+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "香港交易所",
+      "source_url": "https://www.hkex.com.hk/News/News-Release/2026/261217news?sc_lang=zh-HK",
+      "official": true
+    },
+    {
+      "id": "550a0f63ce57",
+      "title": "港股IPO冲刺新高：投行座次重排 中资机构领跑",
+      "summary": "【港股IPO冲刺新高：投行座次重排 中资机构领跑】数据显示，截至12月18日，今年以来港股市场共有134家公司完成IPO，数量同比增长；募资总额达4112亿港元，同比大增超40%，不仅远超2025年全年水平，更创下近五年新高。IPO数量抬升的同时，保荐格局也在加速重构，中资投行的市场主导权进一步增强。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-19T08:42+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612183959142085.html",
+      "official": false
+    },
+    {
+      "id": "55aa12ac555c",
+      "title": "郭广昌年内减持重庆农商银行H股超2亿股 此前提出“清仓”计划",
+      "summary": "港交所披露易最新信息显示，郭广昌控股的复星国际（00656.HK）通过旗下企业于12月14日在场内减持219.2万股重庆农村商业银行（渝农商行，601077.SH；重庆农商银行，03618.HK）H股股份，减持均价为每股6.41港元，套现约1405万港元。此次减持后，复星国际持有该行H股约1.26亿股。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-18T18:29+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612183959151311.html",
+      "official": false
+    },
+    {
+      "id": "13cd30777acb",
+      "title": "晚报丨今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；华尔街大砍美光目标价，股价盘前跌近6%；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱",
+      "summary": "12月18日，港股三大指数早盘高开，盘中持续回落，美股三大股指期货涨跌不一，科技股盘前普跌，今夜7.6万亿美元期权到期；全球市场年底或迎1400亿美元买盘；伯恩斯坦称英伟达当“包租公”比“卖铲人”更赚钱。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-18T18:16+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612183959140775.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
