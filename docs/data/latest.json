@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T09:33+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:30+08:00",
   "timezone": "Asia/Shanghai",
   "model": "zero-api-rules-v1",
-  "headline": "12月21日 全球股市与基金晨报",
+  "headline": "12月22日 全球股市与基金晨报",
   "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 6 条来自监管机构、交易所或央行。重点集中在公司业绩、监管政策、IPO与融资。一条资讯可能进入多个板块，不构成买卖建议。",
   "coverage": {
     "A股": 10,
@@ -15,6 +15,24 @@
     "ETF": 10
   },
   "items": [
+    {
+      "id": "7827b5695f58",
+      "title": "美国证监会：监管政策｜SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "summary": "英文摘要：The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T00:52+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "美国证监会",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "official": true
+    },
     {
       "id": "46f33337fe97",
       "title": "美国证监会：监管政策｜SEC Rescinds Regulation NMS Rules 611 and 610(e)",
@@ -70,27 +88,9 @@
       "official": true
     },
     {
-      "id": "750e6b29b0dc",
-      "title": "美国证监会：监管政策｜SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "summary": "英文摘要：The Securities and Exchange Commission today approved the 2027 budget for the Public Company Accounting Oversight Board (PCAOB) and the related accounting support fee.The 2027 PCAOB budget totals $349.9 million. The 2027 budget reflects a 3.4% ($12.2…",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-15T00:45+08:00",
-      "importance": 4,
-      "market_tone": "中性",
-      "source_name": "美国证监会",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-      "official": true
-    },
-    {
-      "id": "cf80f4247e34",
-      "title": "中国农业发展银行总行专家委员会原委员杜晓力被开除党籍和公职",
-      "summary": "【中国农业发展银行总行专家委员会原委员杜晓力被开除党籍和公职】据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国农业发展银行纪检监察组和贵州省遵义市监委对中国农业发展银行总行专家委员会原委员杜晓力严重违纪违法问题进行了立案审查调查。",
+      "id": "c3979e73362a",
+      "title": "CAR-T医疗服务费用纳入医保支付 创新药板块早盘一度活跃",
+      "summary": "新华财经北京12月22日电（王媛媛）创新药概念震荡拉升，石药景峰涨停，百诚医药、昊帆生物、迪哲医药、泰格医药、海创药业跟涨。消息面上，国家医保局22日印发《国家医疗保障局办公室关于做好嵌合抗原受体T细胞治疗（CAR-T）医疗服务价格和医保支付工作的通知》，理顺CAR-T细胞治疗相关诊疗服务收费渠道，明确新增价格项目与医保支付规则，补齐这项前沿肿瘤疗法的配套支付环节。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -98,11 +98,238 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-21T09:03+08:00",
+      "published_at": "2026-12-22T11:23+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "新华财经",
+      "source_url": "https://finance.eastmoney.com/a/202612223961143237.html",
+      "official": false
+    },
+    {
+      "id": "4c42753a8cd0",
+      "title": "中山证券涉“空壳债”纠纷案再有起伏，或影响锦龙股份业绩",
+      "summary": "作者|韩永先张昕迎2026年12月20日，锦龙股份（000712.SZ）一纸公告，将一场跨越13年的证券欺诈纠纷重新拉回公众视野。锦龙股份公告称，其控股子公司中山证券收到最高人民法院《民事裁定书》，裁定中金创新（北京）资产管理有限公司（下称中金创新）与中山证券等证券欺诈责任纠纷一案由最高人民法院提审。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T11:22+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "时代财经APP",
+      "source_url": "https://finance.eastmoney.com/a/202612223961144342.html",
+      "official": false
+    },
+    {
+      "id": "0bf9dc264749",
+      "title": "ST易购拟回购1.5亿元至2.5亿元股份",
+      "summary": "12月21日，ST易购（002024）发布公告，公司拟使用自有资金以集中竞价交易方式回购股份，回购资金总额不低于1.5亿元且不超过2.5亿元，回购价格不超过1.56元/股，预计回购股份数量约为9615万股至1.6亿股，占公司总股本的1.04%-1.73%。2026年前三季度，ST易购实现收入268.90亿元，归母净利润5412万元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T11:21+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612223961144583.html",
+      "official": false
+    },
+    {
+      "id": "7135e72059ba",
+      "title": "绿地控股拟回购5000万元至1亿元股份",
+      "summary": "12月21日，绿地控股（600606）发布公告，拟以5000万元至1亿元自有资金回购股份，回购价格不超过1.1元/股，回购股份拟用于维护公司价值及股东权益。2026年前三季度，绿地控股实现收入909.26亿元，归母净利润-7.22亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T11:18+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612223961141754.html",
+      "official": false
+    },
+    {
+      "id": "4822347e9487",
+      "title": "年末低价股“渡劫”，一批昔日明星公司进入退市倒计时",
+      "summary": "十二月最后不到10个交易日，A股低价股正在经历一场无声的挤压。12月21日，ST易购（002024.SZ）放量跌停，股价跌穿“1元红线”，进入了面值退市的倒计时；金科股份（000656.SZ）一字跌停，封单超过两千万手，股价定格在0.46元，即便2026年剩余交易日全部涨停，也无法回到1元上方。同一时间，还有不少低价股股价滑落至不足1元，形势不容乐观。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T11:12+08:00",
       "importance": 3,
       "market_tone": "偏谨慎",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612223961141620.html",
+      "official": false
+    },
+    {
+      "id": "f8f1aee6bcff",
+      "title": "*ST春兴子公司签和解协议，预计增本期净利润约2.4亿元",
+      "summary": "12月21日，*ST春兴（002547）发布公告，公司子公司近期与南京广顺电子技术研究所有限公司签署了《债权债务和解协议》，旨在缓解债务压力，降低资产负债率。此次和解涉及的债务金额共计954万元，其中苏州迈特通信设备（苏州）有限公司和解债务495万元，春兴精工（麻城）有限公司和解债务459万元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T11:08+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202612223961139760.html",
+      "official": false
+    },
+    {
+      "id": "a0a931b2dfc3",
+      "title": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+      "summary": "【多个红利指数调降银行股权重 释放哪些信号？大资金如何看？】近期多只主流红利指数完成集中调样，部分指数下调银行板块权重，多家国有大行被调出样本，引发市场对红利板块后续走势的讨论。业内人士解读称，本次调整是依照指数编制规则开展的常规调仓，部分银行股因涨幅过高而股息率被拉低，因而被调出指数样本。同时，调样后，多个红利指数的行业均衡性进一步提升。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T09:56+08:00",
+      "importance": 3,
+      "market_tone": "中性",
       "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612213959992962.html",
+      "source_url": "https://finance.eastmoney.com/a/202612223961098084.html",
+      "official": false
+    },
+    {
+      "id": "538340ef9de5",
+      "title": "早报丨美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划",
+      "summary": "美众议院通过芯片出口管制法案；英伟达承诺加强监管并保持AI领先；Anthropic发布Claude 5.6系列模型，OpenAI推出Voyager计划。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T08:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612223960864433.html",
+      "official": false
+    },
+    {
+      "id": "02c18f46898a",
+      "title": "芯天下上岸，存储热“续杯”",
+      "summary": "【芯天下上岸，存储热“续杯”】半年录得112.5%的营收同比增长后，赶在存储红利期内，代码型闪存芯片企业芯天下即将靠岸港交所。12月21日，芯天下启动全球发售，预计12月30日在港交所主板上市。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T08:23+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "北京商报",
+      "source_url": "https://finance.eastmoney.com/a/202612213960518382.html",
+      "official": false
+    },
+    {
+      "id": "d7b4850d5f90",
+      "title": "多家*ST公司触发交易类退市 年末“保壳”存不确定性",
+      "summary": "【多家*ST公司触发交易类退市 年末“保壳”存不确定性】时值年末，*ST公司“保壳”压力陡增，伴随投资者“用脚投票”，多家公司股价连续下跌，频频触及交易类强制退市情形。据记者统计：截至12月18日收盘，四季度以来，*ST瑞茂、*ST东珠、*ST卓然和*ST岭南4家公司分别因面值、市值指标踩线触发交易类强制退市；*ST启环、金科股份股价连续下跌，已基本锁定交易类强制退市。加上前三季度的4家公司，今年以来交易类强制退市（含锁定）的公司至少有10家。此外，另有10余家公司股价、市值已首次触及退市“红线”，拉响退市警报。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T06:30+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "上海证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612223960595210.html",
+      "official": false
+    },
+    {
+      "id": "1790c881b473",
+      "title": "CNBC：利率与通胀｜10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "summary": "英文摘要：U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T05:07+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "official": false
+    },
+    {
+      "id": "3acee37fce8c",
+      "title": "CNBC：公司业绩｜Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "summary": "英文摘要：Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T03:52+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "official": false
+    },
+    {
+      "id": "b31a81cc8a0f",
+      "title": "CNBC：利率与通胀｜Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "summary": "英文摘要：Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-21T18:29+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "official": false
+    },
+    {
+      "id": "ef560991cfb1",
+      "title": "首尾收益差逾九十个百分点 浮动费率机制考验公募营收韧性",
+      "summary": "天天基金发布与“公司业绩”相关的新信息。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-21T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612213959944018.html",
       "official": false
     },
     {
@@ -124,41 +351,6 @@
       "official": false
     },
     {
-      "id": "dba11c0dd4d5",
-      "title": "港股早报 | Anthropic市值突破2万亿美元 腾讯控股明年3月披露全年业绩",
-      "summary": "热点聚焦1.日本央行货币政策会议12月18日以7比2票数通过加息25个基点，将政策利率上调至1.5%，创1995年以来新高，新利率自12月21日生效。这是日本央行年内第三次加息。行长植田和男表示没有预设特定的加息节奏。2.香港特区行政长官李家超将于12月20日至22日赴北京述职，离港期间由政务司司长陈国基署理行政长官职务。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-21T08:57+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612213959994170.html",
-      "official": false
-    },
-    {
-      "id": "69fd70e3e9b3",
-      "title": "广电运通子公司中金支付牌照续展审查中止：历史风险商户合规整改推进，相关整改已基本完成，期间各项支付业务正常开展",
-      "summary": "12月20日晚间，广电运通集团股份有限公司（以下简称“广电运通”或“公司”）发布关于控股子公司中金支付《支付业务许可证》处于中止续展审查阶段的公告。公告称，控股子公司中金支付《支付业务许可证》目前处于中止续展审查阶段。此次中止审查系中金支付为推进前期个别历史风险商户相关合规整改，主动向中国人民银行申请并由监管机构作出决定，目前相关整改工作已基本完成。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-21T08:51+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "深圳商报·读创",
-      "source_url": "https://finance.eastmoney.com/a/202612213959991268.html",
-      "official": false
-    },
-    {
       "id": "ba01ba400e1a",
       "title": "新股资讯丨「机器人解决方案提供商」优艾智合启动招股，拟12月30日上市，一手认购金额3272.67港元",
       "summary": "优艾智合机器人(03671.HK)发布公告，于12月21日-12月24日招股，公司拟全球发售约3473.36万股股份，预期将于12月30日上市。公司概况公司是一家移动操作机器人解决方案提供商。公司开发及销售移动操作机器人及相关软件，主要服务于工业物流及巡检运维场景的客户。于业绩记录期间，公司的大部分收入来自中国内地，亦有较少部分来自海外市场。",
@@ -176,76 +368,6 @@
       "official": false
     },
     {
-      "id": "1d6bece14da5",
-      "title": "CNBC：利率与通胀｜3 big things we're watching in the holiday-shortened trading week ahead",
-      "summary": "英文摘要：The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-21T02:18+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-      "official": false
-    },
-    {
-      "id": "ed46711b266b",
-      "title": "MarketWatch：公司业绩｜How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "summary": "英文摘要：Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-20T23:01+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "official": false
-    },
-    {
-      "id": "e7274614fbcc",
-      "title": "CNBC：利率与通胀｜Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-      "summary": "英文摘要：Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-20T22:30+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "official": false
-    },
-    {
-      "id": "aabbc240d42b",
-      "title": "CNBC：公司业绩｜'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "summary": "英文摘要：Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-19T20:00+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-      "official": false
-    },
-    {
       "id": "34b46ac77fbe",
       "title": "港股One Week | 做空封神的人，成了港股最响的多头",
       "summary": "做空封神的人，成了港股最响的多头这周最有意思的，不是跌了多少，是谁在喊买。一个靠做空封神的人，第三次发长文开始喊多港股——血流成河时买入。空头变多头，画面本身就够魔幻。别急着惊讶。他是一页页翻财报算出来的：某电商巨头核心利润比六年前翻了倍，股价却跌掉三分之二。他的原话是，市场把“暂时性损伤”当成了“永久性损伤”。好公司被当烂公司定价了。",
@@ -260,23 +382,6 @@
       "market_tone": "中性",
       "source_name": "每日经济新闻",
       "source_url": "https://finance.eastmoney.com/a/202612193959707185.html",
-      "official": false
-    },
-    {
-      "id": "b194411b1bc2",
-      "title": "CNBC：公司业绩｜Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "英文摘要：Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-19T05:27+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
       "official": false
     },
     {
@@ -314,93 +419,6 @@
       "official": false
     },
     {
-      "id": "15bfe125d401",
-      "title": "快手年内二度被重罚 平台审核失守引监管重拳",
-      "summary": "【快手年内二度被重罚 平台审核失守引监管重拳】12月17日，市场监管总局再度对食品安全领域开出巨额罚单。因快手平台对3740家入网餐饮店铺未依法履行资质审查义务，市场监管总局责令其暂停新增网络餐饮外卖店铺业务3个月，并处罚没款共计4.17亿元。事实上，监管部门依法从严从重打击“幽灵外卖”等食品安全违法行为是常态化、持续性的，不是“运动式执法”，更不会是一阵风。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-18T10:59+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "第一财经",
-      "source_url": "https://finance.eastmoney.com/a/202612183958866177.html",
-      "official": false
-    },
-    {
-      "id": "ea9c09297394",
-      "title": "阿里MaaS业务ARR何以突飞猛进？",
-      "summary": "【阿里MaaS业务ARR何以突飞猛进？】记者12月17日获悉，目前，阿里巴巴MaaSARR（AI模型与应用服务年化经常性收入）已突破300亿元，提前3个月完成本财年目标。半年前，该项收入还是另一个量级。今年5月，阿里在财报会上首次披露MaaS ARR为80亿元，并提出本财年底（至2027年3月底）300亿元的目标。到了8月，这一数字达到160亿元，到12月中旬已增至300亿元。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-18T07:28+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "上海证券报",
-      "source_url": "https://finance.eastmoney.com/a/202612183958316890.html",
-      "official": false
-    },
-    {
-      "id": "06a9aecf4882",
-      "title": "晚报丨民主党发布AI“监管蓝图”，微软和亚马逊加入白宫AI协议；美光盘后发财报；“大空头”买入英伟达看涨期权；涉“幽灵外卖” 快手平台被罚没4.17亿元",
-      "summary": "港股三大指数小幅收跌，科网股下跌，半导体、光通信、AI软件概念活跃，黄金股上涨；美股期货上涨，英伟达等科技芯片股走强，原油、金银上涨；微软亚马逊加入白宫AI安全协议；快手被罚4.17亿元；OpenAI融资遇冷；美国楼市恶化。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-17T18:18+08:00",
-      "importance": 3,
-      "market_tone": "混合",
-      "source_name": "东方财富(国际)",
-      "source_url": "https://finance.eastmoney.com/a/202612173958023728.html",
-      "official": false
-    },
-    {
-      "id": "b1a58879efad",
-      "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
-      "summary": "【涉“幽灵外卖” 快手平台被罚没4.17亿元】依据《中华人民共和国食品安全法》第一百三十一条及《中华人民共和国食品安全法实施条例》第七十五条等规定，市场监管总局组织对快手平台和相关责任人依法实施行政处罚。其中，对快手平台责令暂停新增网络餐饮外卖店铺业务3个月，并处以罚没款共计4.17亿元；对平台企业法定代表人和食品安全总监处以罚款合计327.29万元。案件涉及的网络餐饮店铺已全部下架。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-17T18:00+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "央视新闻客户端",
-      "source_url": "https://finance.eastmoney.com/a/202612173958015690.html",
-      "official": false
-    },
-    {
-      "id": "45fec0f15958",
-      "title": "对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭",
-      "summary": "【对话壁仞科技刘扬：国产GPU迈过能用门槛 交付成新分水岭】不同于产品的参数喧嚣，壁仞科技（06082.HK）战略投融资副总裁刘扬反复提及的是“信任”“交付”“可迭代性”这些更接近商业本质的词。2026年上半年，壁仞科技实现营收12.36亿元，同比增长近20倍，毛利率提升至42.7%，期内亏损同比收窄76.4%。数字之外，她更愿意谈论的是：国产GPU如何真正从“能用”走向“在真实部署中创造经济效益”。",
-      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
-      "region": "港股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-17T11:42+08:00",
-      "importance": 3,
-      "market_tone": "混合",
-      "source_name": "21世纪经济报道",
-      "source_url": "https://finance.eastmoney.com/a/202612173957808674.html",
-      "official": false
-    },
-    {
       "id": "e4702c5f3137",
       "title": "香港交易所歡迎首批追蹤香港交易所科技100指數的槓桿及反向產品上市",
       "summary": "香港交易所发布与“IPO与融资”相关的新信息。",
@@ -418,125 +436,108 @@
       "official": true
     },
     {
-      "id": "1c20a02cd6c2",
-      "title": "筹划重大事项，ST龙元12月21日起停牌",
-      "summary": "北京商报讯（记者马换换李佳雪）12月21日早间，ST龙元（600491）披露公告称，公司接相关方通知，正在筹划涉及公司的重大事项。公司股票将于12月21日起停牌，预计停牌时间不超过1个交易日。ST龙元表示，目前本次重大事项仍处于筹划阶段，具体重大事项方案仍在商讨论证中，尚存在不确定性。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-21T09:31+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "北京商报",
-      "source_url": "https://finance.eastmoney.com/a/202612213960008497.html",
-      "official": false
-    },
-    {
-      "id": "c4f05f170347",
-      "title": "泓毅股份上市首日获融资买入688.68万元，占成交额的0.95%",
-      "summary": "泓毅股份（920097）上市首日上涨22.24%，换手率达93.49%，成交额为7.22亿元。证券时报·数据宝统计显示，融资融券交易方面，该股上市首日融资买入额为688.68万元，占该股全天交易额的0.95%，最新融资余额为608.86万元，占流通市值的比例为0.81%。",
-      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-21T09:29+08:00",
-      "importance": 2,
-      "market_tone": "偏积极",
-      "source_name": "证券时报网",
-      "source_url": "https://finance.eastmoney.com/a/202612213960008226.html",
-      "official": false
-    },
-    {
-      "id": "12446df877c4",
-      "title": "港股开盘：恒生科技指数涨0.49%，恒生指数涨0.14%",
-      "summary": "12月21日，港股开盘，恒生科技指数涨0.49%，恒生指数涨0.14%。个股方面，鼎泰高科涨10.7%，蔚来-SW涨6.01%，小鹏集团-W涨4.5%，MINIMAX-W涨3.38%，老铺黄金涨3.21%；先声药业跌8.08%，智云科技建设跌3.12%，耐世特跌3.05%。",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-21T09:24+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "财闻",
-      "source_url": "https://finance.eastmoney.com/a/202612213960006218.html",
-      "official": false
-    },
-    {
-      "id": "e3a7aad8be65",
-      "title": "君亭酒店再度筹划控制权变更，12月21日起停牌，前次湖北文旅入主已终止",
-      "summary": "【君亭酒店再度筹划控制权变更，12月21日起停牌，前次湖北文旅入主已终止】君亭酒店(301073.SZ)公告再度启动控制权变更筹划，控股股东吴启元正在推进控制权变更相关工作，该事项或将改变上市公司控股股东与实际控制人，公司股票将于12月21日开市起停牌，预计停牌不超过两个交易日，目前交易各方尚未签署正式协议，方案仍在磋商论证，本次交易能否落地尚存不确定性。",
-      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金"
-      ],
-      "published_at": "2026-12-21T09:22+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "21财经",
-      "source_url": "https://finance.eastmoney.com/a/202612213960003282.html",
-      "official": false
-    },
-    {
-      "id": "c405d9260403",
-      "title": "ETF规模速报 | 沪深300ETF华泰柏瑞净流入超112亿元，中证500ETF南方净流出超11亿元",
-      "summary": "上周五三大指数涨跌不一，沪指尾盘翻红，创业板指跌超1%。盘面上，旅游、创新药概念走强，电力板块盘中异动拉升；下跌方面，算力、机器人概念震荡回落。",
+      "id": "3f42d6a13d3d",
+      "title": "产品端多点开花 年内新基金发行规模突破1.1万亿元",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
       "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
       "region": "A股",
       "asset_types": [
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-21T09:21+08:00",
+      "published_at": "2026-12-22T12:00+08:00",
       "importance": 2,
-      "market_tone": "偏谨慎",
-      "source_name": "每日经济新闻",
-      "source_url": "https://finance.eastmoney.com/a/202612213960007338.html",
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612223960595587.html",
       "official": false
     },
     {
-      "id": "7fc64505b667",
-      "title": "缩量行情板块分化加剧，消费逆势走强，机器人等科技赛道进入强弱验证期",
-      "summary": "导读：①大消费逆势修复，叠加海南自贸、跨年出行预期，人气标的走强；②人形机器人板块大幅分歧，今日修复力度是题材强弱验证关键；③量子科技、网络安全方向局部走强，海外AI安全、网络攻击事件持续提供事件催化。市场延续缩量整理格局，三大指数涨跌不一，创业板指高开低走最终跌超1%。",
+      "id": "7a40b7f34570",
+      "title": "CNBC：市场与交易｜Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "summary": "英文摘要：The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
       "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "A股",
+      "region": "美股",
       "asset_types": [
         "股票",
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-21T09:18+08:00",
+      "published_at": "2026-12-22T10:53+08:00",
       "importance": 2,
       "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612213960003428.html",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
       "official": false
     },
     {
-      "id": "da087360f6ab",
-      "title": "星拓微电子完成近20亿元Pre-IPO轮融资",
-      "summary": "【星拓微电子完成近20亿元Pre-IPO轮融资】12月21日，据泰合资本消息，近日，成都星拓微电子科技股份公司（以下简称\"星拓微电子\"）完成近20亿元Pre-IPO轮融资，泰合资本担任其长期财务顾问。资料显示，星拓微电子创立于2019年，总部位于成都，在全国多地设有研发中心，公司专注于互联芯片的研发与销售，是一家互联芯片解决方案提供商。",
+      "id": "3bd2e99d3533",
+      "title": "智谱、Minimax连续暴涨 都是沾了Anthropic的光？",
+      "summary": "【智谱、Minimax连续暴涨 都是沾了Anthropic的光？】业内人士看来，近一个月港股大模型个股表现，与Anthropic（ANT）的快速上涨和纳入各类指数，有被动资金买入有关；Anthropic近期股价持续上涨，上周五在美股市场创下156美元历史新高。虽然香港AI应用投资标的与Anthropic无直接股权关联，但在板块映射层面联动性较高。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T09:12+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "第一财经",
+      "source_url": "https://finance.eastmoney.com/a/202612213960338217.html",
+      "official": false
+    },
+    {
+      "id": "a85be6d97021",
+      "title": "2026年已有58家港股公司退市",
+      "summary": "【2026年已有58家港股公司退市】今年以来，港股市场优胜劣汰机制持续显效。数据显示，截至12月18日，年内58家港股公司退市，其中主板45家、GEM（香港创业板）13家。44家被强制除牌，超过2025年全年的31家。此外，据港交所11月30日发布的《有关首次公开招股申请、除牌和停牌公司之报告》，停牌三个月及以上公司有87家，12家已获上市委员会批准除牌。",
       "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
-      "region": "A股",
+      "region": "港股",
       "asset_types": [
         "股票",
         "基金"
       ],
-      "published_at": "2026-12-21T09:16+08:00",
+      "published_at": "2026-12-22T07:41+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "经济参考报",
+      "source_url": "https://finance.eastmoney.com/a/202612223960602986.html",
+      "official": false
+    },
+    {
+      "id": "901c2bc89f5a",
+      "title": "港股IPO基石投资者阵容扩围 国际长钱加速布局",
+      "summary": "【港股IPO基石投资者阵容扩围 国际长钱加速布局】今年以来，港股IPO基石投资者阵容持续扩容，呈现出机构类型更加多元、国际参与更加活跃、头部机构布局更加广泛的特点。万得数据显示，截至12月21日，年内共有134家公司在港交所完成IPO（首次公开募股），同比增长28.85%。其中，109家公司披露基石投资者认购记录，共计1141笔，认购金额合计1646.34亿港元，占同期港股IPO募资总额的39.7%。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-22T07:36+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "证券日报",
+      "source_url": "https://finance.eastmoney.com/a/202612223960589758.html",
+      "official": false
+    },
+    {
+      "id": "35095e19a0fb",
+      "title": "CNBC：市场与交易｜Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "summary": "英文摘要：CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-22T07:25+08:00",
       "importance": 2,
       "market_tone": "中性",
-      "source_name": "界面新闻",
-      "source_url": "https://finance.eastmoney.com/a/202612213960000187.html",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
       "official": false
     }
   ],
