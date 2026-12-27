@@ -1,20 +1,38 @@
 {
   "version": 1,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T10:38+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:54+08:00",
   "timezone": "Asia/Shanghai",
   "model": "zero-api-rules-v1",
-  "headline": "12月26日 全球股市与基金晨报",
-  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 26 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 1 条来自监管机构、交易所或央行。重点集中在监管政策、利率与通胀、基金与ETF。一条资讯可能进入多个板块，不构成买卖建议。",
+  "headline": "12月27日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 25 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 2 条来自监管机构、交易所或央行。重点集中在监管政策、市场与交易、IPO与融资。一条资讯可能进入多个板块，不构成买卖建议。",
   "coverage": {
     "A股": 10,
     "港股": 10,
-    "美股": 6,
+    "美股": 5,
     "股票": 10,
     "基金": 10,
     "ETF": 10
   },
   "items": [
+    {
+      "id": "6fb40a3f5e50",
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-25T12:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "official": true
+    },
     {
       "id": "7827b5695f58",
       "title": "美国证监会：监管政策｜SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
@@ -34,9 +52,9 @@
       "official": true
     },
     {
-      "id": "c523bd94af51",
-      "title": "好想来母公司因信披违规被罚，董事长及财务总监同时辞职",
-      "summary": "北京商报讯（记者郭秀娟王悦彤）近日，量贩零食品牌“好想来”母公司万辰集团发布公告称，公司及相关当事人于2026年12月24日收到中国证监会福建监管局下发的行政处罚事先告知书，因未按规定披露超额关联交易、额外收益，万辰集团被罚230万元，前任董事长王健坤、公司现任副总经理兼财务总监蔡冬娜、现任董事长王丽卿分别被罚款110万元、100万元、90万元。",
+      "id": "746a7af04501",
+      "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%",
+      "summary": "茅台年末重磅大会明确代售模式“赛马”机制规则，2027年实行超额累进佣金制度，渠道商“激励包”最高档提至8%。12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开，主题为“以消费者为中心，全面推动渠道转型、服务跃升”。对于备受关注的渠道商代售模式“赛马”机制，此次会议进一步明确相关规则。",
       "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
       "region": "A股",
       "asset_types": [
@@ -44,191 +62,62 @@
         "基金",
         "ETF"
       ],
-      "published_at": "2026-12-26T10:17+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "北京商报",
-      "source_url": "https://finance.eastmoney.com/a/202612263964904696.html",
-      "official": false
-    },
-    {
-      "id": "44f1058a94e5",
-      "title": "股民套利收益率或达45%！宁波国资出手，ST龙元退市风险解除？",
-      "summary": "时代周报发布与“监管政策”相关的新信息。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T10:16+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "时代周报",
-      "source_url": "https://finance.eastmoney.com/a/202612263964904726.html",
-      "official": false
-    },
-    {
-      "id": "139c825c3852",
-      "title": "2名财经大V，被出具警示函",
-      "summary": "广东证监局12月23日发布两份警示函决定，对两名无证券投资咨询从业资格却从事有偿荐股的自媒体大V采取行政监管措施。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T10:11+08:00",
+      "published_at": "2026-12-27T08:58+08:00",
       "importance": 3,
       "market_tone": "中性",
-      "source_name": "财联社",
-      "source_url": "https://finance.eastmoney.com/a/202612263964905841.html",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612273965162480.html",
       "official": false
     },
     {
-      "id": "4e69d8db413c",
-      "title": "精艺股份被证监会立案 涉嫌信披违法违规",
-      "summary": "中经记者孙汝祥夏欣北京报道精艺股份（002295.SZ）2026年12月25日公告，当日收到中国证监会下发的《立案告知书》。因公司涉嫌信息披露违法违规，中国证监会决定对公司立案。公告称，目前公司各项经营活动和业务均正常开展。此前的2025年6月24日，广东证监局作出对精艺股份采取责令改正措施并对黄裕辉等采取出具警示函措施的决定。该局发现精艺股份存在以下违规行为。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "id": "43c76bab40ac",
+      "title": "一座铜矿撑起七成净利，巨龙增储能否解开藏格矿业依附困局？",
+      "summary": "12月23日晚间，藏格矿业（000408.SZ）更新了参股公司巨龙铜业的资源储量。巨龙铜业手握我国最大铜矿，根据有关部门最新的评审备案结果，巨龙铜业矿区查明的铜金属资源量新增了580.32万吨；铜金属储量新增548.62万吨，较2024年备案储量增长了36%。目前，藏格矿业超过七成的净利润来自巨龙铜业的投资收益，铜矿分红的光环笼罩在藏格矿业的主业之上。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
       "region": "A股",
       "asset_types": [
         "股票",
-        "基金",
-        "ETF"
+        "基金"
       ],
-      "published_at": "2026-12-26T10:06+08:00",
+      "published_at": "2026-12-27T08:47+08:00",
       "importance": 3,
-      "market_tone": "中性",
-      "source_name": "中国经营报",
-      "source_url": "https://finance.eastmoney.com/a/202612263964903571.html",
+      "market_tone": "偏积极",
+      "source_name": "华夏时报网",
+      "source_url": "https://finance.eastmoney.com/a/202612273965162616.html",
       "official": false
     },
     {
-      "id": "757095942c2a",
-      "title": "民企投资迎重磅利好；多部门会商稳市机制｜一周热点回顾",
-      "summary": "民企参与国家重大项目获支持国家发改委等八部门联合日前印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，围绕明确参与重点、健全参与机制、保障合法权益、加强规范监管等方面提出针对性举措，支持民营企业融入和服务国家重大战略。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "id": "c25761f53023",
+      "title": "我国日均词元调用量超1200万亿；茅台提高2027年代售佣金｜21早新闻",
+      "summary": "今日关注国家统计局将于今日公布中国11月规模以上工业企业利润年率。宏观经济1、国家数据局发布数据显示，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。2、据工信部消息，12月25日至26日，全国工业和信息化工作会议在京召开。会议强调，2027年，要持续推进信息通信业高质量发展。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
       "region": "A股",
       "asset_types": [
         "股票",
-        "基金",
-        "ETF"
+        "基金"
       ],
-      "published_at": "2026-12-26T09:57+08:00",
+      "published_at": "2026-12-27T07:18+08:00",
       "importance": 3,
-      "market_tone": "中性",
-      "source_name": "第一财经",
-      "source_url": "https://finance.eastmoney.com/a/202612263964903437.html",
+      "market_tone": "偏积极",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202612273965153925.html",
       "official": false
     },
     {
-      "id": "7b9c853e6e53",
-      "title": "对外投资未及时披露，七丰精工及相关责任人被警示！公司股价年内跌52%",
-      "summary": "12月25日，浙江证监局网站发布的监管措施信息显示，七丰精工科技股份有限公司（下称“七丰精工”)未及时披露投资方案被警示。具体看，经查，七丰精工与浙江汉诺威新材料有限公司于2024年9月签订《共同出资设立公司的框架协议书》，约定双方共同出资设立有限责任公司，公司以土地与房屋及设备等资产作价5900万元出资，占公司最近一期经审计净资产的19.03%。公司未及时披露前述事项。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T09:56+08:00",
-      "importance": 3,
-      "market_tone": "中性",
-      "source_name": "深圳商报·读创",
-      "source_url": "https://finance.eastmoney.com/a/202612263964903673.html",
-      "official": false
-    },
-    {
-      "id": "272ecd7f6ced",
-      "title": "突发利空！002295被证监会立案",
-      "summary": "【突发利空！002295被证监会立案】12月25日晚间，精艺股份发布公告称，公司于当日收到中国证监会下发的《立案告知书》。因涉嫌信息披露违法违规，根据相关法律法规，中国证监会决定对公司立案。面对监管调查，精艺股份在公告中表示，目前公司各项经营活动和业务均正常开展。在立案调查期间，公司将积极配合中国证监会的相关工作，并严格按照相关法律法规和监管要求及时履行信息披露义务，同时提示广大投资者理性投资并注意投资风险。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T09:44+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "每日经济新闻",
-      "source_url": "https://finance.eastmoney.com/a/202612263964899386.html",
-      "official": false
-    },
-    {
-      "id": "cde46e5a1a9c",
-      "title": "两年内二度被证监会立案！凯大催化账户又遭冻结1671万元，重大违法退市风险高悬",
-      "summary": "深圳商报·读创发布与“监管政策”相关的新信息。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T09:29+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "深圳商报·读创",
-      "source_url": "https://finance.eastmoney.com/a/202612263964901198.html",
-      "official": false
-    },
-    {
-      "id": "b8f68ec5b641",
-      "title": "交易商协会对国泰海通启动自律调查，涉嫌“内卷式”竞争",
-      "summary": "12月25日，银行间交易商协会网站消息，根据市场机构反映的情况和交易商协会日常监测的信息，国泰海通证券股份有限公司不遵守其所签署的自律公约，在提供中介服务过程中存在“内卷式”竞争，干扰市场正常秩序，涉嫌违反银行间债券市场自律管理相关规定。依据《银行间债券市场自律处分规则》，交易商协会对国泰海通开展自律调查。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T09:28+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "深圳商报·读创",
-      "source_url": "https://finance.eastmoney.com/a/202612263964901041.html",
-      "official": false
-    },
-    {
-      "id": "2fb8d8096ee7",
-      "title": "凯大催化两年内再遭证监会立案 存重大违法强制退市风险",
-      "summary": "中经记者孙汝祥夏欣北京报道凯大催化（920974.BJ）2026年12月25日公告，当日收到中国证监会出具的《立案告知书》。因公司涉嫌信息披露违法违规等，中国证监会决定对公司立案。若后续经中国证监会行政处罚认定的事实，触及重大违法强制退市情形，公司股票将被实施重大违法强制退市。",
-      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
-      "region": "A股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-26T09:25+08:00",
-      "importance": 3,
-      "market_tone": "偏谨慎",
-      "source_name": "中国经营报",
-      "source_url": "https://finance.eastmoney.com/a/202612263964899914.html",
-      "official": false
-    },
-    {
-      "id": "160b9d4a783b",
-      "title": "证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流",
-      "summary": "【中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流】中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。",
-      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "id": "b8e1d5abf540",
+      "title": "港股One Week | 港股这3.14%涨得有点心虚；下周6只新股上市",
+      "summary": "港股唠嗑局港股这3.14%涨得有点心虚恒指涨3.14%，收22697点。数字挺好看，好看得有点心虚。因为南向资金全周净卖出13.16亿港元。指数往上抬，内资反手往外走。嘴上超配，手上净卖出——这周最诚实的不是研报，是流水。本周涨得最猛的是物理AI和机器人：单日涨超三成、一天翻倍都不稀奇，可翻开财报，不少还是“收入涨四成、亏损八千万”——妥妥的拿未来给现在估值。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
       "region": "港股",
       "asset_types": [
         "股票",
-        "基金",
-        "ETF"
+        "基金"
       ],
-      "published_at": "2026-12-25T19:27+08:00",
+      "published_at": "2026-12-26T13:01+08:00",
       "importance": 3,
-      "market_tone": "中性",
-      "source_name": "证监会网站",
-      "source_url": "https://finance.eastmoney.com/a/202612253964500855.html",
+      "market_tone": "偏谨慎",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612263964924669.html",
       "official": false
     },
     {
@@ -301,6 +190,144 @@
       "market_tone": "偏积极",
       "source_name": "东方财富(国际)",
       "source_url": "https://finance.eastmoney.com/a/202612233962400195.html",
+      "official": false
+    },
+    {
+      "id": "d85139a81d64",
+      "title": "8天4板！天融信回应股价异动：公司暂未形成后量子密码相关产品收入",
+      "summary": "日前，8天走出4板的天融信（002212）发布股价异动公告称，公司暂未形成后量子密码相关产品收入，公司AI安全业务处于初期发展阶段，敬请广大投资者理性投资，审慎决策，注意投资风险。公告称，公司股票连续两个交易日内（2026年12月24日、2026年12月25日）收盘价格涨幅偏离值累计超过20%，根据有关规定属于股票交易异常波动情况。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-27T09:23+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612273965166339.html",
+      "official": false
+    },
+    {
+      "id": "6521da71f1d9",
+      "title": "美国多家AI巨头被曝大规模收购二手书，扫描投喂AI后销毁",
+      "summary": "近日，美国多家人工智能公司被曝大规模购买二手书，切掉书脊、扫描后销毁。据了解，此举已成为美国人工智能公司以更低成本获取语料的途径。有媒体报道称，美国的Anthropic（安特罗匹克公司）从韩国、日本及中国台湾地区购入合计超过850吨、约数十万册的纸质书，扫描后销毁。包括“元”公司、亚马逊在内的多家AI公司也同样存在类似行为。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-27T08:59+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "上观新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612273965162847.html",
+      "official": false
+    },
+    {
+      "id": "7ecbe863f311",
+      "title": "SK海力士：HBM4E，提前启动量产",
+      "summary": "SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并开始量产。SK海力士AI基础设施负责人兼首席营销官JustinKim表示：“通过此次提前量产，我们将向多家全球客户批量提供验证所需的量产产品，并全面开展针对各客户系统的优化工作。为配合各客户的产品上市日程，我们将与客户紧密合作，确保从客户所需的时点起即可展开大规模供应。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-27T08:51+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "上海证券报",
+      "source_url": "https://finance.eastmoney.com/a/202612273965161697.html",
+      "official": false
+    },
+    {
+      "id": "51966117fcb2",
+      "title": "中证协最新报告！涉及“国家队”持仓",
+      "summary": "【中证协最新报告！涉及“国家队”持仓】记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》。文章由中证协首席经济学家（发展战略）专业委员会供稿。文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-27T08:50+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "券商中国",
+      "source_url": "https://finance.eastmoney.com/a/202612273965161172.html",
+      "official": false
+    },
+    {
+      "id": "21ddb603e7c8",
+      "title": "历史增资回购安排兑现，皇氏集团加码西南乳业板块：出资4752万元受让遵义乳业20%股权，完成后合计掌控近九成表决权",
+      "summary": "12月25日晚间，皇氏集团股份有限公司（以下简称“皇氏集团”或“公司”）发布收购皇氏集团遵义乳业有限公司20%股权的公告。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-27T08:48+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202612273965162581.html",
+      "official": false
+    },
+    {
+      "id": "3d377e1c8640",
+      "title": "300308，获超百家机构调研：预计NPO产品于2027年下半年开始起量",
+      "summary": "上周机构重点聚焦半导体产业链。上周（12月21日—25日）共有125家A股上市公司接受机构投资者调研。从赚钱效应看，超三成机构调研公司周内实现正收益。热门调研标的方面，中际旭创(300308)接受百家以上机构投资者调研，华锐精密接受70家机构调研，TCL中环、威胜信息、中航重机、百利天恒等接受40家以上机构调研。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-27T08:33+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "证券时报网",
+      "source_url": "https://finance.eastmoney.com/a/202612273965160432.html",
+      "official": false
+    },
+    {
+      "id": "d036b137a8fa",
+      "title": "中创新航再获小米增持 股权绑定能否撬动电池供应格局？",
+      "summary": "中创新航(03931.HK)与汽车客户的资本合作越来越紧密。12月24日，动力电池企业中创新航公告称，公司拟向小米集团全资子公司GreenBetterLimited配发及发行7384.59万股新H股，认购价为每股10.55港元，募集资金总额约7.79亿港元(约合6.63亿元人民币)。2020年，小米长江产业基金已入股中创新航前身中航锂电。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-27T00:05+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "界面新闻",
+      "source_url": "https://finance.eastmoney.com/a/202612263964904167.html",
+      "official": false
+    },
+    {
+      "id": "16493c451129",
+      "title": "CNBC：市场与交易｜An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "summary": "英文摘要：Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-26T14:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "official": false
     },
     {
@@ -390,41 +417,6 @@
       "official": false
     },
     {
-      "id": "d7fe8b9626f3",
-      "title": "MarketWatch：市场与交易｜Is the stock market open on Christmas? Will the post office deliver mail?",
-      "summary": "英文摘要：Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-25T05:00+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "official": false
-    },
-    {
-      "id": "18abc9f98bbe",
-      "title": "晚报丨央行证监会共议汇金“平准基金”；市场押注特朗普否决MATCH法案概率升至65%；美股提前3小时休市；俄乌48小时圣诞停火生效；小米7.79亿港元“抄底”中创新航",
-      "summary": "央行证监会共议汇金“平准基金”；市场押注特朗普否决MATCH法案概率升至65%；美股提前3小时休市；俄乌48小时圣诞停火生效；小米7.79亿港元“抄底”中创新航。",
-      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
-      "region": "港股",
-      "asset_types": [
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-24T18:36+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "东方财富(国际)",
-      "source_url": "https://finance.eastmoney.com/a/202612243963457766.html",
-      "official": false
-    },
-    {
       "id": "b1e62fa446eb",
       "title": "CNBC：贸易政策｜U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "summary": "英文摘要：The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
@@ -440,24 +432,6 @@
       "market_tone": "中性",
       "source_name": "CNBC",
       "source_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "official": false
-    },
-    {
-      "id": "2cdbc4a37e72",
-      "title": "CNBC：贸易政策｜This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "summary": "英文摘要：Mike Khouw breaks down an options trade in Chewy.",
-      "why_it_matters": "贸易政策变化可能传导至企业成本、供应链和跨市场风险偏好。",
-      "region": "美股",
-      "asset_types": [
-        "股票",
-        "基金",
-        "ETF"
-      ],
-      "published_at": "2026-12-24T00:22+08:00",
-      "importance": 2,
-      "market_tone": "中性",
-      "source_name": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
       "official": false
     },
     {
