@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:04+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "12月31日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 30 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 1 条来自监管机构、交易所或央行。重点集中在基金与ETF、市场与交易、监管政策。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 10,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "6fb40a3f5e50",
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-25T12:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "official": true
+    },
+    {
+      "id": "7a8cded52db9",
+      "title": "DRAM供不应求！苹果愿向三星支付30%采购溢价 SK海力士也酝酿涨价",
+      "summary": "财联社12月31日讯（编辑刘蕊）据韩媒援引IT市场研究机构Sigmaintell消息，苹果已同意向三星电子支付约30%的移动DRAM采购溢价。这背后的主要原因是各家大型芯片厂商将产能转向利润率更高的AI服务器内存产品，导致移动DRAM芯片供应受限。苹果已同意30%采购溢价Sigmaintell称，在移动内存供应收紧后，三星提出涨价要求，苹果接受了新条款。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T10:52+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612313969025262.html",
+      "official": false
+    },
+    {
+      "id": "6cc03bd1fad6",
+      "title": "早报丨美联储会议纪要显示强烈加息倾向，美股三连跌；特朗普考虑重启对伊朗大规模打击；Anthropic曾遭遇类似谷歌的网络攻击；港股下午休市",
+      "summary": "美联储会议纪要显示强烈加息倾向，美股三连跌；特朗普考虑重启对伊朗大规模打击；Anthropic曾遭遇类似谷歌的网络攻击；港股下午休市。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T08:26+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612313968765057.html",
+      "official": false
+    },
+    {
+      "id": "676ec3ff518e",
+      "title": "CNBC：利率与通胀｜Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "summary": "英文摘要：Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T05:17+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "official": false
+    },
+    {
+      "id": "98d94093fb44",
+      "title": "MarketWatch：公司业绩｜Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "summary": "英文摘要：Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair’s Louie DiPalma.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T04:11+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "e56d9baac8b6",
+      "title": "MarketWatch：利率与通胀｜Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+      "summary": "英文摘要：The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T03:42+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "8fe1db211cc5",
+      "title": "CNBC：监管政策｜Google says the Gemini hack was material. It hasn’t said why",
+      "summary": "英文摘要：In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T02:24+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "official": false
+    },
+    {
+      "id": "a58845b121a7",
+      "title": "CNBC：利率与通胀｜In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "summary": "英文摘要：As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T02:14+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "official": false
+    },
+    {
+      "id": "57e4b2087839",
+      "title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
+      "summary": "【外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本】为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T20:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "央视新闻客户端",
+      "source_url": "https://finance.eastmoney.com/a/202612303968208415.html",
+      "official": false
+    },
+    {
+      "id": "e28e937546d7",
+      "title": "京沪监管部门联合约谈三家外卖平台",
+      "summary": "【京沪监管部门联合约谈三家外卖平台】北京市场监管官微12月30日消息，为推动外卖平台以案促治，维护外卖商家自主经营权，2026年12月29日，北京市市场监督管理局、上海市市场监督管理局联合约谈美团外卖、淘宝闪购、京东外卖等三家全国主要外卖平台，通报案件基本情况，提出明确整改要求：",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T16:37+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "政事儿",
+      "source_url": "https://finance.eastmoney.com/a/202612303968026352.html",
+      "official": false
+    },
+    {
+      "id": "4f290fd2aea6",
+      "title": "CNBC：公司业绩｜Amazon shares are doing something unusual",
+      "summary": "英文摘要：Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-30T00:55+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "official": false
+    },
+    {
+      "id": "6b86cc4da465",
+      "title": "国务院国资委：将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款 积极开展有关股票回购和增持",
+      "summary": "【国务院国资委：将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款 积极开展有关股票回购和增持】用好配套支持政策。国务院国资委将指导中国诚通、中国国新和具备条件的中央企业用好用足股票回购增持贷款，积极开展有关股票回购和增持。进一步强化考核引领，对稳市工作取得积极成效的，在中央企业负责人经营业绩考核中给予加分奖励；因稳市工作对经济效益、资产负债率等考核指标产生负面影响的，在考核评价中予以剔除。坚持包容审慎监管，对忠实勤勉、未牟私利前提下，股票回购增持可能产生的损失给予客观评价，坚决落实“三个区分开来”，按规定程序容错免责。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-29T18:37+08:00",
+      "importance": 3,
+      "market_tone": "偏积极",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202612293966900084.html",
+      "official": false
+    },
+    {
+      "id": "a5b34bc28c26",
+      "title": "主动ETF蓄力扩容：以透明化创新稳预期、以长期业绩强信心",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612313968649152.html",
+      "official": false
+    },
+    {
+      "id": "3e19a102f976",
+      "title": "股票做市机制持续完善 公募基金配置效率有望提升",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612313968488373.html",
+      "official": false
+    },
+    {
+      "id": "40d9bfe4f35b",
+      "title": "基金投顾试点扩围 优化资本市场中长期资金服务",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612313968488079.html",
+      "official": false
+    },
+    {
+      "id": "fd1de4df62ea",
+      "title": "37.74万亿元！公募基金11月规模出炉",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612303968407074.html",
+      "official": false
+    },
+    {
+      "id": "1f5e2e19db32",
+      "title": "年内公募分红超1900亿元！指数型基金成“派现大户”",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612303968416331.html",
+      "official": false
+    },
+    {
+      "id": "a7fface2d316",
+      "title": "国家队贡献增量 11月股票ETF大增6000亿 公募总规模仍跌破38万亿",
+      "summary": "天天基金发布与“基金与ETF”相关的新信息。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "A股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202612303968303189.html",
+      "official": false
+    },
+    {
+      "id": "80558bcf8ca4",
+      "title": "江盐集团获评中国上市公司协会上市公司治理最高A类评级",
+      "summary": "上证报中国证券网讯（记者王凯丰）近日，中国上市公司协会发布2026年上市公司治理评价结果，江盐集团获评最高档A类评级。据了解，上市公司治理评价旨在引导上市公司健全治理机制，提升治理水平。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T11:00+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "上海证券报·中国证券网",
+      "source_url": "https://finance.eastmoney.com/a/202612313969029519.html",
+      "official": false
+    },
+    {
+      "id": "4e9715ec5fe7",
+      "title": "扩充高端铜箔产能 逸豪新材拟定增募资18亿元收购铭丰电子",
+      "summary": "上证报中国证券网讯逸豪新材12月30日晚间披露的定增募集说明书申报稿显示，随着高端电子信息、新能源下游市场快速增长，高端电子电路铜箔（RTF、HVLP等）、高性能锂电铜箔产品需求持续紧缺，行业结构性发展机遇凸显。",
+      "why_it_matters": "交易条款和整合预期可能影响相关公司估值与行业格局。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T11:00+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "上海证券报·中国证券网",
+      "source_url": "https://finance.eastmoney.com/a/202612313969028358.html",
+      "official": false
+    },
+    {
+      "id": "adfb2ac34cb9",
+      "title": "统计局：12月官方制造业PMI为49.5% 比上月上升0.1个百分点",
+      "summary": "【统计局：12月官方制造业PMI为49.5% 比上月上升0.1个百分点】12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月下降1.7个和0.8个百分点，低于临界点。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T09:30+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "国家统计局",
+      "source_url": "https://finance.eastmoney.com/a/202612313968976841.html",
+      "official": false
+    },
+    {
+      "id": "c968007f23cf",
+      "title": "新股招股 | 「泛半导体智能制造软件商」哥瑞利启动招股，拟1月11日上市，一手认购金额3920.65港元",
+      "summary": "哥瑞利(02887.HK)发布公告，于12月31日-1月6日招股，公司拟全球发售约674.2万股股份，预期将于1月11日上市。公司概况公司是中国泛半导体行业智能制造软件解决方案（「IMSS」）提供商。公司专注于为泛半导体行业的先进制造量身定制的IMSS的研发与商业化。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T08:47+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612313968767033.html",
+      "official": false
+    },
+    {
+      "id": "e1cc740a3d53",
+      "title": "多只新股临门暂缓上市 港股IPO从“抢规模”转向“重质量”",
+      "summary": "【多只新股临门暂缓上市 港股IPO从“抢规模”转向“重质量”】近期，港股市场再次出现多起新股在挂牌前夕暂缓上市的案例。业内人士认为，这一现象并非单纯的企业“主动撤单”，而是新股破发概率上升、市场环境变化等多重因素共同作用的结果。与此同时，随着发行人更加谨慎地选择发行窗口，港股市场也有望从过去追求发行数量和融资规模，逐步转向更加重视企业质量与长期价值。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-31T07:18+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "证券时报",
+      "source_url": "https://finance.eastmoney.com/a/202612313968491436.html",
+      "official": false
+    },
+    {
+      "id": "1b90babc6885",
+      "title": "MarketWatch：市场与交易｜Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "summary": "英文摘要：Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T04:21+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "5afb1769ecb4",
+      "title": "CNBC：市场与交易｜Prediction market traders are split on rate outlook for 2027",
+      "summary": "英文摘要：Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T03:47+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "official": false
+    },
+    {
+      "id": "3448c20749ee",
+      "title": "CNBC：市场与交易｜Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "summary": "英文摘要：Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T03:43+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "official": false
+    },
+    {
+      "id": "065dc75663bf",
+      "title": "晚报丨两大央企累计增持超1300亿元，将持续加码央企股票增持；机构预测明年Q1 NAND价格转跌；高盛：AI安全支出年增速或达50%；谷歌、OpenAI冲击英伟达AI芯片主导地位",
+      "summary": "两大央企累计增持超1300亿元，将持续加码央企股票增持；机构预测明年Q1 NAND价格转跌；高盛：AI安全支出年增速或达50%；谷歌、OpenAI冲击英伟达AI芯片主导地位。",
+      "why_it_matters": "资本运作会直接影响流通供给、股东回报和市场预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-30T18:37+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612303968119769.html",
+      "official": false
+    },
+    {
+      "id": "20a668fdad5a",
+      "title": "中国诚通：已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元",
+      "summary": "【中国诚通：已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元】中国诚通坚定看好中国资本市场发展前景，已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元。后续，中国诚通将全面落实常态化稳市工作部署要求，立足国有资本运营公司定位，用好用足股票回购增持再贷款政策，加大权益资产配置，持续发挥长期资本、耐心资本、战略资本作用，加大力度支持央企科技上市公司，服务央企高质量发展，促进资本市场平稳健康发展。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2026-12-30T18:09+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "中国诚通",
+      "source_url": "https://finance.eastmoney.com/a/202612303968101585.html",
+      "official": false
+    },
+    {
+      "id": "b4d07c66acc3",
+      "title": "南向资金净买逾18亿港元 净买入农业银行近7亿港元",
+      "summary": "【南向资金净买逾18亿港元 净买入农业银行近7亿港元】南向十大成交股中，农业银行、建设银行、迅策分别获净买入6.83亿港元、4.85亿港元、3.96亿港元。MINIMAX-W、中国海洋石油、腾讯控股分别遭净卖出6.75亿港元、5.83亿港元、4.07亿港元。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T17:38+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612303968074661.html",
+      "official": false
+    },
+    {
+      "id": "c39175bfd5e6",
+      "title": "CNBC：市场与交易｜China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "summary": "英文摘要：Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T12:51+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
