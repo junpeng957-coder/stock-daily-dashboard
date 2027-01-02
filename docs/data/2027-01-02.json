@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:55+08:00",
+  "timezone": "Asia/Shanghai",
+  "model": "zero-api-rules-v1",
+  "headline": "01月02日 全球股市与基金晨报",
+  "market_summary": "优先检索最近 36 小时，不足类别回溯至 7 天，共筛选 29 条去重资讯；A股、港股、美股、股票、基金、ETF 六个板块各精选最多 10 条，其中 1 条来自监管机构、交易所或央行。重点集中在监管政策、市场与交易、利率与通胀。一条资讯可能进入多个板块，不构成买卖建议。",
+  "coverage": {
+    "A股": 10,
+    "港股": 10,
+    "美股": 9,
+    "股票": 10,
+    "基金": 10,
+    "ETF": 10
+  },
+  "items": [
+    {
+      "id": "6fb40a3f5e50",
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "summary": "中国证监会发布与“监管政策”相关的新信息。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T12:00+08:00",
+      "importance": 4,
+      "market_tone": "中性",
+      "source_name": "中国证监会",
+      "source_url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "official": true
+    },
+    {
+      "id": "080c3ecbb5e5",
+      "title": "股市“吹哨人”突然发声！预计2027年AI芯片融资将暴增135% 美联储加息三次",
+      "summary": "天天基金发布与“利率与通胀”相关的新信息。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202701013969892853.html",
+      "official": false
+    },
+    {
+      "id": "09cc3e609475",
+      "title": "A股业绩利好！多家公司2026年业绩表现不俗 最高预增340%",
+      "summary": "天天基金发布与“公司业绩”相关的新信息。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2027-01-02T12:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "天天基金",
+      "source_url": "https://fund.eastmoney.com/a/202701013969893266.html",
+      "official": false
+    },
+    {
+      "id": "14b24a84e726",
+      "title": "豪尔赛：未及时披露实控人被采取强制措施及公司被立案，公司及责任人被警告并罚款",
+      "summary": "2026年12月31日，豪尔赛（002963.SZ）发布公告称，近日，公司收到北京证监局下发的《行政处罚决定书》，因未按规定及时披露公司涉嫌犯罪被依法立案调查及控股股东、实际控制人戴宝林涉嫌犯罪被依法采取强制措施事项，公司被给予警告并处以100万元罚款；戴宝林被处以100万元罚款，戴聪棋、侯春辉、闻国平分别被给予警告并处以40万元、30万元、20万元罚款。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T10:48+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202701023969946717.html",
+      "official": false
+    },
+    {
+      "id": "10cf92dde349",
+      "title": "美国候任众议长呼吁暂停先进AI模型开发：正密切关注市场上不断发酵的“人工智能泡沫”担忧",
+      "summary": "据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆杰弗里斯，呼吁暂停先进人工智能模型研发。哈基姆杰弗里斯表示：“我们应当放缓并暂停这类先进模型的研发，直至将美国民众与全人类的安全摆在首要位置。”他同时称，正在密切关注市场上不断发酵的“人工智能泡沫”担忧。报道称，哈基姆杰弗里斯希望将新一届民主党的监管思路，和近年来不受约束的人工智能发展模式加以区分。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T10:46+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "经纬科创",
+      "source_url": "https://finance.eastmoney.com/a/202701023969946696.html",
+      "official": false
+    },
+    {
+      "id": "708d98c5e70e",
+      "title": "AI监管风向大变？美国候任众议长呼吁暂停前沿AI模型开发",
+      "summary": "据媒体报道，美国候任众议院议长哈基姆·杰弗里斯（HakeemJeffries）日前呼吁暂停前沿人工智能（AI）模型的开发。杰弗里斯在一场采访中表示，“我们应当放缓并暂停这类先进模型的研发，直到我们能够确保将美国人民和全人类的安全置于核心位置”。杰弗里斯表示，近年不受约束的AI开发，已经引发多起模型失控事件。他还表示，自己密切关注市场对“AI泡沫”的担忧。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T10:35+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财联社",
+      "source_url": "https://finance.eastmoney.com/a/202701023969946067.html",
+      "official": false
+    },
+    {
+      "id": "f563b9139bc6",
+      "title": "央企运营商下单，开普云子公司签4.18亿元算力大单，金额接近2025年全年营收",
+      "summary": "1月1日，开普云（SH688228）公告，公司全资子公司北京开普云信息科技有限公司（乙方）近日与某央企运营商（甲方）签订两份《高性能算力一体机采购协议》，合同约定甲方向开普云采购算力服务器和智能推理上下文缓存管理系统软件（以下简称“高性能算力一体机”）。合计合同总价为4.18亿元。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2027-01-02T10:30+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202701023969944852.html",
+      "official": false
+    },
+    {
+      "id": "75747bae1457",
+      "title": "隐瞒两项重大事项“按下不报”，豪尔赛及4名责任人被罚290万元，公司已持续两年亏损",
+      "summary": "2026年12月31日晚间，豪尔赛（002963）公告称，公司近日收到北京证监局《行政处罚决定书》，因未按规定及时披露“公司涉嫌犯罪被立案调查”和“控股股东、实控人戴宝林被采取强制措施”两项重大事项，公司及4名责任人合计被罚290万元。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T10:26+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202701023969944718.html",
+      "official": false
+    },
+    {
+      "id": "0c728b308c9f",
+      "title": "工银安盛人寿福建分公司被罚15万元，涉财务数据不真实",
+      "summary": "近日，据福建金融监管局行政处罚信息公示表显示，工银安盛人寿保险有限公司福建分公司因财务数据不真实，被福建金融监管局处以15万元罚款；对周庆给予警告，并处以2.4万元罚款。公开资料显示，工银安盛人寿保险有限公司是一家具有深厚中外合资背景的大型寿险公司，由中国工商银行、法国安盛集团、中国五矿集团等共同出资组建，注册资本达125.05亿元。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T10:11+08:00",
+      "importance": 3,
+      "market_tone": "偏谨慎",
+      "source_name": "深圳商报·读创",
+      "source_url": "https://finance.eastmoney.com/a/202701023969943828.html",
+      "official": false
+    },
+    {
+      "id": "471f08ff9953",
+      "title": "纽约州新法规要求OpenAI与马斯克旗下AI等巨头72小时内通报灾难事故",
+      "summary": "1月2日，自周五起，构建全球顶尖人工智能系统的科技企业若发生严重事故，必须在72小时内向纽约州监管部门报备。不过，这项法规对于何为“严重事故”有着严苛的前提限定：在法案设定的四类触发条件中，有三类都要求实质性损害已经发生。纽约州的《RAISE法案》已于1月1日正式生效。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "A股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T09:53+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "财中社",
+      "source_url": "https://finance.eastmoney.com/a/202701023969941618.html",
+      "official": false
+    },
+    {
+      "id": "b7a0fd6bb2ec",
+      "title": "LABUBU退潮 王宁把“运气”还给时间",
+      "summary": "【LABUBU退潮 王宁把“运气”还给时间】“不要做太多多余动作，做减法。”2026年10月，泡泡玛特创始人王宁在接受21世纪经济报道记者采访时表示：“我觉得这个可能更重要一点。”回顾2026这一年，对于泡泡玛特而言，仿佛重回被高喊“泡沫玛特”的时候，LABUBU的退潮，业绩的放缓，都带来了不确定性。面对外界对业绩的追问，王宁显得很坦然。",
+      "why_it_matters": "业绩与指引会改变市场对公司盈利和估值的预期。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2027-01-01T07:34+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "21世纪经济报道",
+      "source_url": "https://finance.eastmoney.com/a/202701013969628254.html",
+      "official": false
+    },
+    {
+      "id": "6cc03bd1fad6",
+      "title": "早报丨美联储会议纪要显示强烈加息倾向，美股三连跌；特朗普考虑重启对伊朗大规模打击；Anthropic曾遭遇类似谷歌的网络攻击；港股下午休市",
+      "summary": "美联储会议纪要显示强烈加息倾向，美股三连跌；特朗普考虑重启对伊朗大规模打击；Anthropic曾遭遇类似谷歌的网络攻击；港股下午休市。",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T08:26+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "东方财富(国际)",
+      "source_url": "https://finance.eastmoney.com/a/202612313968765057.html",
+      "official": false
+    },
+    {
+      "id": "7d4177fbf66b",
+      "title": "CNBC：利率与通胀｜Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "summary": "英文摘要：The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T03:43+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "official": false
+    },
+    {
+      "id": "8fe1db211cc5",
+      "title": "CNBC：监管政策｜Google says the Gemini hack was material. It hasn’t said why",
+      "summary": "英文摘要：In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T02:24+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "official": false
+    },
+    {
+      "id": "a58845b121a7",
+      "title": "CNBC：利率与通胀｜In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "summary": "英文摘要：As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "why_it_matters": "利率和通胀预期会影响权益估值、美元流动性及成长板块定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T02:14+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "official": false
+    },
+    {
+      "id": "57e4b2087839",
+      "title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
+      "summary": "【外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本】为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T20:00+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "央视新闻客户端",
+      "source_url": "https://finance.eastmoney.com/a/202612303968208415.html",
+      "official": false
+    },
+    {
+      "id": "e28e937546d7",
+      "title": "京沪监管部门联合约谈三家外卖平台",
+      "summary": "【京沪监管部门联合约谈三家外卖平台】北京市场监管官微12月30日消息，为推动外卖平台以案促治，维护外卖商家自主经营权，2026年12月29日，北京市市场监督管理局、上海市市场监督管理局联合约谈美团外卖、淘宝闪购、京东外卖等三家全国主要外卖平台，通报案件基本情况，提出明确整改要求：",
+      "why_it_matters": "监管变化可能影响上市公司合规成本、交易制度和风险偏好。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T16:37+08:00",
+      "importance": 3,
+      "market_tone": "中性",
+      "source_name": "政事儿",
+      "source_url": "https://finance.eastmoney.com/a/202612303968026352.html",
+      "official": false
+    },
+    {
+      "id": "d01791882ab3",
+      "title": "MarketWatch：市场与交易｜My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary": "英文摘要：“After we married, we both started saving for retirement.”",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-02T04:30+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "official": false
+    },
+    {
+      "id": "bbd8735eee08",
+      "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍 年末超七成破发",
+      "summary": "2026年，港股IPO市场延续了去年的火热行情。据Wind数据统计，2026年港股共138家企业IPO挂牌，较2025年的117家增加21家，同比增长17.95%；IPO募资总额达4130.85亿港元，较2025年的2869.10亿港元增加1261.75亿港元，同比增长43.98%。在全球主要股票市场中，港股IPO募资额仅次于纳斯达克，排名全球第二。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2027-01-02T00:59+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "澎湃新闻",
+      "source_url": "https://finance.eastmoney.com/a/202701013969877044.html",
+      "official": false
+    },
+    {
+      "id": "bb3b2309d2d5",
+      "title": "2027年资本市场：关注“预期差”",
+      "summary": "作者|徐驰张文宇引言|2026年的全球资本市场，最鲜明的特点在于资产走势反复打破传统定价规律：A股科技成长板块先扬后抑，上半年涌现的两百余只收益率翻倍的科技主题基金年末悉数回吐；地缘冲突将布伦特原油一度推破每桶120美元，而“乱世黄金”定价失效，伦敦现货黄金却自年初高点回撤超过三成；美元指数全年走强的同时，人民币兑美元汇率亦逆势升值。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T15:03+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "大河财立方",
+      "source_url": "https://finance.eastmoney.com/a/202701013969842425.html",
+      "official": false
+    },
+    {
+      "id": "28051c789490",
+      "title": "港股One Week | 港股最狠的一刀，落在解禁上",
+      "summary": "港股唠嗑局跨年喊了一嗓子就哑了：港股最狠的一刀，落在解禁上上周涨得热闹，这周原地踏步，恒科还把圣诞前那点反弹还回去了。跨年行情喊了一嗓子就哑了。别急着怪情绪——指数没动，底下的筹码倒翻了个身。本周最狠的一刀在解禁上。一批上市满一年的次新集中到期，大股东拍胸脯延长禁售期也没接住；前一天发海外合作大消息，次日照样冲高回落。利好落地即砸盘，卷到毫无底线——不是消息不真，是筹码太挤。",
+      "why_it_matters": "融资与上市安排会影响市场供给、估值参照和相关板块情绪。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金"
+      ],
+      "published_at": "2027-01-01T14:24+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "每日经济新闻",
+      "source_url": "https://finance.eastmoney.com/a/202701013969835824.html",
+      "official": false
+    },
+    {
+      "id": "b04ca37dd6f9",
+      "title": "蔚来公司2026年12月交付新车35,581台 超额完成季度交付指引",
+      "summary": "2026年12月，蔚来公司交付新车35,581台。其中，蔚来品牌交付17,280台；乐道品牌交付新车7,401台；firefly萤火虫品牌交付新车10,900台，同比增长53.9%，连续四个月创历史新高。2026年第四季度，蔚来公司交付新车104,150台，超额完成交付指引。",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "港股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T12:59+08:00",
+      "importance": 2,
+      "market_tone": "偏积极",
+      "source_name": "新华财经",
+      "source_url": "https://finance.eastmoney.com/a/202701013969830070.html",
+      "official": false
+    },
+    {
+      "id": "4deec1e98a13",
+      "title": "新年第一天，小米汽车上热搜！雷军发声",
+      "summary": "【导读】雷军最新发声：2027年买小米汽车享国补，最高能省2万元中国基金报记者晨曦2027年第一天，雷军最新发声！1月1日上午，“小米汽车2026年交付量”“雷军回应小米汽车2026年销量超43万”等词条登上微博科技热搜榜前列。1月1日早间，小米创办人、董事长兼CEO雷军发布微博称，2026年小米汽车全年交付量超过43万台。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T10:55+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "中国基金报",
+      "source_url": "https://finance.eastmoney.com/a/202701013969822039.html",
+      "official": false
+    },
+    {
+      "id": "0de4a4ed8071",
+      "title": "CNBC：贸易政策｜Trump hikes Canada auto tariffs to 35%",
+      "summary": "英文摘要：The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "why_it_matters": "贸易政策变化可能传导至企业成本、供应链和跨市场风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T07:22+08:00",
+      "importance": 2,
+      "market_tone": "偏谨慎",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "official": false
+    },
+    {
+      "id": "0175ae01375f",
+      "title": "CNBC：贸易政策｜Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "summary": "英文摘要：Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "why_it_matters": "贸易政策变化可能传导至企业成本、供应链和跨市场风险偏好。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T03:21+08:00",
+      "importance": 2,
+      "market_tone": "混合",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "official": false
+    },
+    {
+      "id": "4384cab9ab74",
+      "title": "CNBC：市场与交易｜Energy investing outlook for 2027: Four themes to watch",
+      "summary": "英文摘要：Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2027-01-01T01:02+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "official": false
+    },
+    {
+      "id": "b4e45cf81add",
+      "title": "12年来首次！抛售韩股 超半数全球新兴市场主动基金超配A股及港股",
+      "summary": "最新数据显示，截至11月底，超半数全球新兴市场主动管理股票基金超配中国内地及香港股票，为2014年11月以来首次。其中，价值型基金是推动这一变化的主要力量。对冲基金方面，高盛主经纪商业务（PrimeServices）数据显示，尽管11月对冲基金大幅降低对亚洲股票的敞口，但对中国股票的净配置权重小幅回升。",
+      "why_it_matters": "可能影响基金申赎、资金配置和相关指数产品表现。",
+      "region": "港股",
+      "asset_types": [
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T22:25+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "中国基金报",
+      "source_url": "https://finance.eastmoney.com/a/202612313969511077.html",
+      "official": false
+    },
+    {
+      "id": "5afb1769ecb4",
+      "title": "CNBC：市场与交易｜Prediction market traders are split on rate outlook for 2027",
+      "summary": "英文摘要：Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-31T03:47+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "official": false
+    },
+    {
+      "id": "c39175bfd5e6",
+      "title": "CNBC：市场与交易｜China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "summary": "英文摘要：Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "why_it_matters": "市场结构或交易变化可能影响流动性、波动率及相关资产定价。",
+      "region": "美股",
+      "asset_types": [
+        "股票",
+        "基金",
+        "ETF"
+      ],
+      "published_at": "2026-12-30T12:51+08:00",
+      "importance": 2,
+      "market_tone": "中性",
+      "source_name": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "official": false
+    }
+  ],
+  "disclaimer": "自动汇总，仅供信息参考，不构成任何投资建议。"
+}
